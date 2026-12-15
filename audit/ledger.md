@@ -282,3 +282,15 @@ The author forwarded a reviewer's comments: provisional grade 4+; three fixes re
 
 - `audit/reports/lemma11-check.md`: PASS, with no error or gap. A hand check plus a brute force over random halves (b = 2, 3, 4; half lengths 6 and 10; 48000 trials) found no second admissible constant giving a different marked set.
 - Documentation items, not yet applied: D1, define "admissible" (including the range $[-2b,2b]$); D2, restrict the majority sentence explicitly to halves off the five reflected block columns; D3, spell out the counting arithmetic; D4, "the constant $v$" vs $v\in V$. Offered to the author.
+
+## 2026-12-15 — Lemma 11 clarifications applied (author: "make the updates")
+
+- The marked-set paragraph of Lemma 11 was rewritten with D1–D4 from `lemma11-check.md`: the level of a half is named, "admissible" is defined with the range $[-2b,2b]$, the argument is restricted to halves off the five reflected block columns, and the count is spelled out.
+- Recheck `audit/reports/lemma11-recheck.md`: PASS, with no error, gap or missing hypothesis. Its documentation notes and dispositions:
+  - D1: the statement now says "core marked sets".
+  - D2: "shift" clashed with other uses, so the term is now "level", with the symbol $\xi$ ($\nu$ is already a middle index and the subscript of $L_\nu$).
+  - D3: letter reuse ($s$, $u$, $c$, $b$) is clear in context; left.
+  - D4: the count of exceptional halves is absorbed in the bound; left.
+- The changes after the recheck are a rename only: shift/$s$ became level/$\xi$, and "marked sets" became "core marked sets". Checked by diff against the rechecked text.
+- An intermediate global substitution briefly changed the three pre-existing $\nu$ in Sections 3 and 7; they were restored before the build. The diff against the last commit touches only the Lemma 11 statement and proof lines.
+- Rebuilt: 17 pages, no warnings or overfull boxes; the new PDF hash is in VERIFICATION.md.
