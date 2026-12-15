@@ -18,8 +18,9 @@ def popcnt (i j : ℕ) : ℕ := ((List.range 5).filter (fun t => i.testBit t && 
 def W32 : Matrix (Fin 32) (Fin 32) ℤ := Matrix.of fun i j => (-1) ^ popcnt i.val j.val
 
 theorem W32_sign : IsSignMat W32 := by
-  unfold IsSignMat
-  decide +kernel
+  have h : ∀ i j : Fin 32, (W32 i j : ℤ) = 1 ∨ (W32 i j : ℤ) = -1 := by
+    decide +kernel
+  exact h
 
 theorem W32_orth : W32 * W32.transpose = (32 : ℤ) • (1 : Matrix (Fin 32) (Fin 32) ℤ) := by
   refine Matrix.ext ?_
