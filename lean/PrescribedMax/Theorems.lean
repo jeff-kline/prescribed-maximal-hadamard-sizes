@@ -40,7 +40,7 @@ theorem W32_transpose : W32.transpose = W32 := by
 
 theorem W32_ker (x : Fin 32 → ℚ) (hx : (W32.map (Int.cast : ℤ → ℚ)) *ᵥ x = 0) : x = 0 := by
   have hg := map_cast_gram W32 32 W32_orth
-  rw [Matrix.transpose_map, W32_transpose] at hg
+  rw [← Matrix.transpose_map, W32_transpose] at hg
   have h1 : ((W32.map (Int.cast : ℤ → ℚ)) * (W32.map (Int.cast : ℤ → ℚ))) *ᵥ x = 0 := by
     rw [← Matrix.mulVec_mulVec, hx, Matrix.mulVec_zero]
   have h2 : ((W32.map (Int.cast : ℤ → ℚ)) * (W32.map (Int.cast : ℤ → ℚ))) *ᵥ x = (32 : ℚ) • x := by
