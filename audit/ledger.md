@@ -270,3 +270,10 @@ The author forwarded a reviewer's comments: provisional grade 4+; three fixes re
 - The reviewer suggested GitHub About text. I proposed a wording to the author; About is not set until approved.
 
 - About field set on the private repository with the approved text (recorded in `audit/approved-prose-2026-12-15.md`).
+
+## 2026-12-15 — late outside feedback (two items)
+
+- Lemma 11 (lem:bounded), marked-set step: "differ by $2b$" mixed the scales of $x$ and $y=2x$. The constant $v$ is in the $y$ scale, and two admissible constants differ by $4b$. **Fixed**; the conclusion is unchanged.
+- Section 6.3: "an integral basis of $E$" was inaccurate. The five integer vectors span $E$ over $\mathbb Q$ but have rank 2 modulo 2 (reviewer). The cold check found the gcd of the $5\times5$ minors is 474735475232, so they are not a basis of $E\cap\mathbb Z^{32}$. **Fixed** in the paper and in the script's docstring. The certificate needs only a $\mathbb Q$-spanning set.
+- Cold check `audit/reports/late-edits-check.md`: item 2 PASS. Item 1 PARTIAL: the checker read "forces both versions to be constant and unmarked" as false, using the global bound $|y|\le4b$. On the halves in question, which are off the reflected block columns, $|y|=2|z|\le2b$, and the clause is then true: the versions $y$ and $y\pm4b$ both lie in $[-2b,2b]$ only as the constants $\mp2b$ and $\pm2b$. This was the unstated step, now **made explicit** in the proof. Comma nit fixed.
+- Rebuilt with no warnings or overfull boxes; the new PDF hash is in VERIFICATION.md; `make verify` MATCH.

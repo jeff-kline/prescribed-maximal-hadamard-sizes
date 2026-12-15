@@ -5,7 +5,8 @@ Standard library only. Usage: python3 code/kernel_sum_exact.py [path/to/seed-pai
 A second method, independent of the modular certificate in seed_pair_check.py.
 The orthogonal complement of ker A + ker B is the intersection E of the row spaces of
 A and B. A vector lies in ker A + ker B exactly when it is orthogonal to E. We compute
-an integral basis W of E by exact rational elimination and then test every sign vector
+a basis W of E consisting of integer vectors (spanning E over Q,
+not necessarily a basis of the lattice of integer vectors in E) by exact rational elimination and then test every sign vector
 x of length 32 for Wx = 0 by meet in the middle over the two halves of the coordinates.
 """
 import sys
