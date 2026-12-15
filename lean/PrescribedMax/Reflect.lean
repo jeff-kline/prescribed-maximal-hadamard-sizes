@@ -209,4 +209,96 @@ theorem orth_reflect_iff {n : Type*} [Fintype n] (Q : Matrix n n ℚ) (r c : n �
     (Q.transpose *ᵥ r) ⬝ᵥ c = 0 ↔ r ⬝ᵥ (Q *ᵥ c) = 0 := by
   rw [Matrix.mulVec_transpose, Matrix.dotProduct_mulVec]
 
+
+/-- A rectangular Gram identity over `ℤ` transfers to `ℚ`. -/
+theorem map_cast_gram_rect {m n : Type*} [Fintype m] [DecidableEq m] [Fintype n]
+    (A : Matrix m n ℤ) (c : ℤ) (h : A * A.transpose = c • (1 : Matrix m m ℤ)) :
+    (A.map (Int.cast : ℤ → ℚ)) * (A.map (Int.cast : ℤ → ℚ)).transpose
+      = (c : ℚ) • (1 : Matrix m m ℚ) := by
+  ext i j
+  have h' := congrArg (Int.cast : ℤ → ℚ) (congrFun (congrFun h i) j)
+  simp only [Matrix.mul_apply, Matrix.transpose_apply, Matrix.map_apply, Matrix.smul_apply,
+    Matrix.one_apply, smul_eq_mul] at h' ⊢
+  by_cases hij : i = j
+  · subst hij
+    simpa using h'
+  · simpa [hij] using h'
+
+/-- Reflect disjoint fours and keep the rows that remain `±1`: an orthogonal `±1` array remains.
+The rows of `B` are the reflected rows of `A` indexed by `keep`. -/
+theorem reflect_keep {m n : Type*} [Fintype m] [DecidableEq m] [Fintype n] [DecidableEq n]
+    {ι : Type*} [Fintype ι]
+    (A : Matrix m n ℤ) (hA : IsSignMat A)
+    (hAA : A * A.transpose = (Fintype.card n : ℤ) • (1 : Matrix m m ℤ))
+    (q : ι → (Fin 4 ↪ n)) (hq : ∀ s t, s ≠ t → Disjoint (Set.range (q s)) (Set.range (q t)))
+    (keep : Finset m)
+    (hkeep : ∀ i ∈ keep, ∃ row : n → ℤ, IsSignVec row ∧
+        (A.map (Int.cast : ℤ → ℚ) * reflectMat q) i = fun j => (row j : ℚ)) :
+    ∃ B : Matrix keep n ℤ, IsSignMat B ∧
+      B * B.transpose = (Fintype.card n : ℤ) • (1 : Matrix keep keep ℤ) ∧
+      ∀ (i : keep) (j : n), (B i j : ℚ) = (A.map (Int.cast : ℤ → ℚ) * reflectMat q) i j := by
+  classical
+  choose! row hrow using hkeep
+  obtain ⟨M, hMdef⟩ : ∃ M : Matrix m n ℚ, M = A.map (Int.cast : ℤ → ℚ) * reflectMat q :=
+    ⟨_, rfl⟩
+  have hMr : ∀ i ∈ keep, ∀ j, M i j = (row i j : ℚ) := fun i hi j => by
+    rw [hMdef]
+    exact congrFun (hrow i hi).2 j
+  have hG : M * M.transpose = (A.map (Int.cast : ℤ → ℚ)) * (A.map (Int.cast : ℤ → ℚ)).transpose := by
+    rw [hMdef]
+    exact gram_reflect _ _ (reflectMat_transpose q) (reflectMat_mul_self q hq)
+  refine ⟨Matrix.of fun i j => row i.1 j, ?_, ?_, ?_⟩
+  · intro i j
+    exact (hrow i.1 i.2).1 j
+  · ext i i'
+    have h1 := congrFun (congrFun hG i.1) i'.1
+    simp only [Matrix.mul_apply, Matrix.transpose_apply, Matrix.map_apply] at h1
+    simp only [hMr i.1 i.2, hMr i'.1 i'.2] at h1
+    have e : ∑ j, row i.1 j * row i'.1 j = ∑ j, A i.1 j * A i'.1 j := by
+      apply Int.cast_injective (α := ℚ)
+      push_cast
+      exact h1
+    have h2 := congrFun (congrFun hAA i.1) i'.1
+    simp only [Matrix.mul_apply, Matrix.transpose_apply, Matrix.smul_apply, Matrix.one_apply,
+      smul_eq_mul] at h2
+    simp only [Matrix.mul_apply, Matrix.transpose_apply, Matrix.of_apply, Matrix.smul_apply,
+      Matrix.one_apply, smul_eq_mul]
+    rw [e, h2]
+    by_cases hii : i = i'
+    · subst hii
+      simp
+    · have : (i : m) ≠ i' := fun h => hii (Subtype.ext h)
+      simp [hii, this]
+  · intro i j
+    rw [← hMdef, ← hMr i.1 i.2 j]
+    rfl
+
+/-- The deficit grows by the number of discarded rows.  The bound `card m ≤ card n` is a rank
+argument and needs `n` nonempty. -/
+theorem reflect_keep_card {m n : Type*} [Fintype m] [DecidableEq m] [Fintype n]
+    (A : Matrix m n ℤ) (hn : 0 < Fintype.card n)
+    (hAA : A * A.transpose = (Fintype.card n : ℤ) • (1 : Matrix m m ℤ)) (keep : Finset m) :
+    Fintype.card m ≤ Fintype.card n ∧ Fintype.card keep = keep.card ∧
+      Fintype.card n - keep.card = (Fintype.card n - Fintype.card m) + (Fintype.card m - keep.card) := by
+  have hc : ((Fintype.card n : ℤ) : ℚ) ≠ 0 := by
+    have : (0 : ℚ) < ((Fintype.card n : ℤ) : ℚ) := by exact_mod_cast hn
+    exact this.ne'
+  have hG := map_cast_gram_rect A _ hAA
+  have hinj : Function.Injective (Matrix.mulVecLin (A.map (Int.cast : ℤ → ℚ)).transpose) := by
+    rw [injective_iff_map_eq_zero]
+    intro x hx
+    rw [Matrix.mulVecLin_apply] at hx
+    have h1 : ((A.map (Int.cast : ℤ → ℚ)) * (A.map (Int.cast : ℤ → ℚ)).transpose) *ᵥ x = 0 := by
+      rw [← Matrix.mulVec_mulVec, hx, Matrix.mulVec_zero]
+    rw [hG, Matrix.smul_mulVec, Matrix.one_mulVec] at h1
+    rcases smul_eq_zero.1 h1 with h | h
+    · exact absurd h hc
+    · exact h
+  have hle := LinearMap.finrank_le_finrank_of_injective hinj
+  rw [Module.finrank_fintype_fun_eq_card, Module.finrank_fintype_fun_eq_card] at hle
+  have hk : keep.card ≤ Fintype.card m := by
+    simpa using Finset.card_le_univ keep
+  refine ⟨hle, by simp, ?_⟩
+  omega
+
 end PrescribedMax

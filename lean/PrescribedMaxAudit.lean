@@ -9,6 +9,8 @@ import PrescribedMax
 #print axioms PrescribedMax.reflectMat_mul_self
 #print axioms PrescribedMax.gram_reflect
 #print axioms PrescribedMax.orth_reflect_iff
+#print axioms PrescribedMax.reflect_keep
+#print axioms PrescribedMax.reflect_keep_card
 #print axioms PrescribedMax.cosets_meet_once
 #print axioms PrescribedMax.card_N
 #print axioms PrescribedMax.symmDiff_N01
