@@ -1,8 +1,8 @@
 # Release record
 
-**Current verdict: ADMITTED for version 1.0.0. Version 1.1.0 is a release candidate and is not yet admitted.**
+**Current verdict: ADMITTED.** Version 1.1.0, 15 December 2026 (Chicago). Jeffery Kline. Admission is a release decision, not peer review or a certificate of correctness. Independent human expert review remains outstanding.
 
-## Version 1.1.0 (candidate)
+## Version 1.1.0
 
 Version 1.1.0 adds a Lean 4 formalization (`lean/`): Lemma 14 in a general form, Proposition 17 through a single-vector certificate, and abstract forms of single steps of Sections 2–6, described at the end of Section 7 of the paper. No theorem or proof of version 1.0.0 changed. The author approved the formalization's scope (the planned statements, with Lemma 14 in a general form, developed on a public `lean` branch) and, on 15 December 2026, the new paper paragraph, the sentence after Proposition 17, the README text and the abstract sentence.
 
@@ -10,7 +10,7 @@ Version 1.1.0 adds a Lean 4 formalization (`lean/`): Lemma 14 in a general form,
 | --- | --- | --- |
 | P1 · Prior work | PASS for the searched scope | Version 1.1.0 makes no new priority claim. A short rescan on 15 December 2026 (GitHub repositories and code, the Hexagon feed, arXiv listings and API, Zenodo) found nothing new ([rescan](audit/P1-RESCAN-2026-12-15-v1.1.0.md)). The P1 PARTIAL of version 1.0.0, accepted by the author, is unchanged. |
 | A1 · Claims and verification | PASS | [Lean statement review](audit/lean/fidelity-review.md): PASS WITH NOTES, required items applied. Cold check of the reader-facing Lean text: [prose check](audit/lean-prose-check.md), PASS WITH FIXES; every required fix applied or recorded there, one wording change approved by the author. |
-| R1 · Reproduction and archive | PENDING (tag, release and Zenodo record) | `make lean` passed in strict mode in GitHub Actions on `main` at caf7fbd ([run 49661219319](https://github.com/jeff-kline/prescribed-maximal-hadamard-sizes/actions/runs/49661219319), 15 December 2026): 47 audited declarations, standard axioms only, no placeholders. `make verify` (MATCH) and `make paper` (PDF SHA-256 recorded in VERIFICATION.md) reproduce from a clean `git archive` extraction of caf7fbd. |
+| R1 · Reproduction and archive | PASS | `make lean` passed in strict mode in GitHub Actions on `main` at caf7fbd ([run 49661219319](https://github.com/jeff-kline/prescribed-maximal-hadamard-sizes/actions/runs/49661219319), 15 December 2026): 47 audited declarations, standard axioms only, no placeholders. `make verify` (MATCH) and `make paper` (PDF SHA-256 recorded in VERIFICATION.md) reproduce from a clean `git archive` extraction of caf7fbd. Annotated tag `v1.1.0` at 236c88a (tagger: the author's GitHub noreply identity); [GitHub release](https://github.com/jeff-kline/prescribed-maximal-hadamard-sizes/releases/tag/v1.1.0) published 15 December 2026 with the author's approval. Zenodo record [10.5281/zenodo.25257488](https://doi.org/10.5281/zenodo.25257488) (all versions 10.5281/zenodo.25249693): its file `jeff-kline/prescribed-maximal-hadamard-sizes-v1.1.0.zip` (1883590 bytes, SHA-256 `b38d8e2ed9c76f58cb09b98d4d153248493d77e8d926b9514fff18173fb932a9`) is byte-identical to the GitHub zipball of the tag, downloaded twice and pinned before the release. The site entry's DOI link was switched to the version 1.1.0 DOI, with one sentence on the formalization (site commit 981109c). |
 
 ## Version 1.0.0
 
