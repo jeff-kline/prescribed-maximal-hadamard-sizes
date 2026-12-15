@@ -277,3 +277,8 @@ The author forwarded a reviewer's comments: provisional grade 4+; three fixes re
 - Section 6.3: "an integral basis of $E$" was inaccurate. The five integer vectors span $E$ over $\mathbb Q$ but have rank 2 modulo 2 (reviewer). The cold check found the gcd of the $5\times5$ minors is 474735475232, so they are not a basis of $E\cap\mathbb Z^{32}$. **Fixed** in the paper and in the script's docstring. The certificate needs only a $\mathbb Q$-spanning set.
 - Cold check `audit/reports/late-edits-check.md`: item 2 PASS. Item 1 PARTIAL: the checker read "forces both versions to be constant and unmarked" as false, using the global bound $|y|\le4b$. On the halves in question, which are off the reflected block columns, $|y|=2|z|\le2b$, and the clause is then true: the versions $y$ and $y\pm4b$ both lie in $[-2b,2b]$ only as the constants $\mp2b$ and $\pm2b$. This was the unstated step, now **made explicit** in the proof. Comma nit fixed.
 - Rebuilt with no warnings or overfull boxes; the new PDF hash is in VERIFICATION.md; `make verify` MATCH.
+
+## 2026-12-15 — cold check of the Lemma 11 marked-set paragraph
+
+- `audit/reports/lemma11-check.md`: PASS, with no error or gap. A hand check plus a brute force over random halves (b = 2, 3, 4; half lengths 6 and 10; 48000 trials) found no second admissible constant giving a different marked set.
+- Documentation items, not yet applied: D1, define "admissible" (including the range $[-2b,2b]$); D2, restrict the majority sentence explicitly to halves off the five reflected block columns; D3, spell out the counting arithmetic; D4, "the constant $v$" vs $v\in V$. Offered to the author.
