@@ -308,3 +308,9 @@ The author forwarded a reviewer's comments: provisional grade 4+; three fixes re
 ## 2026-12-15 — visibility commit (author: "make the visibility commit and push")
 
 - The README status no longer says "Local". The ADMISSION header no longer says "local release candidate", and its repository paragraph no longer calls the repository private. Its wording now holds both before and after the author makes the repository public. No change to claims, paper or code.
+
+## 2026-12-15 — repository made public (author: "make it public. add topics")
+
+- `jeff-kline/prescribed-maximal-hadamard-sizes` was made public at `f9d637c`, after Paper I's v1.0.0 release (DOI 10.5281/zenodo.25249135). Topics: combinatorics, experimental-mathematics, hadamard-matrices, mathematics, partial-hadamard-matrices. Checked that the page and raw README load without signing in, and that the pre-squash commit 6d4226e returns 404.
+- The author reported switching the repository on in Zenodo. The repository's webhook list was still empty when read after that report, so the tag waits for an active `release` hook.
+- Release notes drafted outside the repository: a bold PDF link, then the abstract word for word. The only changes are `\eps` to `\varepsilon` and `--` to an en dash. GitHub render check: 24/24 math spans.
