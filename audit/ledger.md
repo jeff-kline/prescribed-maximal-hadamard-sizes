@@ -256,3 +256,9 @@ The author forwarded a reviewer's comments: provisional grade 4+; three fixes re
   - Backup exposure: a local `pre-push` hook now refuses `pre-squash-backup` and any commit in its history. Tested with a dry run, which refused it.
 - Commit hashes cited in earlier entries and in `audit/reproduction.md` (6d4226e, 4a51e7d, …) are from the squashed history. They are kept only on the local branch `pre-squash-backup`. The tree at the published root commit equals the tree at 2e582d0 plus this ledger and manifest.
 - Root cause, from the review: ignore rules were per extension, and `pdftotext` output was saved as `.txt`. Examiners wrote real scratch paths into their reports. No privacy scan of file contents ran before the first push; `release_audit.py` checks identities, links and wording, not content. The outside reviewer, not the pipeline, caught it.
+
+## 2026-12-15 — fresh repository
+
+- On the author's instruction, the old private repository was renamed to `jeff-kline/prescribed-maximal-hadamard-sizes_DELETE_ME_` (still private, kept for the author to delete). A new private repository was created under the original name `jeff-kline/prescribed-maximal-hadamard-sizes`, and only `main` (982302b, 085d710) was pushed to it.
+- Checked on the server: the new repository has one branch, two commits and no tags, and its activity shows only the branch creation. All six old pushed commits (6d4226e, f75db98, edc46cd, 9b1323c, 91120b4, 3638ab3) return HTTP 422 by short hash, and 6d4226e also by full hash. The old third-party file at `6d4226e` returns 404.
+- The old history remains in the renamed repository until the author deletes it, and on the local branch `pre-squash-backup`, which the pre-push hook blocks.
