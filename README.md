@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Status.** Local release candidate for version 1.0.0, not yet admitted ([release record](ADMISSION.md)). No tag, archive or DOI exists, and no independent human expert has examined the proofs. Sequel to *Partial Hadamard matrices with deficit near* $n^{2/3}$ ([doi:10.5281/zenodo.25221567](https://doi.org/10.5281/zenodo.25221567)).
+**Status.** Release candidate for version 1.0.0, not yet admitted ([release record](ADMISSION.md)). No tag, archive or DOI exists, and no independent human expert has examined the proofs. Sequel to *Partial Hadamard matrices with deficit near* $n^{2/3}$ ([doi:10.5281/zenodo.25221567](https://doi.org/10.5281/zenodo.25221567)).
 
 A partial Hadamard matrix of length $n$ is a set of mutually orthogonal $\pm1$ rows of length $n$. It is maximal if no further $\pm1$ row is orthogonal to all of its rows, and its deficit is $n$ minus its number of rows. [Beder](https://doi.org/10.1016/S0378-3758(98)00020-2) asked which numbers of rows a maximal partial Hadamard matrix of length $n$ can have. We show that there is an absolute constant $c>0$ such that, for every fixed $\varepsilon>0$ and every sufficiently large multiple of four $n$, every integer $d$ with $n^{2/3}(\log n)^{\varepsilon}\le d\le cn$ is the deficit of a maximal partial Hadamard matrix of length $n$. So the proportion of integers in $[n-n^{2/3}(\log n)^{\varepsilon},n)$ that are numbers of rows of maximal matrices tends to one. [Kline's earlier modification](https://doi.org/10.5281/zenodo.25221567) of [Young's construction](https://arxiv.org/abs/2612.12372v1) gives larger orthogonal sets at these lengths, but at lengths $n\equiv4\pmod 8$ the numbers of rows of its maximal matrices are multiples of $4P$ for a prime $P$ near $n^{1/3}$.
 

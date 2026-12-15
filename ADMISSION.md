@@ -2,7 +2,7 @@
 
 Current verdict: NOT YET ADMITTED
 
-December 15, 2026. This is the local release candidate for version 1.0.0 of *Prescribing the size of maximal partial Hadamard matrices*, a sequel to *Partial Hadamard matrices with deficit near* $n^{2/3}$ (doi:10.5281/zenodo.25221567). The author approved the abstract and README introduction on 15 December 2026, and approved four wording changes to both after the audits ([approved text](audit/approved-prose-2026-12-15.md)). Jeffery Kline's [public research standard](https://jeff-kline.github.io/posts/research-program/index.html) governs the release decision. Independent human expert review remains outstanding.
+December 15, 2026. This is the release candidate for version 1.0.0 of *Prescribing the size of maximal partial Hadamard matrices*, a sequel to *Partial Hadamard matrices with deficit near* $n^{2/3}$ (doi:10.5281/zenodo.25221567). The author approved the abstract and README introduction on 15 December 2026, and approved four wording changes to both after the audits ([approved text](audit/approved-prose-2026-12-15.md)). Jeffery Kline's [public research standard](https://jeff-kline.github.io/posts/research-program/index.html) governs the release decision. Independent human expert review remains outstanding.
 
 | Gate | Result | Evidence |
 | --- | --- | --- |
@@ -12,4 +12,4 @@ December 15, 2026. This is the local release candidate for version 1.0.0 of *Pre
 
 Obstacle: Kline's earlier paper (doi:10.5281/zenodo.25221567, Corollary 2) reached only $n^{1/3}(\log n)^{2\varepsilon-1-o(1)}$ sizes near $n$, because deleting whole groups changes the size in steps of $4P$ and a deleted row can usually be put back; Beder's question asks which sizes occur. Reach: MISSING. No second named problem advanced by the reflection step has been checked. On 15 December 2026 the author decided to proceed on the result's standalone merits.
 
-The repository is the private GitHub repository jeff-kline/prescribed-maximal-hadamard-sizes, visible only to the author. The planned archive route is Zenodo's GitHub integration. The author controls repository visibility, public push, tag, release and any result-site update, and enables the integration in Zenodo. Admission requires a public archive with verified version metadata and file identity.
+The repository is jeff-kline/prescribed-maximal-hadamard-sizes on GitHub; its history starts from a clean root commit (see the ledger). The planned archive route is Zenodo's GitHub integration. The author controls repository visibility, public push, tag, release and any result-site update, and enables the integration in Zenodo. Admission requires a public archive with verified version metadata and file identity.

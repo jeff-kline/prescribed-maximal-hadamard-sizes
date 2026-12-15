@@ -304,3 +304,7 @@ The author forwarded a reviewer's comments: provisional grade 4+; three fixes re
   - Item 3, report only: the abstract and introduction do not mention the overlap; the credit is in the earlier-work section and the README What-is-new opening. Left, since the abstract is approved and its claims remain true for general $n$.
   - Item 4 PASS: bibliography entry and links. DOI resolution checked separately (HTTP 200).
 - P1 note: Paper I was released before this paper, so publication order is preserved.
+
+## 2026-12-15 — visibility commit (author: "make the visibility commit and push")
+
+- The README status no longer says "Local". The ADMISSION header no longer says "local release candidate", and its repository paragraph no longer calls the repository private. Its wording now holds both before and after the author makes the repository public. No change to claims, paper or code.
