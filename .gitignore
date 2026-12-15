@@ -36,3 +36,4 @@ audit/search/**/*.txt
 audit/search/**/*.tex
 audit/search/**/*.md
 audit/search/priority/hex_api.json
+.lake/

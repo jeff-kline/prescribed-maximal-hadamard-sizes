@@ -1,0 +1,50 @@
+PASS S1 G_transpose, G_mul_self
+PASS S1 minus_even_iff
+PASS S1 G_sign_even
+PASS S1 G_sign_odd
+PASS S2 reflectMat transpose and square
+PASS S2 gram_reflect
+PASS S2 orth_reflect_iff (identity (Q^T r).c = r.(Q c), no hypotheses needed)
+PASS S3 cosets_meet_once -- 96 cases
+PASS S4 card_N (all r,j for k<=6; 300 samples k=7..10) -- 6660 cases
+PASS S4 symmDiff_N01 (all odd r<2^k, k<=10) -- 1023 (k,r)
+PASS S4 symmDiff_N02 (k>=2)
+PASS S4 jstar_mem (k>=2)
+PASS S5 frob_8_19 via i=(12d)%19 route -- 323196 (N,d) pairs; N<=200
+PASS S5 frob_8_19' (126<=e<5000)
+PASS S5 125 not representable (126 is sharp)
+PASS S6 hit_residue via z,y,x route -- 36705 cases; max of 4mu(x+y+z)-R = 141; the route gives 4mu(x+y+z) <= R+12mu <= R+4mu(mu+3) for mu>=0
+PASS S6 edge mu=1,om=0,J=1,R=7
+PASS S7 marked_unique_NZ (levels on the half-integer grid) -- 20000 random halves
+PASS S7 marked_unique_Lt -- 2898 halves had >1 admissible level; 2898 had two levels differing by 4b (b>0)
+PASS S7 admissible_of_few
+PASS S7 explicit 4b example (c=-2b, xi=0 and xi=4b admissible, both marked sets empty)
+PASS S7 edge: L=0 is never admissible (strict majority of an empty set)
+PASS S8 dev_ge_half (every most-frequent v, ties included) -- 48652 cases, 6002 tight
+PASS S8 dev_two_values
+PASS S9 seed sha256
+PASS S9 C8_orth (24x24 Gram = 32 I)
+PASS S9 C19_orth (13x13 Gram = 32 I)
+PASS S9 C8_sign, C19_sign, shapes 24x32 and 13x32
+PASS S9 C8_cert  a vecMul C8 = 16 u
+PASS S9 C19_cert bc vecMul C19 = 16 u
+PASS S9 sum |u_j| = 2*8141507 = 16283014
+PASS S9 reach_bit: bit 8141507 of reach(weights) is 0 -- bitset length 16283015 bits
+PASS S9 reach sanity: bits 0 and 2T set
+PASS S9 independent signed sums (meet in the middle): no sign vector has u.s=0 -- 28576 and 8192 half sums
+PASS S9 W32_orth (Walsh, 32 I)
+PASS S9 popcount(i&j) = #{t<5 : bit t of i and of j}
+PASS S10 combine_sign/combine_orth/combine_rows (m=4, N=2, 3-row arrays) -- 6 x 8
+PASS S10 reshape identity N X = sum_i (X w_i) W_i (m=4, N=2, 3-row arrays)
+PASS S10 combine_sign/combine_orth/combine_rows (m=8, N=2, 6-row arrays) -- 12 x 16
+PASS S10 reshape identity N X = sum_i (X w_i) W_i (m=8, N=2, 6-row arrays)
+PASS S10 combine_sign/combine_orth/combine_rows (m=32, N=2, C8 and C19) -- 37 x 64
+PASS S10 reshape identity N X = sum_i (X w_i) W_i (m=32, N=2, C8 and C19)
+PASS S10 combine_sign/combine_orth/combine_rows (m=32, N=4, C19 C8 C19 C8) -- 74 x 128
+PASS S10 reshape identity N X = sum_i (X w_i) W_i (m=32, N=4, C19 C8 C19 C8)
+PASS S10 obstruction_of_separating on (C8,C19): u annihilates both kernels (cert), u.s != 0 on signs
+PASS S10 edge: hN : 0 < N is needed (N=0: empty columns, empty rows, A *v x = 0) -- by inspection
+   headline N=32 d=126: a=11 b=2 rows=898
+   headline N=32 d=428: a=6 b=20 rows=596
+PASS headline: rows 24a+13b+32(N-a-b) = 32N-d at N=32, d=126 and d=428 (428+180 = 19*32, tight)
+ALL PASS
