@@ -45,8 +45,8 @@ theorem C19_cert : Matrix.vecMul coefB C19 = (16 : ℤ) • uVec := by
 /-- The reachable-sums bitset: bit `t` is set iff some sub-multiset of `ws` sums to `t`. -/
 def reach (ws : List ℕ) : ℕ := ws.foldl (fun d w => d ||| (d <<< w)) 1
 
-/-- The kernel check (the probe): no subset of `|u_j|` sums to 8141507. -/
 set_option profiler true in
+/-- The kernel check (the probe): no subset of `|u_j|` sums to 8141507. -/
 theorem reach_bit : (reach weights).testBit 8141507 = false := by
   decide +kernel
 
