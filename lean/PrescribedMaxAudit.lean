@@ -42,5 +42,6 @@ import PrescribedMax
 #print axioms PrescribedMax.W32_orth
 #print axioms PrescribedMax.W32_ker
 #print axioms PrescribedMax.deficits_32N
+#print axioms PrescribedMax.deficits_1024
 #print axioms PrescribedMax.deficits_1024_instance
 #print axioms PrescribedMax.deficits_1024_instance_428

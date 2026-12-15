@@ -27,4 +27,29 @@ lemma dot_self_sign {ι : Type*} [Fintype ι] {v : ι → ℤ} (hv : IsSignVec v
   simp only [dotProduct, h]
   simp
 
+/-- Casting a matrix-vector product from `ℤ` to `ℚ`. -/
+theorem cast_mulVec {m n : Type*} [Fintype n] (A : Matrix m n ℤ) (x : n → ℤ) :
+    (A.map (Int.cast : ℤ → ℚ)) *ᵥ (fun j => (x j : ℚ)) = fun i => (((A *ᵥ x) i : ℤ) : ℚ) := by
+  funext i
+  simp [Matrix.mulVec, dotProduct, Matrix.map_apply]
+
+/-- Casting a dot product from `ℤ` to `ℚ`. -/
+theorem dot_cast {n : Type*} [Fintype n] (u s : n → ℤ) :
+    (fun j => (u j : ℚ)) ⬝ᵥ (fun j => (s j : ℚ)) = ((u ⬝ᵥ s : ℤ) : ℚ) := by
+  simp [dotProduct]
+
+/-- A Gram identity over `ℤ` transfers to `ℚ`. -/
+theorem map_cast_gram {n : Type*} [Fintype n] [DecidableEq n] (W : Matrix n n ℤ) (c : ℤ)
+    (h : W * W.transpose = c • (1 : Matrix n n ℤ)) :
+    (W.map (Int.cast : ℤ → ℚ)) * (W.map (Int.cast : ℤ → ℚ)).transpose
+      = (c : ℚ) • (1 : Matrix n n ℚ) := by
+  ext i j
+  have h' := congrArg (Int.cast : ℤ → ℚ) (congrFun (congrFun h i) j)
+  simp only [Matrix.mul_apply, Matrix.transpose_apply, Matrix.map_apply, Matrix.smul_apply,
+    Matrix.one_apply, smul_eq_mul] at h' ⊢
+  by_cases hij : i = j
+  · subst hij
+    simpa using h'
+  · simpa [hij] using h'
+
 end PrescribedMax
