@@ -25,4 +25,17 @@ Clean `git archive 4a51e7d` extraction, fresh venv, no `build/` folder.
 
 The hash `c637f925…` in the table above belongs to the earlier commit 6d4226e.
 
-Note (15 December 2026): the commits 6d4226e and 4a51e7d named above belong to the working history, which was later squashed into one root commit. The replayed trees match the published tree apart from audit records; see `audit/ledger.md`.
+Note (15 December 2026, corrected): the commits 6d4226e and 4a51e7d named above belong to the earlier working history, which was later squashed. After them, the paper, its PDF and the README changed: the introduction now states the tail placement and the parameter regime, Proposition 12 states the primes, and a display was split. The audit records changed too. Those two replays are therefore superseded by the replay of the published commit below. An earlier version of this note said the trees differed only in audit records, and that was wrong.
+
+## Replay of commit 4fca81b (published history)
+
+Clean `git archive 4fca81b` extraction, fresh venv, no `build/` folder.
+
+| Step | Result |
+| --- | --- |
+| `make -s verify PYTHON=.venv/bin/python` | `Verification transcript MATCH` |
+| `make -s paper` | exit 0, no overfull boxes; `paper/main.pdf` SHA-256 `abbf90dcf1f3e82b2ee8381921c15c627e22f68cd956daf94d476b700d3d0d8b`, equal to VERIFICATION.md |
+| `make -s verify-node` | `Node transcript MATCH` |
+| `shasum -a 256 -c MANIFEST.sha256` | all 219 entries OK |
+
+The commit that adds this section changes only audit records (this file, the ledger and the manifest). The paper, code and README are the same as in 4fca81b.

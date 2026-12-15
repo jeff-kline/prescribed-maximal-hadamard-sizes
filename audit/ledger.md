@@ -262,3 +262,9 @@ The author forwarded a reviewer's comments: provisional grade 4+; three fixes re
 - On the author's instruction, the old private repository was renamed to `jeff-kline/prescribed-maximal-hadamard-sizes_DELETE_ME_` (still private, kept for the author to delete). A new private repository was created under the original name `jeff-kline/prescribed-maximal-hadamard-sizes`, and only `main` (982302b, 085d710) was pushed to it.
 - Checked on the server: the new repository has one branch, two commits and no tags, and its activity shows only the branch creation. All six old pushed commits (6d4226e, f75db98, edc46cd, 9b1323c, 91120b4, 3638ab3) return HTTP 422 by short hash, and 6d4226e also by full hash. The old third-party file at `6d4226e` returns 404.
 - The old history remains in the renamed repository until the author deletes it, and on the local branch `pre-squash-backup`, which the pre-push hook blocks.
+
+## 2026-12-15 — old repository deleted; third outside feedback
+
+- The author deleted `jeff-kline/prescribed-maximal-hadamard-sizes_DELETE_ME_`; the name no longer resolves. Old commits return HTTP 422 on the new repository. The history problem no longer blocks publication.
+- Third outside feedback (still 4+): the reviewer confirmed 4fca81b passes the manifest, Python and Node checks, and rebuilds byte-identical. One correction: the note in `audit/reproduction.md` said the earlier replays differed from the current tree only in audit records, which was wrong because the paper, PDF and README had changed. **Fixed**: the note is corrected, and a fresh clean replay of 4fca81b is recorded (all checks pass; PDF abbf90dc…).
+- The reviewer suggested GitHub About text. I proposed a wording to the author; About is not set until approved.
