@@ -294,3 +294,13 @@ The author forwarded a reviewer's comments: provisional grade 4+; three fixes re
 - The changes after the recheck are a rename only: shift/$s$ became level/$\xi$, and "marked sets" became "core marked sets". Checked by diff against the rechecked text.
 - An intermediate global substitution briefly changed the three pre-existing $\nu$ in Sections 3 and 7; they were restored before the build. The diff against the last commit touches only the Lemma 11 statement and proof lines.
 - Rebuilt: 17 pages, no warnings or overfull boxes; the new PDF hash is in VERIFICATION.md.
+
+## 2026-12-15 — Paper I cited (author approved)
+
+- Paper I was released as v1.0.0 with DOI 10.5281/zenodo.25249135, which resolves to Zenodo record 25249135. The author approved citing it with the proposed sentence. Added to the paper's earlier-work subsection (bibliography key `kline-deficits`), the README What-is-new opening and Earlier work (DOI links), and the P1 row of ADMISSION.md. The approved abstract and README introduction are unchanged.
+- Cold check `audit/claims-paper1-citation.md`. Findings and dispositions:
+  - Item 1, PARTIAL: "every deficit up to a constant multiple of $h$" in the README Earlier work and ADMISSION is false as read (1–7, 9–11 and 13 never occur). **Fixed** to "the deficits up to …".
+  - Item 2 PASS: at $n=bh$ with $h$ a Hadamard order, Paper I contains Theorem 1, since $c\le1/64$.
+  - Item 3, report only: the abstract and introduction do not mention the overlap; the credit is in the earlier-work section and the README What-is-new opening. Left, since the abstract is approved and its claims remain true for general $n$.
+  - Item 4 PASS: bibliography entry and links. DOI resolution checked separately (HTTP 200).
+- P1 note: Paper I was released before this paper, so publication order is preserved.

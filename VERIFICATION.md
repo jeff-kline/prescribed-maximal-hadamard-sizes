@@ -17,6 +17,6 @@ The release manifest gives SHA-256 digests of the tracked files. Run `shasum -a 
 
 ## Candidate record
 
-The working notes and inputs given to the reviewers are frozen in [`audit/inputs/`](audit/inputs/) with SHA-256 digests ([proof examinations](audit/INPUTS-2026-12-15.sha256), [assembled paper](audit/inputs/assembled.sha256)). Copies of Young's TeX source and the third-party papers downloaded during the priority search are not redistributed; their digests are in [`audit/THIRD-PARTY-LOCAL.sha256`](audit/THIRD-PARTY-LOCAL.sha256). The reading copy `paper/main.pdf` has SHA-256 `ae357a79f66928367103edb969d9520af4def5cc6768e7b260bc331c5978535f`.
+The working notes and inputs given to the reviewers are frozen in [`audit/inputs/`](audit/inputs/) with SHA-256 digests ([proof examinations](audit/INPUTS-2026-12-15.sha256), [assembled paper](audit/inputs/assembled.sha256)). Copies of Young's TeX source and the third-party papers downloaded during the priority search are not redistributed; their digests are in [`audit/THIRD-PARTY-LOCAL.sha256`](audit/THIRD-PARTY-LOCAL.sha256). The reading copy `paper/main.pdf` has SHA-256 `9c0fb3fd40e1d002937687e65905c38ab5ca082c8eba8b0422c5ec2675c7e60a`.
 
 No Lean formalization accompanies this paper. The Lean code of Kline's earlier paper (doi:10.5281/zenodo.25221567) concerns that paper's results and does not cover Theorems 1 and 3 here.
