@@ -270,8 +270,9 @@ theorem reflect_keep {m n : Type*} [Fintype m] [DecidableEq m] [Fintype n] [Deci
     · have : (i : m) ≠ i' := fun h => hii (Subtype.ext h)
       simp [hii, this]
   · intro i j
-    rw [← hMdef, ← hMr i.1 i.2 j]
-    rfl
+    rw [← hMdef]
+    simp only [Matrix.of_apply]
+    rw [hMr i.1 i.2 j]
 
 /-- The deficit grows by the number of discarded rows.  The bound `card m ≤ card n` is a rank
 argument and needs `n` nonempty. -/
