@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Status.** Release candidate for version 1.0.0, not yet admitted ([release record](ADMISSION.md)). No tag, archive or DOI exists, and no independent human expert has examined the proofs. Sequel to *Partial Hadamard matrices with deficit near* $n^{2/3}$ ([doi:10.5281/zenodo.25221567](https://doi.org/10.5281/zenodo.25221567)).
+**Status: version 1.0.0 admitted 2026-12-15.** Tag [`v1.0.0`](https://github.com/jeff-kline/prescribed-maximal-hadamard-sizes/releases/tag/v1.0.0), version DOI [10.5281/zenodo.25249694](https://doi.org/10.5281/zenodo.25249694), all versions [10.5281/zenodo.25249693](https://doi.org/10.5281/zenodo.25249693). The archive has been verified. Admission is a release decision, not peer review; independent expert review is pending. Sequel to *Partial Hadamard matrices with deficit near* $n^{2/3}$ ([doi:10.5281/zenodo.25221567](https://doi.org/10.5281/zenodo.25221567)). [Release record](ADMISSION.md)
 
 A partial Hadamard matrix of length $n$ is a set of mutually orthogonal $\pm1$ rows of length $n$. It is maximal if no further $\pm1$ row is orthogonal to all of its rows, and its deficit is $n$ minus its number of rows. [Beder](https://doi.org/10.1016/S0378-3758(98)00020-2) asked which numbers of rows a maximal partial Hadamard matrix of length $n$ can have. We show that there is an absolute constant $c>0$ such that, for every fixed $\varepsilon>0$ and every sufficiently large multiple of four $n$, every integer $d$ with $n^{2/3}(\log n)^{\varepsilon}\le d\le cn$ is the deficit of a maximal partial Hadamard matrix of length $n$. So the proportion of integers in $[n-n^{2/3}(\log n)^{\varepsilon},n)$ that are numbers of rows of maximal matrices tends to one. [Kline's earlier modification](https://doi.org/10.5281/zenodo.25221567) of [Young's construction](https://arxiv.org/abs/2612.12372v1) gives larger orthogonal sets at these lengths, but at lengths $n\equiv4\pmod 8$ the numbers of rows of its maximal matrices are multiples of $4P$ for a prime $P$ near $n^{1/3}$.
 
@@ -38,5 +38,9 @@ Young introduced the two-block construction, a square $\pm1$ core with a prescri
 Run `make verify PYTHON=/path/to/python3` (standard library only, about 7 seconds on one core) and compare with the [expected transcript](code/checks/expected.txt). The original Node.js checks of the working notes run with `make verify-node` and are optional; they overlap with the Python checks, and their scope limits are listed in the verification details. Run `make paper` with pdfLaTeX to rebuild the paper. [Verification details](VERIFICATION.md). There is no Lean formalization of this paper; the Lean code of Kline's earlier paper does not cover these results.
 
 Jeffery Kline directed the work and used AI in deriving, checking and writing it. Process-separated AI reviews checked the proofs and the certificate; they are not independent expert peer review, and no independent human expert has examined the proofs. [Audit ledger](audit/ledger.md)
+
+## Citation
+
+Jeffery Kline, *Prescribing the size of maximal partial Hadamard matrices*, version 1.0.0, [doi:10.5281/zenodo.25249694](https://doi.org/10.5281/zenodo.25249694). All versions: [doi:10.5281/zenodo.25249693](https://doi.org/10.5281/zenodo.25249693). See the [citation metadata](CITATION.cff) and [correction policy](CORRECTIONS.md).
 
 The paper and code are available under GPL-3.0-only. [License](LICENSE) · [Citation metadata](CITATION.cff) · [Corrections and versions](CORRECTIONS.md)

@@ -314,3 +314,9 @@ The author forwarded a reviewer's comments: provisional grade 4+; three fixes re
 - `jeff-kline/prescribed-maximal-hadamard-sizes` was made public at `f9d637c`, after Paper I's v1.0.0 release (DOI 10.5281/zenodo.25249135). Topics: combinatorics, experimental-mathematics, hadamard-matrices, mathematics, partial-hadamard-matrices. Checked that the page and raw README load without signing in, and that the pre-squash commit 6d4226e returns 404.
 - The author reported switching the repository on in Zenodo. The repository's webhook list was still empty when read after that report, so the tag waits for an active `release` hook.
 - Release notes drafted outside the repository: a bold PDF link, then the abstract word for word. The only changes are `\eps` to `\varepsilon` and `--` to an en dash. GitHub render check: 24/24 math spans.
+
+## 2026-12-15 — archived and admitted (author: "tag and release v1.0.0"; admission bundle "approved")
+
+- The tag `v1.0.0` (annotated, noreply tagger) points to 5f5b7f6. The GitHub Release was created, and Zenodo record 25249694 was published (version DOI 10.5281/zenodo.25249694, concept 10.5281/zenodo.25249693). The Zenodo file is byte-identical to the GitHub zipball pinned before the release. On its extraction, `make verify` prints MATCH, two `make paper` runs give the tagged PDF, and every manifest digest checks. Archived-state audit: 11 pass.
+- Site entry (approved text) pushed as jeff-kline.github.io c07a8d3. The Pages build was verified and the live entry read back (title, blurb, repository link, version DOI).
+- Living records: README status and a Citation section; CITATION.cff with the DOI and release date; the title page with the version and DOI (rebuilt); the ADMISSION verdict, R1 PASS and the repository paragraph; a CORRECTIONS versions entry; VERIFICATION with the living and tagged PDF hashes.
