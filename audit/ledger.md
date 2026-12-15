@@ -241,3 +241,18 @@ The author forwarded a reviewer's comments: provisional grade 4+; three fixes re
 
 - The author approved ("yes"): squash the history into one commit, then delete and recreate the private repository with only that commit. This removes from GitHub the 16 third-party texts and the unredacted reports that were in earlier commits.
 - The old history is kept on the local branch `pre-squash-backup` (tip 2e582d0), which is never pushed. The commits described above by hash (6d4226e … 2e582d0) are on that branch.
+
+## 2026-12-15 — correction to the previous entry; fresh history review
+
+- **Correction.** The previous entry says the repository would be deleted and recreated. That did not happen. The author declined the `delete_repo` permission and then chose "force push, no delete". The single commit 982302b was force-pushed to the existing private repository, with a lease on 3638ab3.
+- At the author's request, a fresh reviewer examined the incident: `audit/reports/history-review.md`. Findings:
+  - **Blocking before public:** GitHub still serves the pushed old commits by hash (6d4226e, f75db98, edc46cd, 9b1323c, 91120b4, 3638ab3), and the first three contain the 16 third-party texts and the unredacted reports. The repository's activity feed also records the force-push. Removing them needs the author: delete and recreate the repository, or ask GitHub Support to purge the unreachable commits. A full clone made by the outside reviewer at 3638ab3 probably also exists.
+  - The current tree is clean. A scan of all 221 tracked files and the PDF streams found no email addresses, absolute paths, session ids or tokens. Nothing needed was lost in the squash; MANIFEST 220/220, report sums 10/10, `make verify` MATCH, and the PDF byte-identical.
+  - D1: `priority/hex_api.json` was a Hexagon sign-in HTML page saved under a JSON name. It is now **untracked**, with its digest recorded.
+  - D2: `audit/search/aim-026.md` was a copied problem-catalogue page with no recorded source. It is now **untracked**, with its digest recorded.
+  - D3: the Hexagon RSS dumps (51 full abstracts each, licence not established) and two Hexagon API records (abstracts, author identifiers) are now **reduced** to titles, links, dates, categories and version fields. The full copies are kept locally as `*.full.*`, with digests recorded. The reduced RSS files are JSON but keep their `.xml` names, so the query logs still resolve. Zenodo search dumps are kept as they are: Zenodo publishes record metadata under CC0.
+  - D4: relative links in the frozen inputs show local folder names, and line 31 names the tooling venv. These are cosmetic and accepted.
+  - Fragile ignore rules: replaced with broad rules (`audit/search/**/*.txt`, `*.tex`, `*.md`, `*.full.*`) so that newly fetched third-party text is ignored by default.
+  - Backup exposure: a local `pre-push` hook now refuses `pre-squash-backup` and any commit in its history. Tested with a dry run, which refused it.
+- Commit hashes cited in earlier entries and in `audit/reproduction.md` (6d4226e, 4a51e7d, …) are from the squashed history. They are kept only on the local branch `pre-squash-backup`. The tree at the published root commit equals the tree at 2e582d0 plus this ledger and manifest.
+- Root cause, from the review: ignore rules were per extension, and `pdftotext` output was saved as `.txt`. Examiners wrote real scratch paths into their reports. No privacy scan of file contents ran before the first push; `release_audit.py` checks identities, links and wording, not content. The outside reviewer, not the pipeline, caught it.

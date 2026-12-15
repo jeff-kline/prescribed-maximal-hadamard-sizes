@@ -29,3 +29,10 @@ audit/search/priority/p_1910.txt
 audit/search/priority/p_2312.txt
 audit/search/priority/p_2603.txt
 audit/search/priority/p_2610.txt
+# Broad rules (2026-12-15, after the history review): third-party material fetched during
+# searches is kept locally only. Files already tracked are unaffected by these rules.
+audit/search/**/*.full.*
+audit/search/**/*.txt
+audit/search/**/*.tex
+audit/search/**/*.md
+audit/search/priority/hex_api.json

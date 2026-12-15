@@ -24,3 +24,5 @@ Clean `git archive 4a51e7d` extraction, fresh venv, no `build/` folder.
 | `shasum -a 256 -c MANIFEST.sha256` | all 219 entries OK |
 
 The hash `c637f925…` in the table above belongs to the earlier commit 6d4226e.
+
+Note (15 December 2026): the commits 6d4226e and 4a51e7d named above belong to the working history, which was later squashed into one root commit. The replayed trees match the published tree apart from audit records; see `audit/ledger.md`.
