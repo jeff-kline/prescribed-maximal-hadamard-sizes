@@ -9,8 +9,8 @@ Version 1.1.0 adds a Lean 4 formalization (`lean/`): Lemma 14 in a general form,
 | Gate | State | Evidence |
 | --- | --- | --- |
 | P1 · Prior work | PASS for the searched scope | Version 1.1.0 makes no new priority claim. A short rescan on 15 December 2026 (GitHub repositories and code, the Hexagon feed, arXiv listings and API, Zenodo) found nothing new ([rescan](audit/P1-RESCAN-2026-12-15-v1.1.0.md)). The P1 PARTIAL of version 1.0.0, accepted by the author, is unchanged. |
-| A1 · Claims and verification | PENDING | [Lean statement review](audit/lean/fidelity-review.md): PASS WITH NOTES, required items applied. Cold check of the reader-facing Lean text: [prose check](audit/lean-prose-check.md). |
-| R1 · Reproduction and archive | PENDING | `make lean` in GitHub Actions on the candidate commit; `make verify` and `make paper` from a clean extraction; tag, release and Zenodo record. |
+| A1 · Claims and verification | PASS | [Lean statement review](audit/lean/fidelity-review.md): PASS WITH NOTES, required items applied. Cold check of the reader-facing Lean text: [prose check](audit/lean-prose-check.md), PASS WITH FIXES; every required fix applied or recorded there, one wording change approved by the author. |
+| R1 · Reproduction and archive | PENDING (tag, release and Zenodo record) | `make lean` passed in strict mode in GitHub Actions on `main` at caf7fbd ([run 49661219319](https://github.com/jeff-kline/prescribed-maximal-hadamard-sizes/actions/runs/49661219319), 15 December 2026): 47 audited declarations, standard axioms only, no placeholders. `make verify` (MATCH) and `make paper` (PDF SHA-256 recorded in VERIFICATION.md) reproduce from a clean `git archive` extraction of caf7fbd. |
 
 ## Version 1.0.0
 
