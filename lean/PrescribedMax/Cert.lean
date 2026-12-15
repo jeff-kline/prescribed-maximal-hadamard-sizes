@@ -83,12 +83,9 @@ theorem selSum_ofFn : ∀ (n : ℕ) (f : Fin n → ℕ) (ε : ℕ → Bool),
   | 0, f, ε => by simp [selSum]
   | n + 1, f, ε => by
     rw [List.ofFn_succ, selSum, Fin.sum_univ_succ]
-    first
-    | exact congrArg₂ (· + ·) (by simp)
-        (selSum_ofFn n (fun j => f j.succ) (fun p => ε (p + 1)))
-    | (congr 1
-       · simp
-       · exact selSum_ofFn n (fun j => f j.succ) (fun p => ε (p + 1)))
+    have ih := selSum_ofFn n (fun j => f j.succ) (fun p => ε (p + 1))
+    rw [ih]
+    rfl
 
 theorem weights_eq : weights = List.ofFn (fun j : Fin 32 => (uVec j).natAbs) := by
   decide +kernel
