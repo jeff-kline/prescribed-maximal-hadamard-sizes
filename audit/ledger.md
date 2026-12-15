@@ -268,3 +268,5 @@ The author forwarded a reviewer's comments: provisional grade 4+; three fixes re
 - The author deleted `jeff-kline/prescribed-maximal-hadamard-sizes_DELETE_ME_`; the name no longer resolves. Old commits return HTTP 422 on the new repository. The history problem no longer blocks publication.
 - Third outside feedback (still 4+): the reviewer confirmed 4fca81b passes the manifest, Python and Node checks, and rebuilds byte-identical. One correction: the note in `audit/reproduction.md` said the earlier replays differed from the current tree only in audit records, which was wrong because the paper, PDF and README had changed. **Fixed**: the note is corrected, and a fresh clean replay of 4fca81b is recorded (all checks pass; PDF abbf90dc…).
 - The reviewer suggested GitHub About text. I proposed a wording to the author; About is not set until approved.
+
+- About field set on the private repository with the approved text (recorded in `audit/approved-prose-2026-12-15.md`).
