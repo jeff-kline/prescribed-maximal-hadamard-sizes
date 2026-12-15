@@ -1,4 +1,4 @@
-.PHONY: verify verify-node paper
+.PHONY: verify verify-node lean paper
 PYTHON ?= python3
 NODE ?= node
 PDFLATEX ?= pdflatex
@@ -23,6 +23,10 @@ verify-node:
 	@cat build/verification-node.txt
 	@diff -u code/checks/expected-node.txt build/verification-node.txt
 	@echo 'Node transcript MATCH'
+
+# Lean 4 formalization (Lean v4.36.0, Mathlib pinned in lean/lake-manifest.json); needs elan and network access.
+lean:
+	cd lean && lake exe cache get && lake build PrescribedMax && lake env lean PrescribedMaxAudit.lean
 
 paper:
 	@mkdir -p build

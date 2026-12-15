@@ -170,7 +170,7 @@ rec("S8 dev_two_values", okt)
 SHA = "2e19e1d436f8d2b3b2d00bae49f10792a337672d27be5dd3fc721e68181a9ec2"
 raw = (root / "code/data/seed-pair-8-19.json").read_bytes()
 rec("S9 seed sha256", hashlib.sha256(raw).hexdigest() == SHA)
-d = json.loads(raw); w = json.loads((pathlib.Path(__file__).resolve().parent / "witness.json").read_text())
+d = json.loads(raw); w = json.loads((pathlib.Path(__file__).resolve().parents[2] / "code/data/prop17-single-vector.json").read_text())
 mk = lambda masks: [[-1 if (m >> j) & 1 else 1 for j in range(32)] for m in masks]
 C8, C19 = mk(d["A"]), mk(d["B"]); u, a, bc = w["u"], w["A_coeffs"], w["B_coeffs"]
 gm = lambda C: all(sum(x * y for x, y in zip(C[i], C[k])) == (32 if i == k else 0) for i in range(len(C)) for k in range(len(C)))

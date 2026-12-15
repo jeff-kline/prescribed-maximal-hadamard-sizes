@@ -2,18 +2,13 @@ cff-version: 1.2.0
 message: "Please cite the version DOI of the release you use."
 title: "Prescribing the size of maximal partial Hadamard matrices"
 type: software
-version: "1.0.0"
+version: "1.1.0"
 repository-code: "https://github.com/jeff-kline/prescribed-maximal-hadamard-sizes"
 authors:
   - family-names: Kline
     given-names: Jeffery
 license: GPL-3.0-only
-date-released: 2026-12-15
-doi: "10.5281/zenodo.25249694"
 identifiers:
-  - type: doi
-    value: "10.5281/zenodo.25249694"
-    description: "Version 1.0.0"
   - type: doi
     value: "10.5281/zenodo.25249693"
     description: "All versions"
@@ -23,3 +18,4 @@ keywords:
   - maximal partial Hadamard matrices
   - switching operations
   - primes in short intervals
+  - Lean 4

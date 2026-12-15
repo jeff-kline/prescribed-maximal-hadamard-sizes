@@ -1,6 +1,20 @@
 # Release record
 
-**Current verdict: ADMITTED.** Version 1.0.0, 15 December 2026 (Chicago). Jeffery Kline. Admission is a release decision, not peer review or a certificate of correctness. Independent human expert review remains outstanding.
+**Current verdict: ADMITTED for version 1.0.0. Version 1.1.0 is a release candidate and is not yet admitted.**
+
+## Version 1.1.0 (candidate)
+
+Version 1.1.0 adds a Lean 4 formalization (`lean/`): Lemma 14 in a general form, Proposition 17 through a single-vector certificate, and abstract forms of single steps of Sections 2–6, described at the end of Section 7 of the paper. No theorem or proof of version 1.0.0 changed. The author approved the formalization's scope (the planned statements, with Lemma 14 in a general form, developed on a public `lean` branch) and, on 15 December 2026, the new paper paragraph, the sentence after Proposition 17, the README text and the abstract sentence.
+
+| Gate | State | Evidence |
+| --- | --- | --- |
+| P1 · Prior work | PASS for the searched scope | Version 1.1.0 makes no new priority claim. A short rescan on 15 December 2026 (GitHub repositories and code, the Hexagon feed, arXiv listings and API, Zenodo) found nothing new ([rescan](audit/P1-RESCAN-2026-12-15-v1.1.0.md)). The P1 PARTIAL of version 1.0.0, accepted by the author, is unchanged. |
+| A1 · Claims and verification | PENDING | [Lean statement review](audit/lean/fidelity-review.md): PASS WITH NOTES, required items applied. Cold check of the reader-facing Lean text: [prose check](audit/lean-prose-check.md). |
+| R1 · Reproduction and archive | PENDING | `make lean` in GitHub Actions on the candidate commit; `make verify` and `make paper` from a clean extraction; tag, release and Zenodo record. |
+
+## Version 1.0.0
+
+**Verdict: ADMITTED.** Version 1.0.0, 15 December 2026 (Chicago). Jeffery Kline. Admission is a release decision, not peer review or a certificate of correctness. Independent human expert review remains outstanding.
 
 December 15, 2026. This is the record for version 1.0.0 of *Prescribing the size of maximal partial Hadamard matrices*, a sequel to *Partial Hadamard matrices with deficit near* $n^{2/3}$ (doi:10.5281/zenodo.25221567). The author approved the abstract and README introduction on 15 December 2026, and approved four wording changes to both after the audits ([approved text](audit/approved-prose-2026-12-15.md)). Jeffery Kline's [public research standard](https://jeff-kline.github.io/posts/research-program/index.html) governs the release decision. Independent human expert review remains outstanding.
 

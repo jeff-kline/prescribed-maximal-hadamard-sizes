@@ -1,20 +1,20 @@
 # Lean brief: Paper II ("Prescribing the size of maximal partial Hadamard matrices"), version 1.1.0, Tier A
 
-Worktree: `/Users/klinellc/Documents/hm-ai/prescribed-maximal-hadamard-sizes-lean`, branch `lean` of the public repository `jeff-kline/prescribed-maximal-hadamard-sizes`. The owner approved Tier A on a public `lean` branch (2026-12-15).
+Worktree: `a separate worktree of this repository`, branch `lean` of the public repository `jeff-kline/prescribed-maximal-hadamard-sizes`. The owner approved Tier A on a public `lean` branch (2026-12-15).
 
-Toolchain `leanprover/lean4:v4.36.0`, Mathlib `v4.36.0` (rev `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`). Read-only Mathlib source for name lookups (use `rg`): `/private/tmp/claude-501/s/302803125284/scratchpad/mathlib-src/mathlib4-fc4f59e577feb1a4956671bc04ac18aaaf8cd842/`. There is no local Lean: compile through GitHub Actions only.
+Toolchain `leanprover/lean4:v4.36.0`, Mathlib `v4.36.0` (rev `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`). Read-only Mathlib source for name lookups (use `rg`): `a local unpacked copy of that Mathlib revision`. There is no local Lean: compile through GitHub Actions only.
 
 Read first:
-- the plan: `/Users/klinellc/Documents/hm-ai/prescribed-maximal-hadamard-sizes_archives/lean-plan-v1.1.0.md` (scope table §2, certificate §4);
+- the plan: `the release plan (kept outside the repository)` (scope table §2, certificate §4);
 - the paper: `paper/main.tex` in this worktree (Sections 3, 5 Prop 10, 6.1 Lemma 11, 6.2 Lemma 14, 6.3 Prop 17);
-- the certificate: `/Users/klinellc/Documents/hm-ai/reviews/paper-ii-s9-single-vector-2026-12-15/` (`handoff.md`, `witness.json`, `verify.py`) and the seed arrays `code/data/seed-pair-8-19.json` (each row a 32-bit mask, bit j set when column j is −1);
-- the model formalization to copy from (same owner, GPL-3.0-only, same toolchain): `/Users/klinellc/Documents/hm-ai/partial-hadamard-two-thirds_release/lean/` (`lakefile.toml`, `lake-manifest.json`, `lean-toolchain`, `PartialHad/Basic.lean`, `PartialHad/Tensor.lean`, `PartialHad/Seed.lean` for the `goZero` soundness pattern, `PartialHadAudit.lean`) and its CI workflow `/Users/klinellc/Documents/hm-ai/partial-hadamard-two-thirds_release/.github/workflows/lean.yml`.
+- the certificate: `the certificate files (now `code/data/prop17-single-vector.json`)` (`handoff.md`, `witness.json`, `verify.py`) and the seed arrays `code/data/seed-pair-8-19.json` (each row a 32-bit mask, bit j set when column j is −1);
+- the model formalization to copy from (same owner, GPL-3.0-only, same toolchain): ``lean/` of `jeff-kline/partial-hadamard-two-thirds`` (`lakefile.toml`, `lake-manifest.json`, `lean-toolchain`, `PartialHad/Basic.lean`, `PartialHad/Tensor.lean`, `PartialHad/Seed.lean` for the `goZero` soundness pattern, `PartialHadAudit.lean`) and its CI workflow ``.github/workflows/lean.yml` of that repository`.
 
 ## Rules
 
 - Python only through `~/.venvs/claude/bin/python` (with `-I`), never the system interpreter.
 - Commit with the repository-local identity (already set: `Jeff Kline <2778446+jeff-kline@users.noreply.github.com>`). End commit messages with `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`.
-- Push only the `lean` branch: `git push -u origin lean`. Never push `main` or any other branch (a pre-push hook refuses `pre-squash-backup`; never touch it), never tag, never change repository settings, never edit files outside this worktree except your own scratch files under `/private/tmp/claude-501/s/813977115051/scratchpad/lean-lane/`.
+- Push only the `lean` branch: `git push -u origin lean`. Never push `main` or any other branch (a pre-push hook refuses `pre-squash-backup`; never touch it), never tag, never change repository settings, never edit files outside this worktree except your own scratch files under `a private scratch directory`.
 - No `axiom`, no `native_decide`, no `admit`. `sorry` only while `lean/ALLOW_SORRY` exists.
 - Batch work: write whole files, push once, wait for the run with `gh run watch <id> --exit-status --repo jeff-kline/prescribed-maximal-hadamard-sizes` (as a tracked background job), read the whole log, fix every error in one push. At most 4 CI runs per round. If the same declaration fails in 3 consecutive runs, stop and report it.
 - Hand back only after the CI outcome is known. Report: commits, run IDs with duration and outcome, remaining `sorry`s, every statement you changed from this brief (with the reason), and tokens if visible.
