@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/vkebXMM1JGorec85JhNlZyr1SLQ</id>
+  <title>arXiv Query: search_query=abs:Hadamard AND abs:switching AND abs:"partial"&amp;id_list=&amp;start=0&amp;max_results=50</title>
+  <updated>2026-12-15T13:16:00Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:Hadamard+AND+(abs:switching+AND+abs:%22partial%22)&amp;start=0&amp;max_results=50&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2603.15836v2</id>
+    <title>Programmable pixel-mode linear interferometers using multi-plane light conversion</title>
+    <updated>2026-08-16T20:15:29Z</updated>
+    <link href="https://arxiv.org/abs/2603.15836v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.15836v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Programmable linear optical interferometers are a core primitive in optical signal processing, quantum information processing, and photonic computing. Existing photonic-integrated implementations realize arbitrary $M$-mode unitaries using Mach--Zehnder-interferometer meshes whose footprint and accumulated loss scale with $O(M^2)$ optical components. Here we analyze and experimentally demonstrate a programmable architecture for implementing linear optical transformations directly on spatially tiled free-space {\em pixel modes} using multi-plane light conversion (MPLC). In this architecture, $M$ spatial modes arranged on a transverse lattice undergo a unitary transformation and are mapped to $M$ output modes of identical geometry through a sequence of programmable phase masks separated by free-space propagation segments. Numerical simulations show that arbitrary $M$-mode unitaries can be compiled to a desired high fidelity using a number of phase planes that scales approximately linearly with $M$. Using a spatial-light-modulator-based MPLC, we experimentally demonstrate programmable interferometers acting on up to $16$ spatial pixel modes, including tunable beamsplitters, Hadamard unitaries, spatial permutations, and partial unitaries on select subsets of modes. These results establish MPLC-based pixel-mode interferometers as a promising architecture for programmable linear optics with applications in classical and quantum optical interconnects, photonic switching, and quantum information processing.</summary>
+    <category term="physics.optics" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-16T19:08:38Z</published>
+    <arxiv:comment>21 pages, 22 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.optics"/>
+    <author>
+      <name>Mushkan Sureka</name>
+    </author>
+    <author>
+      <name>Itay Ozer</name>
+    </author>
+    <author>
+      <name>Wenhua He</name>
+    </author>
+    <author>
+      <name>Michael R. Grace</name>
+    </author>
+    <author>
+      <name>Chaohan Cui</name>
+    </author>
+    <author>
+      <name>Saikat Guha</name>
+    </author>
+  </entry>
+</feed>

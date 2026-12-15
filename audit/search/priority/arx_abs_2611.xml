@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/JEJLNKeTpe/4UgLS8bUlA/ho/Ck</id>
+  <title>arXiv Query: search_query=&amp;id_list=2611.18296&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-15T13:19:53Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2611.18296" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2611.18296v1</id>
+    <title>From Butson Hadamard switching to graph switching and back</title>
+    <updated>2026-11-13T15:21:49Z</updated>
+    <link href="https://arxiv.org/abs/2611.18296v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.18296v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Switching is a local operation that preserves specified properties of a combinatorial object. It has been used to derive constructions of inequivalent Hadamard matrices and nonisomorphic cospectral graphs. In this paper we investigate the relation between these constructions for real and Butson Hadamard matrices. We show that, while equivalent matrices have isomorphic associated graphs, the converse can fail for Butson matrices. We prove that a character decomposition determines the graph spectrum from the singular values of entrywise powers. For prime phase, we also observe that the spectrum depends only on the order and phase; for composite phase, a switching preserving the Butson property can change it. We show that Orrick's closed-quadruple and Hall-set switchings correspond to Wang-Qiu-Hu switching, up to graph isomorphism. Going in the other direction, we characterise when the Godsil-McKay and Wang-Qiu-Hu reflections preserve the Butson property and give phase-multiplicity conditions for the corresponding graph switchings. Finally we also relate block switching to cyclic graph switching under a phase-balance condition, automatic at prime phase. These results provide a basis for transferring tools and techniques between matrix switching and graph switching.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-13T15:21:49Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Aida Abiad</name>
+    </author>
+    <author>
+      <name>Ronan Egan</name>
+    </author>
+    <author>
+      <name>Stef Mohnen</name>
+    </author>
+  </entry>
+</feed>

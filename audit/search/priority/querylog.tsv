@@ -1,0 +1,134 @@
+2026-12-15T13:12:53Z	200	https://arxiv.org/abs/2612.12372	   36880 bytes	arxiv_young_abs.html
+2026-12-15T13:12:53Z	404	https://arxiv.org/abs/2612.12372v2	    6782 bytes	arxiv_young_v2.html
+2026-12-15T13:12:53Z	200	http://export.arxiv.org/api/query?search_query=all:%22partial+Hadamard%22&max_results=100&sortBy=submittedDate&sortOrder=descending	   34681 bytes	arxiv_api_hadamard1.xml
+2026-12-15T13:12:54Z	200	http://export.arxiv.org/api/query?search_query=all:maximal+AND+all:%22partial+Hadamard%22&max_results=100	    2468 bytes	arxiv_api_maximal.xml
+2026-12-15T13:12:54Z	200	http://export.arxiv.org/api/query?search_query=all:%22partial+Hadamard%22+AND+(all:unextendable+OR+all:extendable+OR+all:maximal)&max_results=100	    9427 bytes	arxiv_api_unext.xml
+2026-12-15T13:12:54Z	200	https://hexagonmath.org/2612.00752	   64985 bytes	hex_young.html
+2026-12-15T13:12:56Z	200	https://hexagonmath.org/2612.00445	   75097 bytes	hex_kol.html
+2026-12-15T13:12:56Z	200	https://hexagonmath.org/rss/all	   82002 bytes	hex_rss.xml
+2026-12-15T13:12:57Z	200	https://api.openalex.org/works?search=Conjectures+about+Hadamard+matrices+Beder&per-page=5	   80924 bytes	oa_beder.json
+2026-12-15T13:12:57Z	200	https://api.openalex.org/works?search=counterexample+Beder+conjectures+Hadamard+matrices&per-page=5	   91866 bytes	oa_bk.json
+2026-12-15T13:12:58Z	200	https://api.openalex.org/works?search=asymptotic+form+of+the+Hadamard+conjecture&per-page=5	   67017 bytes	oa_young.json
+2026-12-15T13:12:59Z	400	https://zenodo.org/api/records?q=%22partial+Hadamard%22&size=50&sort=newest	     207 bytes	zen_partial.json
+2026-12-15T13:12:59Z	400	https://zenodo.org/api/records?q=maximal+partial+Hadamard&size=50	     207 bytes	zen_maximal.json
+2026-12-15T13:13:11Z	200	https://zenodo.org/api/records?q=%22partial+Hadamard%22&size=25&sort=newest	  117545 bytes	zen_partial.json
+2026-12-15T13:13:29Z	200	https://zenodo.org/api/records?q=%22maximal+partial+Hadamard%22&size=25	    8867 bytes	zen_maximal.json
+2026-12-15T13:13:29Z	200	https://zenodo.org/api/records?q=%22partial+Hadamard+matrices+with+deficit%22&size=25	    8881 bytes	zen_kline.json
+2026-12-15T13:13:38Z	200	https://zenodo.org/api/records?q=unextendable+Hadamard&size=25	  144771 bytes	zen_unext.json
+2026-12-15T13:13:50Z	200	https://zenodo.org/api/records?q=Beder+Hadamard+maximal&size=25	  237960 bytes	zen_beder.json
+2026-12-15T13:14:04Z	200	https://zenodo.org/api/records?q=Hadamard+switching+maximal+rows&size=25	  139343 bytes	zen_switch.json
+2026-12-15T13:14:11Z	200	https://hexagonmath.org/2612.00752v1	   65013 bytes	hex_young_v1.html
+2026-12-15T13:14:12Z	404	https://hexagonmath.org/2612.00445v1	   19628 bytes	hex_kol_v1.html
+2026-12-15T13:14:12Z	404	https://hexagonmath.org/2612.00752v2	   19628 bytes	hex_young_v2.html
+2026-12-15T13:14:13Z	200	https://hexagonmath.org/2612.00445v2	   75610 bytes	hex_kol_v2.html
+2026-12-15T13:14:14Z	404	https://hexagonmath.org/2612.00752v3	   19628 bytes	hex_young_v3.html
+2026-12-15T13:14:14Z	200	https://hexagonmath.org/2612.00445v3	   75125 bytes	hex_kol_v3.html
+2026-12-15T13:14:15Z	404	https://hexagonmath.org/pdf/2612.00445v1	      13 bytes	hex_kol_pdf_v1.pdf
+2026-12-15T13:14:15Z	200	https://hexagonmath.org/pdf/2612.00445v2	  437270 bytes	hex_kol_pdf_v2.pdf
+2026-12-15T13:14:16Z	200	https://hexagonmath.org/pdf/2612.00445v3	  468197 bytes	hex_kol_pdf_v3.pdf
+2026-12-15T13:14:16Z	404	https://hexagonmath.org/pdf/2612.00445v4	      13 bytes	hex_kol_pdf_v4.pdf
+2026-12-15T13:14:16Z	200	https://hexagonmath.org/pdf/2612.00752v1	  315826 bytes	hex_young_pdf_v1.pdf
+2026-12-15T13:14:17Z	404	https://hexagonmath.org/pdf/2612.00752v2	      13 bytes	hex_young_pdf_v2.pdf
+2026-12-15T13:14:17Z	200	https://arxiv.org/pdf/2612.12372v1	  266654 bytes	arxiv_young_pdf.pdf
+2026-12-15T13:14:36Z	200	https://api.openalex.org/works/doi:10.1016/S0378-3758(98)00020-2	    9417 bytes	oa_beder_doi.json
+2026-12-15T13:14:37Z	200	https://api.openalex.org/works/doi:10.1016/j.jspi.2009.02.003	   11330 bytes	oa_bk_doi.json
+2026-12-15T13:14:38Z	200	https://api.openalex.org/works?search=Primes+in+short+arithmetic+progressions+Koukoulopoulos&per-page=3	   41823 bytes	oa_kouk_doi.json
+2026-12-15T13:14:44Z	200	https://api.openalex.org/works?filter=cites:W1985502170&per-page=50	  226122 bytes	oa_cites_beder.json
+2026-12-15T13:14:45Z	200	https://api.openalex.org/works?filter=cites:W2073935483&per-page=50	  124268 bytes	oa_cites_bk.json
+2026-12-15T13:14:45Z	200	https://api.openalex.org/works?filter=cites:W7248879622&per-page=50	     969 bytes	oa_cites_young.json
+2026-12-15T13:14:46Z	200	https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/S0378-3758(98)00020-2/citations?fields=title,year,externalIds&limit=100	    4197 bytes	ss_beder.json
+2026-12-15T13:14:46Z	200	https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jspi.2009.02.003/citations?fields=title,year,externalIds&limit=100	    2086 bytes	ss_bk.json
+2026-12-15T13:14:46Z	200	https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.12372/citations?fields=title,year,externalIds&limit=100	      26 bytes	ss_young.json
+2026-12-15T13:14:46Z	200	https://arxiv.org/pdf/1405.6592	  284766 bytes	kouk_arxiv.pdf
+2026-12-15T13:14:53Z	200	https://api.openalex.org/works?search=Embedding+into+Hadamard+matrices&per-page=2	   17702 bytes	oa_embed.json
+2026-12-15T13:14:54Z	200	https://api.openalex.org/works?search=practical+algorithm+completing+half-Hadamard+matrices+LLL&per-page=2	   28081 bytes	oa_half.json
+2026-12-15T13:14:54Z	200	https://api.openalex.org/works/doi:10.1016/S0378-3758(99)00148-2	    8443 bytes	oa_erratum.json
+2026-12-15T13:14:54Z	200	https://doi.org/10.1016/S0378-3758(98)00020-2	    2651 bytes	beder_sd.html
+2026-12-15T13:14:55Z	200	https://doi.org/10.1016/j.jspi.2009.02.003	    2680 bytes	bk_sd.html
+2026-12-15T13:15:17Z	200	https://arxiv.org/pdf/1311.5390v2	  230197 bytes	cph_arxiv.pdf
+2026-12-15T13:15:17Z	200	https://documents.uow.edu.au/~jennie/WEB/WEB10/CCDS-56.pdf	  301844 bytes	ccds56.pdf
+2026-12-15T13:15:20Z	200	http://export.arxiv.org/api/query?search_query=all:%22embedding+into+Hadamard+matrices%22&max_results=5	     751 bytes	embed_arxiv_api.xml
+2026-12-15T13:15:21Z	200	http://export.arxiv.org/api/query?search_query=all:%22half-Hadamard%22&max_results=10	     716 bytes	half_arxiv_api.xml
+2026-12-15T13:15:27Z	200	https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/S0378-3758(98)00020-2?fields=title,abstract,openAccessPdf,tldr	     708 bytes	ss_beder_abs.json
+2026-12-15T13:15:27Z	200	https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jspi.2009.02.003?fields=title,abstract,openAccessPdf	     776 bytes	ss_bk_abs.json
+2026-12-15T13:15:27Z	200	https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s13226-025-00826-1?fields=title,abstract,openAccessPdf	     687 bytes	ss_embed.json
+2026-12-15T13:15:28Z	200	https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s10801-021-01077-z?fields=title,abstract,openAccessPdf	     780 bytes	ss_half.json
+2026-12-15T13:15:28Z	200	https://api.crossref.org/works/10.1016/S0378-3758(98)00020-2	    5248 bytes	crossref_beder.json
+2026-12-15T13:15:28Z	200	https://api.crossref.org/works/10.1016/j.jspi.2009.02.003	    3325 bytes	crossref_bk.json
+2026-12-15T13:15:49Z	200	http://export.arxiv.org/api/query?search_query=all:%22row-Hadamard%22&max_results=50	    2277 bytes	arxiv_rowH.xml
+2026-12-15T13:15:53Z	200	http://export.arxiv.org/api/query?search_query=all:%22maximal+row-Hadamard%22&max_results=50	     730 bytes	arxiv_maxrowH.xml
+2026-12-15T13:15:56Z	200	http://export.arxiv.org/api/query?search_query=abs:%22partial+Hadamard%22+AND+(abs:maximal+OR+abs:nonextendable+OR+abs:non-extendable+OR+abs:unextendable+OR+abs:%22cannot+be+extended%22)&max_results=50	    6318 bytes	arxiv_nonext.xml
+2026-12-15T13:15:59Z	200	http://export.arxiv.org/api/query?search_query=abs:Hadamard+AND+abs:switching+AND+abs:%22partial%22&max_results=50	    3382 bytes	arxiv_switching.xml
+2026-12-15T13:16:03Z	200	http://export.arxiv.org/api/query?search_query=abs:%22orthogonal+vectors%22+AND+abs:%22%7B-1%2C1%7D%22+AND+abs:maximal&max_results=50	     802 bytes	arxiv_orthvec.xml
+2026-12-15T13:16:06Z	200	http://export.arxiv.org/api/query?search_query=abs:%22partial+Hadamard%22+AND+abs:asymptotic&max_results=50&sortBy=submittedDate	    5914 bytes	arxiv_lin.xml
+2026-12-15T13:16:06Z	200	https://zenodo.org/api/records?q=%22row-Hadamard%22&size=25	     444 bytes	zen_rowH.json
+2026-12-15T13:16:20Z	200	https://zenodo.org/api/records/24853175	    5362 bytes	zen_lin.json
+2026-12-15T13:16:24Z	200	https://zenodo.org/api/records/25221567	    7543 bytes	zen_kline_rec.json
+2026-12-15T13:16:32Z	200	http://export.arxiv.org/api/query?id_list=1604.08665,2312.12035,2603.30013,1706.00986		arxiv_ids.xml
+2026-12-15T13:16:37Z	200	https://hexagonmath.org/search?q=partial+Hadamard	   72926 bytes	hex_search1.html
+2026-12-15T13:16:38Z	200	https://hexagonmath.org/search?q=maximal+partial+Hadamard	   16696 bytes	hex_search2.html
+2026-12-15T13:16:39Z	200	https://hexagonmath.org/api/search?q=partial+Hadamard	    4348 bytes	hex_api.json
+2026-12-15T13:16:39Z	200	https://aixiv.online/search?q=partial+Hadamard	  190800 bytes	aixiv.html
+2026-12-15T13:16:57Z	200	https://hexagonmath.org/2611.00906v1	   61427 bytes	hex_2611.00906.html
+2026-12-15T13:16:58Z	200	https://hexagonmath.org/2612.00499v1	   85108 bytes	hex_2612.00499.html
+2026-12-15T13:16:59Z	404	https://aixiv.online/2612.01949	   11026 bytes	aix_1949.html
+2026-12-15T13:17:16Z	200	https://aixiv.online/search?q=maximal+partial+Hadamard	  174933 bytes	aix_max.html
+2026-12-15T13:17:16Z	200	https://aixiv.online/search?q=asymptotic+form+Hadamard+conjecture	  188273 bytes	aix_young.html
+2026-12-15T13:17:18Z	200	https://aixiv.online/search?q=unextendable+orthogonal+sign+vectors	  175772 bytes	aix_unext.html
+2026-12-15T13:17:31Z	200	https://hexagonmath.org/search?q=Three+Signed+Hadamard+Blocks	   48414 bytes	hex_search3.html
+2026-12-15T13:17:35Z	200	https://hexagonmath.org/2612.00559v1	  100677 bytes	hex_diakin.html
+2026-12-15T13:17:35Z	200	https://hexagonmath.org/pdf/2612.00559v1	  411297 bytes	hex_diakin.pdf
+2026-12-15T13:17:43Z	gh search repos	maximal partial Hadamard	       3 bytes
+2026-12-15T13:17:47Z	gh search repos	partial Hadamard deficit	       3 bytes
+2026-12-15T13:17:50Z	gh search repos	unextendable partial Hadamard	       3 bytes
+2026-12-15T13:18:00Z	gh search repos	partial Hadamard maximal rows	       3 bytes	
+2026-12-15T13:18:03Z	gh search repos	Beder Hadamard maximal	       3 bytes	
+2026-12-15T13:18:07Z	gh search repos	hadamard unextendable rows	       3 bytes	
+2026-12-15T13:18:10Z	gh search repos	partial-hadamard	    1616 bytes	
+2026-12-15T13:18:35Z	gh search code	maximal partial Hadamard matrix	       3 bytes	
+2026-12-15T13:18:55Z	gh search code	unextendable Hadamard rows	       3 bytes	
+2026-12-15T13:19:16Z	gh search code	I - J/2 reflection Hadamard columns	       3 bytes	
+2026-12-15T13:19:22Z	200	https://api.openalex.org/works?search=maximal+partial+Hadamard+matrix&per-page=12&select=id,title,publication_year,doi,cited_by_count	    3559 bytes	oa_q1.json
+2026-12-15T13:19:24Z	200	https://api.openalex.org/works?search=maximal+row-Hadamard+matrix&per-page=12&select=id,title,publication_year,doi,cited_by_count	    3490 bytes	oa_q2.json
+2026-12-15T13:19:25Z	200	https://api.openalex.org/works?search=unextendable+partial+Hadamard+matrix&per-page=12&select=id,title,publication_year,doi,cited_by_count	    2881 bytes	oa_q3.json
+2026-12-15T13:19:27Z	200	https://api.openalex.org/works?search=non-extendable+orthogonal+rows+sign+vectors+maximal+set&per-page=12&select=id,title,publication_year,doi,cited_by_count	    3783 bytes	oa_q4.json
+2026-12-15T13:19:29Z	200	https://api.openalex.org/works?search=Hadamard+matrix+switching+reflection+four+columns&per-page=12&select=id,title,publication_year,doi,cited_by_count	    3888 bytes	oa_q5.json
+2026-12-15T13:19:30Z	200	https://api.openalex.org/works?search=completion+of+partial+Hadamard+matrices+deficiency&per-page=12&select=id,title,publication_year,doi,cited_by_count	    3947 bytes	oa_q6.json
+2026-12-15T13:19:32Z	200	https://api.openalex.org/works?search=maximal+orthogonal+arrays+strength+two+cannot+be+extended&per-page=12&select=id,title,publication_year,doi,cited_by_count	    3758 bytes	oa_q7.json
+2026-12-15T13:19:33Z	200	https://api.openalex.org/works?search=partial+Hadamard+matrices+maximal+number+of+rows+asymptotic&per-page=12&select=id,title,publication_year,doi,cited_by_count	    3721 bytes	oa_q8.json
+2026-12-15T13:19:43Z	200	https://zenodo.org/api/records/21498528	    5643 bytes	zen_21498528.json
+2026-12-15T13:19:48Z	200	http://export.arxiv.org/api/query?id_list=1604.08665	    2405 bytes	arx_abs_1604.xml
+2026-12-15T13:19:52Z	200	http://export.arxiv.org/api/query?id_list=2611.18296	    2715 bytes	arx_abs_2611.xml
+2026-12-15T13:19:57Z	200	http://export.arxiv.org/api/query?id_list=2312.12035	    1729 bytes	arx_abs_2312.xml
+2026-12-15T13:20:01Z	200	https://api.openalex.org/works?search=Switching+Operations+for+Hadamard+Matrices&per-page=1	   16216 bytes	oa_orrick.json
+2026-12-15T13:20:23Z	200	https://arxiv.org/pdf/1910.06911	 2550970 bytes	p_1910.pdf
+2026-12-15T13:20:23Z	200	https://arxiv.org/pdf/1201.4021	  256553 bytes	p_1201.pdf
+2026-12-15T13:20:23Z	200	https://arxiv.org/pdf/1706.00986	  304697 bytes	p_1706.pdf
+2026-12-15T13:20:23Z	200	https://arxiv.org/pdf/2603.30013	  547080 bytes	p_2603.pdf
+2026-12-15T13:20:23Z	200	https://arxiv.org/pdf/2312.12035	  160864 bytes	p_2312.pdf
+2026-12-15T13:20:24Z	200	https://arxiv.org/pdf/2610.27175	  713423 bytes	p_2610.pdf
+2026-12-15T13:20:24Z	200	https://arxiv.org/pdf/1003.4003	  309894 bytes	p_1003.pdf
+2026-12-15T13:20:24Z	000	https://thesis.library.caltech.edu/2899/	 bytes	thesis_page.html
+2026-12-15T13:21:48Z	000	https://thesis.library.caltech.edu/2899/		thesis_page.html
+2026-12-15T13:23:09Z	200?	arxiv ti:completing half-Hadamard	     733	arx_gs.xml
+2026-12-15T13:23:17Z	200	https://zenodo.org/api/records?q=Hadamard+AND+partial+AND+deficit&size=25&sort=newest	  244117 bytes	zen_b1.json
+2026-12-15T13:23:21Z	200	https://zenodo.org/api/records?q=Hadamard+AND+maximal+AND+rows&size=25&sort=newest	  415097 bytes	zen_b2.json
+2026-12-15T13:23:25Z	200	https://zenodo.org/api/records?q=%22Young%22+%22asymptotic+form+of+the+Hadamard+conjecture%22&size=25&sort=newest	  211812 bytes	zen_b3.json
+2026-12-15T13:23:31Z	200	https://zenodo.org/api/records?q=Hadamard+AND+Godsil-McKay&size=25&sort=newest	   59446 bytes	zen_b4.json
+2026-12-15T13:23:36Z	200	https://zenodo.org/api/records?q=%22orthogonal+sign+vectors%22&size=25&sort=newest	     452 bytes	zen_b5.json
+2026-12-15T13:23:57Z	gh search repos	Asymptotic Form of the Hadamard Conjecture	       3
+2026-12-15T13:2xZ	WebSearch(standard)	Beder "Conjectures about Hadamard matrices" JSPI 1998 maximal partial Hadamard rows	10 links; no abstract
+2026-12-15T13:2xZ	WebSearch	"A counterexample to Beder's conjectures about Hadamard matrices" Bulutoglu Kaziska pdf	10 links; no PDF
+2026-12-15T13:2xZ	WebSearch	maximal partial Hadamard matrix cannot be extended to more rows number of rows prescribed	10 links
+2026-12-15T13:2xZ	WebSearch	Craigen Faucher Low Wares "Circulant partial Hadamard matrices" (2 queries)	10 links each; abstract not retrieved
+2026-12-15T13:2xZ	WebSearch	Beder conjecture partial Hadamard maximal ...	10 links
+2026-12-15T13:2xZ	WebSearch	Bulutoglu Kaziska counterexample Beder "row-Hadamard" maximal integer programming abstract	10 links
+2026-12-15T13:2xZ	WebSearch	Verheiden "Integral and rational completions of Hadamard matrices" JCTA 1978	10 links
+2026-12-15T13:2xZ	WebSearch(extended)	"partial Hadamard" "maximal" "number of rows" sign vectors cannot be extended construction every deficit	10 links
+2026-12-15T13:2xZ	WebFetch	https://portal.mardi4nfdi.de/wiki/Publication:2388970	OK (metadata only)
+2026-12-15T13:2xZ	WebFetch	https://zbmath.org/?q=Beder+Conjectures+about+Hadamard+matrices	FAILED 403
+2026-12-15T13:2xZ	WebFetch	https://thesis.caltech.edu/2899/	OK (abstract of Verheiden thesis)
+2026-12-15T13:2xZ	WebFetch	https://www.sciencedirect.com/science/article/abs/pii/S0378375898000202	FAILED 403
+2026-12-15T13:2xZ	WebFetch	https://link.springer.com/article/10.1007/s10801-021-01077-z	FAILED (auth redirect)
+2026-12-15T13:2xZ	curl	https://thesis.library.caltech.edu/2899/	FAILED (HTTP 000, no connection)
+2026-12-15T13:2xZ	NOT PERFORMED	Google Scholar / Unpaywall (needs email) / zbMATH / MathSciNet / Crossref abstract (none returned)

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/vZXlWGlnE0nqzIEHiKZ1vaC505c</id>
+  <title>arXiv Query: search_query=abs:"partial Hadamard" AND abs:asymptotic&amp;id_list=&amp;start=0&amp;max_results=50</title>
+  <updated>2026-12-15T13:16:06Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22partial+Hadamard%22+AND+abs:asymptotic&amp;start=0&amp;max_results=50&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.12372v1</id>
+    <title>An Asymptotic Form of the Hadamard Conjecture</title>
+    <updated>2026-12-08T03:02:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.12372v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.12372v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For every positive integer $n$ divisible by four, we construct a partial Hadamard matrix with $n$ columns and $n-O(n^{3/4})$ rows. Equivalently, there exist $n-O(n^{3/4})$ pairwise orthogonal vectors in $\{-1,1\}^n$. This establishes an asymptotic form of the Hadamard conjecture.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-08T03:02:05Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Caden Young</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.30013v1</id>
+    <title>Counting partial Hadamard matrices in the cubic regime</title>
+    <updated>2026-03-31T17:09:34Z</updated>
+    <link href="https://arxiv.org/abs/2603.30013v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.30013v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a precise asymptotic formula for the number of $n\times 4t$ partial Hadamard matrices in the regimes $t/n^3\to\infty$ and $t/n^3\toΘ$ for sufficiently large fixed $Θ$. This strengthens earlier results of de~Launey and Levin, who obtained the asymptotic for $t/n^{12}\to\infty$, and of Canfield, who extended this to $t/n^4\to\infty$.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-31T17:09:34Z</published>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Damek Davis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1407.4552v3</id>
+    <title>An Asymptotic Formula for the Number of Balanced Incomplete Block Design Incidence Matrices</title>
+    <updated>2016-02-17T16:49:35Z</updated>
+    <link href="https://arxiv.org/abs/1407.4552v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1407.4552v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We identify a relationship between a random walk on a certain Euclidean lattice and incidence matrices of balanced incomplete block designs. We then compute the return probability of the random walk and use it to obtain the asymptotic number of BIBD incidence matrices (as the number of columns increases). Our strategy is similar in spirit to the one used by de Launey and Levin to count partial Hadamard matrices.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-07-17T04:27:04Z</published>
+    <arxiv:comment>32 pages; this version corrects typographical errors and includes some clarifications</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Aaron M. Montgomery</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1201.4021v1</id>
+    <title>Searching for partial Hadamard matrices</title>
+    <updated>2012-01-19T11:04:18Z</updated>
+    <link href="https://arxiv.org/abs/1201.4021v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1201.4021v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Three algorithms looking for pretty large partial Hadamard matrices are described. Here "large" means that hopefully about a third of a Hadamard matrix (which is the best asymptotic result known so far, [dLa00]) is achieved. The first one performs some kind of local exhaustive search, and consequently is expensive from the time consuming point of view. The second one comes from the adaptation of the best genetic algorithm known so far searching for cliques in a graph, due to Singh and Gupta [SG06]. The last one consists in another heuristic search, which prioritizes the required processing time better than the final size of the partial Hadamard matrix to be obtained.
+  In all cases, the key idea is characterizing the adjacency properties of vertices in a particular subgraph G_t of Ito's Hadamard Graph Delta (4t) [Ito85], since cliques of order m in G_t can be seen as (m+3)*4t partial Hadamard matrices.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-01-19T11:04:18Z</published>
+    <arxiv:comment>23 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Víctor Álvarez</name>
+    </author>
+    <author>
+      <name>José-Andrés Armario</name>
+    </author>
+    <author>
+      <name>María-Dolores Frau</name>
+    </author>
+    <author>
+      <name>Félix Gudiel</name>
+    </author>
+    <author>
+      <name>María-Belén Güemes</name>
+    </author>
+    <author>
+      <name>Elena Martín</name>
+    </author>
+    <author>
+      <name>Amparo Osuna</name>
+    </author>
+  </entry>
+</feed>

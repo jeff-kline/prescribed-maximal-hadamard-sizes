@@ -1,0 +1,105 @@
+# Mixing over an incomplete family of rows
+
+Private working note, second bounded pass. Candidate proof, depending on the two-thirds paper and the finite certificates in [the first note](spectrum.md). No independent audit or priority claim. The release is untouched.
+
+## Result and limit
+
+There is an absolute $c>0$ such that for every fixed $\varepsilon>0$ and every sufficiently large $128\mid n$, **every** integral deficit
+$$
+n^{2/3}(\log n)^\varepsilon\ \le d\le cn
+$$
+occurs for a maximal partial Hadamard matrix of width $n$. No full matrix of order $n/32$ is assumed.
+
+The proof also permits replacing the factor $(\log n)^\varepsilon$ by the slower factor $g^2$ defined below from Section 8 of the two-thirds paper. This implies density one in each window of deficits $[1,n^{2/3}(\log n)^\varepsilon]$ by using the result with $\varepsilon/2$.
+
+This does **not** place the deficits inside $[1,n^{2/3}]$ in the new cases. The base construction still pays its full deficit. The theorem neither improves the uniform existence exponent nor covers the odd quarter lengths.
+
+## Inputs and notation
+
+Use the [two-thirds paper, Sections 3–8](https://github.com/jeff-kline/partial-hadamard-two-thirds/blob/9ee454e/paper/main.tex), [Young v1, Sections 2–3](https://arxiv.org/abs/2612.12372v1) and the first note. We use only the certified pair of width 32 with deficits 8 and 19. Its two rational kernels have a sum containing no sign vector. The full Walsh matrix of order 32 can be added to this pair, as its kernel is zero.
+
+Write $n=Dw$, with $D$ the full power of two dividing $n/4$, so $w=4m$ for odd $m$ and $32\mid D$. Use the enlarged common packet width $W$ from Section 8, the least power of two above the required width and $\log^*n$ if an enlargement is necessary. Set $k=W^2,\ g=2^k,\ K=g^2$. Thus $g=(\log n)^{o(1)}$ and $W\to\infty$. If $D\ge8W$, then $W\mid n/32$ and the first note already applies using Kolpakov. Henceforth $D<8W$.
+
+Use one of the paper's arrays at width $w$,
+$$
+A=[S\mid P_0\otimes v_0\mid P_1\otimes v_1],
+\quad t=4P,\quad th=w-s_0-s_1,\quad N=w/(t+2).
+$$
+Here $P$ is the first prime. We allow it to vary more widely, subject to the checks at the end. The core has $h$ block rows and columns, $t$ entries per block side. Each row of a block is indexed by $(\alpha,p)$ with $\alpha$ a Walsh index of order four and $p\in\mathbb F_P$. Section 5 gives the following facts with $\lambda_j=w-ts_j$.
+* $S$ is nonsingular and preserves the two direction spaces and their joint orthogonal complement. On a direction space it acts by $2T_j$, where $T_j$ is integral, $T_jT_j^T=(\lambda_j/4)I$, and $\lambda_j/4$ is odd.
+* $P_jP_j^T=s_jI$ and $4\mid s_j$. For large enough $P$ we have $s_j\le1.01N$, $h\ge0.99N$, and $\lambda_j\ge1.625N$. Indeed $\lambda_j\ge 2N-w/(4t)$ and $s_j\in[N,N+w/(4t^2)]$.
+* If $z$ is in the right kernel of $A$, its core is $a_0\otimes v_0+a_1\otimes v_1$, and $2T_ja_j=-P_jz_j$ with $z_j$ its tail of width $s_j$.
+
+## 1. Many rows can share the same good columns
+
+The choice of translations in Young's construction is important. In his Section 3 notation, $h=2qK$, and the outer block rows are indexed cyclically modulo $2q$ with $K$ block rows per index. Order the translated word intervals so that the exceptional list $\mathcal U_*$ and all lists for non-Paley types come first. Let $L_0$ be their total length. This order is free because the complementary polynomial identities are unchanged by translation and the disjoint supports still partition the square.
+
+In Young's displayed array for $S$, every non-Paley position has outer difference in
+$$
+[-L_0,L_0]\ \cup\ (q+[-L_0,L_0])\pmod{2q}.
+$$
+Indeed the identity and $z^q$ have differences $0,q$, and a word offset $a$ contributes only at $\pm a,q\pm a$. The exceptional lists have $L_0=O(g+P+M/P^2)$ by the estimates for $\ell,u_j,z_j,b_j$ in the two papers, where $M=(m-d_{\rm res})/(32K)$ and $d_{\rm res}$ denotes Young's residue coefficient. Since $q\asymp M/P$, the ratio $L_0/q$ is uniformly small for $P$ sufficiently large in the range below. Alternatively each exceptional difference occupies a whole $K$ by $K$ group of non-Paley blocks, and Section 6's energy estimate gives $(4L_0+2)K\le4w/(t-8)^2$.
+
+Take $\lfloor 2q/256\rfloor$ consecutive outer row indices and all their block rows. Select just one actual row from each such block row, always with the **same** $(\alpha,p)$, say $(0,0)$. Call this set $I$. Then $|I|\ge h/300$ for large $q$. All these rows meet Paley blocks on a common set of at least $0.99h$ block columns. The fraction excluded is at most $2/256+2L_0/q$. Call the retained block columns good. They contain at least $0.98w$ individual coordinates since $th/w=1-O(1/P)$.
+
+## 2. A sign vector perpendicular to the unselected rows is controlled
+
+For any such sign vector $x$ let
+$$
+c_i=\langle x,r_i\rangle/w,\qquad z=x-\sum_{i\in I}c_i r_i .
+$$
+Here $r_i$ are the selected rows, and $Az=0$. We claim $z=0$ **on every good column**. The assertion is local to these columns.
+
+Every $c_i$ has odd denominator. Indeed $x,r_i$ are both orthogonal to a common unselected row and therefore have dot product divisible by 4. All entries of $z$ are consequently in $\mathbb Z_{(2)}$, with the same residue modulo two. On each good run away from $p=0$, the entries of $x$ have the form $a+b\chi(-u)$ with $a$ the constant value of $z$ there. This uses the common $p$ and the fact that Young's permutation $R$ changes only the Walsh index. Both signs of the character occur, so $a+b,a-b\in\{-1,1\}$ and $a\in\{-1,0,1\}$. Thus either all good entries of $z$ vanish or all are signs.
+
+Suppose all are signs. Then $\|z\|^2\ge0.98w$ and orthogonality gives $\sum c_i^2\le0.02$. Each $z_j$ differs from a sign vector by a combination of distinct rows of $P_j$ with coefficients $\pm c_i$, since there is at most one selected row per block row. Hence
+$$
+\|z_j\|\le\sqrt{s_j}(1+\sqrt{0.02}).
+$$
+
+All entries of $z$, including the tails, are odd in $\mathbb Z_{(2)}$. In each core block, the two quantities $a_0(i)\pm a_1(i)$ are odd, so the $a_j$ themselves are in that ring. The entries of $P_jz_j$ are even and congruent to one another modulo four. This follows by subtracting two rows, which differ in $s_j/2$ positions, an even number. Since $T_j$ is orthogonal modulo two and fixes the all-ones vector there, $2T_ja_j=-P_jz_j$ implies that each $a_j$ has constant parity. On the good blocks, one coefficient is a sign and the other zero. Consequently the same direction $j$ has a sign in all those blocks. Now
+$$
+1.625N\,(0.99h)\le\lambda_j\|a_j\|^2=\|P_jz_j\|^2
+ \le s_j^2(1+\sqrt{0.02})^2 .
+$$
+This is impossible since $1.625(0.99)^2>(1.01)^2(1+\sqrt{0.02})^2$. This proves the claim. No character-sum estimate is necessary.
+
+## 3. Mixing without a full basis
+
+Put $J=D/32$ and take the Walsh matrix of order $J$, with rows $b_l$. Start with $W_{32}\otimes W_J\otimes A$. On any of the $J|I|$ slots $(l,i)$ with $i\in I$, replace the group $W_{32}\otimes b_l\otimes r_i$ by $C_{li}\otimes b_l\otimes r_i$, where $C_{li}$ is either of the two compatible seeds or the full Walsh matrix. All other slots stay full. Orthogonality follows by the product formula. The starting deficit is $d_0=D(s_0+s_1)$.
+
+If a further sign row existed, reshape it as a $32$ by $J$ by $w$ tensor $X$. Each length-$w$ slice is perpendicular to all unselected rows, by invertibility of the two Walsh matrices on unchanged groups. Apply Section 2 of this note slice by slice. On a good coordinate $u$ we have
+$$
+ X_{:,b,u}=\sum_{i\in I} r_i(u) C_i(:,b),
+\qquad C_i(a,b)=w^{-1}\sum_v X_{a,b,v}r_i(v).
+$$
+Here $C_i$ is a coefficient matrix, distinct from the seed $C_{li}$. Orthogonality gives $C_{li} C_i b_l^T=0$. Expanding the $b$-th coordinate in the Walsh basis, each column of $C_i$ belongs to the sum of the two seed kernels. So does $X_{:,b,u}$, a sign vector. This contradicts the pair certificate.
+
+Consequently every deficit $d_0+8a+19b$ with $a,b\ge0$ and $a+b\le J|I|$ occurs. In particular every integer increment between 126 and $8J|I|$ works. Indeed choose $i\in[0,18]$ with $8i$ congruent to the increment modulo 19. The remainder is a nonnegative multiple of 19, and each coin costs at least 8.
+
+## 4. Targeting a prescribed deficit
+
+Use $\rho=10^{-5}$ and any integer $n^{2/3}g^2\le d\le cn$. Set
+$$
+Y=(1+\rho)n/(2d),\qquad Y\le P\le(1+\rho)Y,\quad P\equiv1\bmod4 .
+$$
+Choose the constant $c>0$ sufficiently small that the lower bound on $Y$ meets all the fixed thresholds below. Here and throughout the note we require only an absolute constant, with no effective size claimed. In particular $Y\ll n^{1/3}/g^2$ and $w=n/D$ with $D<8W$. Uniformly $P^3/M=O(DK/g^6)=o(1)$ and $tg^3/(w/t^2)=O(D/g^3)=o(1)$. The proof of the width choices in Section 4 of the paper still works. In the $z_j$ nonnegativity test one uses $x_2,x_3=M/P-2M/(P(P+1))+O(P)$ and $P^3=o(M)$. For the width slack one uses $w/t-N=(2t/(t+2))w/t^2$. These explicit forms also apply for large fixed $P$.
+
+For completeness, choose the first prime with the required second prime by the same averaging as Section 3. Set $X=\lceil w/Y\rceil$, $H=\lfloor w/(2048Y^2)\rfloor$, $Q=16K$. Then $X\ge H\ge2$, $H\gg X^{1/2}$ and $Q^2\le H/X^{1/6}$ for sufficiently large $n$. Apply [Koukoulopoulos, Theorem 1.3](https://dms.umontreal.ca/~koukoulo/documents/publications/shortaps.pdf#page=3) with slack $1/10$ and exponent 4. Each failed second-prime interval $(N,N+w/(8t^2)]$ contributes $\gg H$ disjoint bad starts at the modulus $Q$, by the same spacing identity. The number of failures is $O(QY/(\log n)^4)$, smaller than the $\gg_\rho Y/\log Y$ first primes supplied by the prime number theorem modulo four once $Y$ is above a sufficiently large fixed threshold. This also works for bounded $Y$ since the failure bound then tends to zero. No union bound over target deficits is needed.
+
+We have $d_0=n/(2P)(1+O(1/P))$ uniformly. By taking $c$ small, the absolute relative error is at most $\rho/10$. Thus
+$$
+(\rho/2)d\le d-d_0\le3\rho d.
+$$
+Also $h\ge0.99N$ implies $Dh\ge0.45d$ for these choices. Hence $8J|I|\ge8(0.45)d/(32\cdot300)>3\rho d$, and the lower bound on the increment exceeds 126 eventually. This proves the claimed interval. For the case $D\ge8W$ at the start one may decrease $c$ to be less than $1/4$.
+
+## 5. Why the direct fixed-size substitution fails at prime quarters
+
+Suppose $n=4p$ with $p$ an odd prime. Let $k$ orthogonal sign rows be perpendicular to another sign row $e$. Any sign vector $x$ in the span of the $k$ rows is perpendicular to $e$ as well. Its coefficients $\langle x,r_i\rangle/(4p)$ lie in $p^{-1}\mathbb Z$ by the common-row congruence. Unless $x$ is one of the original rows up to sign, at least one coefficient has reduced denominator $p$, since the sum of squared coefficients is 1. Restriction to any nonsingular $k$ by $k$ minor and Cramer's rule imply $p$ divides its determinant. Hence $p\le k^{k/2}$ by Hadamard's determinant inequality.
+
+For $p>k^{k/2}$, a proper replacement within that span cannot be maximal if every other retained row was orthogonal to the span. A missing original row could be put back. In particular the problem persists even if one tries to disguise a fixed-size in-span replacement by changing the coordinate layout. This observation places no restriction on replacements using vectors outside the span, on growing groups, or on an unrelated construction.
+
+## Status
+
+The general question is parked after one pass. The finite certificates were replayed locally. The new argument is a hand proof subject to the stated inputs, with no external examination. A useful next test for the all-orders problem would require changing the core Gram geometry or admitting replacements outside the original row span at prime quarters. No grade or novelty claim is inferred from the length-restricted result.
+

@@ -1,0 +1,96 @@
+# Moving the exceptional block into an unused Walsh direction
+
+Private bounded pass 7. Candidate proof, 15 December 2026. No independent audit or novelty check. Inputs are [Young v1](../young-algebra-enlarge-2026-12-09/young-2612.12372v1.tex), [the two-thirds paper](../../partial-hadamard-two-thirds_release/paper/main.tex) and the Walsh–Paley parametrization in [the earlier search](../young-low-mask-control-2026-12-09/check.mjs). The release is unchanged.
+
+**Verdict.** The redirection can be made to work at the old scale. It cannot beat that scale in the original binary arrangement. Even replacing both of its lowest-weight block types independently within the four-coordinate Walsh–Paley algebra forces a large contribution on one of the two appended directions.
+
+## 1. The redirection itself
+
+Write $n=4m$ for odd $m$, $g=2^k$, $K=g^2$, $t=4P$ and $r=m\bmod g$. Use the four Walsh columns $f_j$, $v_j=f_j\otimes{\bf1}_P$, $Q_j=v_jv_j^T$, $D_j=Q_j-2I_t$. The tails use $j=0,1$. Replace $D_0$ everywhere in Young's residue construction by $D_2$. It is a symmetric sign matrix commuting with all the original spatial factors and the flip $R$. The anticommutation of $H_U$ with the middle matrix $Y$ still holds because both binary matrices $H_U^b$ anticommute with $C(c)$ and their spatial projections commute with $D_2$. The rest of Young's Gram calculation is unchanged.
+
+Keep Young's $d,B_0,B_1$ and $M=(m-d)/(32K)$. The new fixed Gram terms are
+$$
+ 4dI+d(t-4)Q_2+tB_0Q_0+tB_1Q_1.
+$$
+In particular **already** $n-ts_0\ge B_0t^2\ge Kt^2$. Moving $D_0$ alone leaves this bound intact.
+
+For completeness, take $P\equiv1\bmod 8K$, put $L=d(P-1)/(8K)$, and set $\rho_j=-tB_j$ for both tails. In Young's units of $128K$ the direction 2 constant target decreases by $PL$. In the paper's Section 4 keep $u=M\bmod(P+1)$, $E=4(M-u)/(P+1)$, and the choice of $x_0$ for $s_0=p+1$. Make the following substitutions:
+$$
+ x_0+x_1\equiv4M-L\pmod P,\quad
+ x_2\equiv-4u+L\pmod P,\quad
+ z_2=\frac{x_2-(P-4)u-L}{P}.
+$$
+Use the same intervals and $x_3=E-x_0-x_1-x_2$. Then $P\mid x_3$ and
+$$
+ y_2+(P-2)^2u+P^2z_2=M-PL.
+$$
+The other seven scalar targets are unchanged apart from the new $\rho_0$ in the tail width. The nonnegativity estimates hold at $P\asymp n^{1/3}/g^2$ with the paper's slow $g$ since $L=O(gP)=o(M/P)$, $P^3=o(M)$ and $tg^3=o(n/t^2)$. The width formula remains $s_j=32Kx_j+\rho_j-4tKb_j$.
+
+For the first prime the [Siegel–Walfisz theorem](https://warwick.ac.uk/fac/sci/maths/people/staff/harper/elementarymethodsnotes2.pdf#page=11) supplies $\gg Y/(K\log n)$ choices in a fixed proportional interval starting at $Y=n^{1/3}/g^2$, since $8K=(\log n)^{o(1)}$. This exceeds the paper's Section 3 bound $O(KY/\log^4 n)$ on failures for the second prime. The new class $\rho_0-1$ is odd, as required. Thus the redirection has feasible parameters at the previous scale.
+
+## 2. Why changing the companion block fails too
+
+Here is a more general local statement. Retain the two lowest binary weights of Young's actual construction. In his $T=C(r)D_0+(I+C(g-1-r))Q_0$ allow arbitrary replacements $E,F$ for $D_0,Q_0$. In fact assume only the following congruence for the desired diagonal Gram block:
+$$
+ nI-s_0Q_0-s_1Q_1\equiv r(EE^T-FF^T)\pmod g. \tag{1}
+$$
+Young's weights are $(1+4\ell g)r,(1+4\ell g)(g-r)$, giving (1) because the other terms have weights divisible by $g$. The other terms can even be arbitrary integral matrices times $g$ for the congruence test. For the energy conclusion require the original positive sum with at least $g-r$ copies of $FF^T$. Assume $g\ge256$.
+
+The allowed blocks $E,F$ are the symmetric sign matrices with Walsh offset $a\in\mathbb F_2^2$ carrying
+$$
+ x_a I+y_a U+z_a(J-I),
+ \qquad x_a=\pm1,\quad (y_a,z_a)\in\{(\pm1,0),(0,\pm1)\}.
+$$
+Here $U$ is the symmetric order-$P$ Paley character matrix, $P\equiv1\bmod4$ prime. Thus the diagonal, quadratic-residue and nonresidue entries may be independently signed for each offset. This includes the new $D_2$ and all Young's original types.
+
+**Claim.** Under (1), $F$ acts on one of $v_0,v_1$ by a scalar of magnitude at least $t-4$. If $E=D_2$, then $F$ must be $\pm Q_0$ or $\pm Q_1$. The same holds for $E=D_3$ by interchanging the two unused characters.
+
+### Extracting scalar congruences
+
+For either block let $X,Y,Z$ be the unnormalized Walsh transforms of $x,y,z$. On Walsh mode $j$ the square acts by
+$$
+ A_j I+B_j U+(C_j-A_j)J/P,\qquad
+ A_j=(X_j-Z_j)^2+PY_j^2,\quad
+ B_j=2(X_j-Z_j)Y_j,\quad C_j=(X_j+(P-1)Z_j)^2 .
+$$
+Use subscripts $E,F$ to distinguish the blocks. Apply (1) to $f_j\otimes e_i$ over the integers, without dividing by the Walsh order. On each mode the tail terms are multiples of $J$. Comparing the two off-diagonal values and their average with the diagonal, and using $n\equiv4r\bmod g$ with $r$ odd, gives
+$$
+ A_E-A_F\equiv4,\quad B_E-B_F\equiv0\pmod{128}
+$$
+at every mode. Indeed the two comparisons give twice the differences modulo $g$. On the two unused modes, applying (1) to the constant spatial vector gives $C_E-C_F\equiv4\bmod128$ as well. Each $|B|\le32$ by $|X|\le4$, $|Y|+|Z|\le4$, so the $B$ equality is exact.
+
+### The direct case
+
+For $E=D_2$ we have $A_E=4$, $B_E=0$ everywhere. Thus $B_F=0$, $A_F\equiv0\bmod128$. On each mode at most one of $X_F-Z_F,Y_F$ is nonzero. A nonzero square of magnitude at most $8^2$, even multiplied by the odd $P$, cannot vanish modulo 128. Hence $Y_F=0$ and $X_F=Z_F$ everywhere. On unused modes $C_E$ is $4$ or $(t-2)^2$, both $4\bmod32$. Thus $P^2 X_F^2\equiv0\bmod32$ there, forcing $X_F=0$ there. A length-four sign vector supported in Fourier space on modes 0 and 1 is a signed Walsh character. This proves the direct case. It also requires $g\mid16(P-1)$ by the constant equation at mode 2.
+
+### Both blocks free
+
+For each block, $X-Z$ and $Y$ have the same parity. If both are odd for one block, $A\equiv2\bmod4$ forces oddness for the other, and then both $A$ are $1+P\bmod8$, impossible. Put $a=(X-Z)/2$, $b=Y/2$ mode by mode. We have
+$$
+ |a|+|b|\le4,\quad |b|\le2,\quad a_E b_E=a_F b_F,\qquad
+ a_E^2+Pb_E^2-a_F^2-Pb_F^2\equiv1\pmod{32}. \tag{2}
+$$
+Nonzero common product is impossible. For absolute product $1,2,3,4$ the possible unordered absolute pairs are respectively $(1,1),(1,2),(1,3),(2,2)$. Hence the two sums of squares would have the same parity. With product zero, the two sums can only be 0 or 1 modulo four, so the first is 1 and the second 0. Exactly one of $a_E,b_E$ is nonzero and odd, and both $a_F,b_F$ are even.
+
+Consequently $Y_F$ is either zero everywhere or has one entry $\pm4$. In the latter case $Z_F=0$ and $X_F$ is a single $\pm4$ on a different index. The second sum of squares in (2) then takes values $4$ and $4P$ on those two indices. Both force $|b_E|=1$ since the first sum is $5\bmod8$, impossible for an odd square. This would give simultaneously $P\equiv5$ and $P\equiv4P+1\bmod32$, a contradiction.
+
+So $Y_F=0$ and $x_F,z_F$ are sign vectors. On either unused mode $C_F$ cannot equal $4\bmod16$, since $C_E$ would be $8\bmod16$, impossible for a square. As $P-1$ is divisible by four, this excludes $X_F=\pm2$ there. The Walsh transform of a four-entry sign vector is either all $\pm2$ or a single $\pm4$. Thus $X_F$ is of the latter form, and so is $Z_F$ since $X_F-Z_F$ is divisible by four. Also $C_F\equiv0\bmod16$ on unused modes, so $C_E\equiv4\bmod16$ there. This forces $X_E$ to be all $\pm2$. In particular $C_E/4$ is an odd square on each unused mode, hence $1\bmod8$. It follows that $C_F/4\equiv0\bmod8$ there. Therefore the index of $X_F$ must be a tail, since at that index $C_F/4$ is four times an odd square.
+
+There are three possibilities.
+
+* If $X_F=Z_F$, the block is a signed tail $Q_j$.
+* If $X_F=-Z_F$, the second sum in (2) is 16 at one index and zero elsewhere. At that index $|b_E|=1$ and $P\equiv17\bmod32$, as $a_E^2\le9$ for odd $a_E$. At all other indices $b_E=0$. A Walsh transform $Y_E$ with a single entry $\pm2$ cannot come from an integral vector, by inversion.
+* If the indices differ, the second sum is 4 at both. Hence $P\equiv5\bmod32$ and $|b_E|=1$ at both. At the index of $Z_F$ we have $X_E=Z_E=\pm2$ because $a_E=0$. If this index were unused we would have $C_E/4=P^2\equiv9\bmod16$, whereas $C_F/4=4(P-1)^2\equiv0\bmod16$. This contradicts their difference being 1 modulo 32. Thus $Z_F$ too lies on a tail and the corresponding magnitude is $4(P-1)=t-4$.
+
+This proves the claim.
+
+## 3. Consequence and limits
+
+For the original two tails of width $s_j\ge h$ and deficit $\delta=s_0+s_1=n-th$, each $n-ts_j\le\delta$. Testing the forced direction and using positivity gives
+$$
+ \delta\ge(g-r)(t-4)^2,\qquad \delta\ge\frac{2n}{t+2}.
+$$
+In particular $2n\le\delta(\sqrt{\delta}+6)$, hence $\delta\ge(2n)^{2/3}-O(n^{1/3})$. For the direct case replace $t-4$ by $t$. Thus the same leading barrier persists even when both low blocks can be chosen independently. In this family a new approach must change the two low weights, their spatial algebra or the Gram decomposition. This argument does not cover independent choices for every binary digit, arbitrary noncommuting replacements or arbitrary partial Hadamard matrices.
+
+[Exact checks](check-redirect.mjs) enumerate all 4,096 sign blocks in each of 32 classes $P\equiv1\bmod4$ modulo 128, using a signature lookup over ordered pairs. The 5,120 matches are matches of necessary congruences only. All satisfy the claim, including 64 with the specified $D_2$. Another 128 arithmetic tests check the redirected Gram on all eight spaces, the widths and the total order, without constructing a full matrix. The checks give no independent verification of the asymptotic inputs.
+

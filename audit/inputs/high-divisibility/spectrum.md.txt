@@ -1,0 +1,55 @@
+# Mixing maximal arrays of different sizes
+
+Private research note, 14 December 2026. Candidate proof with finite certificates. No novelty claim or independent audit. The release tree is unchanged.
+
+## Statement
+
+Suppose a Hadamard matrix of order $h\ge16$ exists. Put $n=32h$. There is a maximal family of $n-d$ mutually orthogonal sign rows of length $n$ for every integer
+$$
+22\le d\le 19h-180,
+$$
+and also for $d=8,12,14,15,16,17,18,19,20$. The same length admits a full Hadamard matrix. Thus maximality means no sign row can be added to the specified family, even though more rows are possible at this length.
+
+In particular let $m=\lfloor n^{2/3}\rfloor$. Among the $m$ integers in $[n-n^{2/3},n)$ at least $m-12$ occur. Indeed $19h-180\ge(32h)^{2/3}$ at $h=16$ and the difference is increasing thereafter. The only missing cases in this construction below the upper endpoint are $1,\ldots,7,9,10,11,13,21$ as deficits. The first seven are impossible by Verheiden's completion theorem. We make no assertion of impossibility for the other five. Equivalently, at each of these lengths the number of sizes in the requested window is between $m-12$ and $m-7$.
+
+The hypothesis holds for all powers of two $n\ge512$ by the Walsh construction. It also holds for $32W\mid n$ with the common packet width $W$ used at length $n$ in the release paper, by the same Kolpakov input, and for every other $h$ admitting a Hadamard matrix. The estimate is a density in row counts, not in lengths. It does not apply at $n\equiv4\pmod8$. For such lengths the lower bound $(2n)^{2/3}-O(n^{1/3})$ for the specified two-block construction puts its output outside the requested window for large $n$.
+
+## Why the rows can be mixed
+
+Write the rows of a Hadamard matrix of order $h$ as $w_i$. Choose a width-32 orthogonal sign array $C_i$ at each index $i$, and take all rows $v\otimes w_i$ with $v$ a row of $C_i$. Different groups are orthogonal by the second factor. The deficits add. An unused index takes a full Walsh matrix of order 32.
+
+A possible extra sign row, reshaped as a $32\times h$ matrix $X$, would satisfy $C_i Xw_i^T=0$ for every $i$. For each column $x$ of $X$,
+$$
+x\in\sum_i\ker_{\mathbb Q} C_i,
+$$
+by $hX=\sum_i(Xw_i^T)w_i$. Thus any collection of arrays whose kernel sum contains no sign vector may be freely mixed. Individual maximality alone does not justify mixing.
+
+## Seven pairs
+
+For each pair of deficits
+$$
+(8,12),(8,14),(8,15),(8,17),(8,18),(8,19),(12,17)
+$$
+the file [certificates.json](certificates.json) gives two arrays $A,B$ and two coefficient lists. Either array can be used any number of times, with the total number of groups at most $h$. The arrays can differ between pairs. Each row is a mask with bit $j$ equal to one for a minus entry in column $j$, starting at bit zero.
+
+Here is the verification in [check.mjs](check.mjs). Stack $A,B$ to form $D$. The checker verifies row orthogonality within each array. It checks $D$ has rank 32 modulo the prime $p=1000003$. Each list $c=(a,b)$ satisfies $a^T A+b^T B=0$ modulo $p$. Write $u=a^T A=-b^T B$ modulo $p$. For the two lists the checker verifies there is no sign vector $x$ with both $u_1x=u_2x=0$ modulo $p$. It does so by splitting the 32 coordinates in half. Each half gives $2^{16}$ signed sums in the two coordinates. Their sets are symmetric, so disjointness excludes a zero total.
+
+**Lifting.** Each modular relation lifts to a rational relation with denominators prime to $p$. Select 32 independent rows of $D$ modulo $p$. Lift the coefficients on all other rows to ordinary integers and solve for the selected coefficients to make the combination exactly zero. The determinant of the selected rows is a unit modulo $p$, so Cramer's rule gives the asserted denominators and the solution reduces to the original coefficients. Each lifted common row annihilates the rational kernel sum. A sign vector in the sum would therefore violate the modular check. This step avoids any assumption on whether $p$ divides $h$.
+
+All modular operations in the checker are exact integers below $2^{53}$ in absolute value. In particular the rank elimination uses products of residues and the two-component sum key is less than $p^2$.
+
+## The exceptional sum 37
+
+Use the two arrays in the special record with deficits 18 and 19 on just two indices. They have all-ones first rows. All other groups are full. The corresponding $w_i$ can be taken to be the all-ones row and a row with both signs, by column sign changes. Thus the columns of $X$ are $u+v$ and $u-v$, both occurring, where $Au=Bv=0$. At each coordinate exactly one of $u,v$ is a sign and the other is zero.
+
+The support $T$ of $u$ has even size since its sum vanishes. For each negative set of a row of $A$, the sum of $u$ on that set is zero by subtracting its row equation from the all-ones equation. Its intersection with $T$ therefore has even size. The same holds for $T^c$ and $B$, and hence for $T$ and $B$ because each negative set has even size. The checker finds all 64 binary supports obeying these parity equations. For each it tests if the two sets can carry signed vectors orthogonal to their respective arrays, by matching the exact vectors of half sums. None can, including the empty and full cases.
+
+## Filling the interval
+
+The checker enumerates all sums $ia+jb$ from the seven pairs with $i+j\le14$ and adds 37. This covers the stated deficits through 125. For $126\le d\le19h-180$, choose the unique $i\in\{0,\ldots,18\}$ with $8i\equiv d\pmod{19}$. Then $j=(d-8i)/19$ is nonnegative since $d-8i\ge-18$. Moreover $19(i+j)=d+11i\le19h+18$, giving $i+j\le h$ as required.
+
+## Reproduction and scope
+
+Run `node check.mjs` here with Node.js and no packages. All inputs are in certificates.json. The search programs are exploratory and unnecessary for verification. The finite checks do not certify the general proof. A first literature check covered [Beder's question](https://doi.org/10.1016/S0378-3758(98)00020-2) and [Bulutoglu and Kaziska](https://doi.org/10.1016/j.jspi.2009.02.003) via previews and the release audit. Their small cases and tensoring result are background. No priority conclusion. Verheiden's [completion theorem](https://doi.org/10.1016/0097-3165(78)90019-5) is used only for the upper count. The optional width-$W$ example uses the release paper's Section 3.
+
+The original question for every large multiple of four, and any uniform improvement in the exponent, remain open in this exploration. To extend this argument one must replace the full orthogonal basis of length $h$ or change the factorization. Merely using a partial basis with deficit $e$ already costs $32e$ rows and leaves its orthogonal complement uncontrolled.

@@ -1,0 +1,39 @@
+time	status	query	size	file
+2026-12-15T15:38:29Z	200	http://export.arxiv.org/api/query?search_query=all:%22partial+Hadamard%22&max_results=50&sortBy=submittedDate&sortOrder=descending	34678 bytes	arxiv_partial.xml
+2026-12-15T15:38:29Z	200	http://export.arxiv.org/api/query?search_query=all:Hadamard+AND+(all:maximal+OR+all:unextendable)&max_results=50&sortBy=submittedDate&sortOrder=descending	111673 bytes	arxiv_maximal_orth.xml
+2026-12-15T15:38:30Z	200	https://arxiv.org/abs/2612.12372	36880 bytes	arxiv_young_v.html
+2026-12-15T15:38:30Z	200	https://arxiv.org/list/math.CO/new	633701 bytes	arxiv_mathco_new.html
+2026-12-15T15:38:31Z	200	https://hexagonmath.org/rss/all	81214 bytes	hexagon_rss.xml
+2026-12-15T15:38:31Z	200	https://aixiv.online/search?q=hadamard	198305 bytes	aixiv_hadamard.html
+2026-12-15T15:38:44Z	400	https://zenodo.org/api/records?q=%22partial%20Hadamard%22&sort=mostrecent&size=50	207 bytes	zenodo_partial.json
+2026-12-15T15:38:44Z	400	https://zenodo.org/api/records?q=maximal%20Hadamard%20deficit&sort=mostrecent&size=50	207 bytes	zenodo_maximal.json
+2026-12-15T15:38:44Z	400	https://api.openalex.org/works?filter=cites:doi:10.1016/S0378-3758(98)00020-2&per-page=100	246 bytes	openalex_beder.json
+2026-12-15T15:38:45Z	200	https://api.openalex.org/works/doi:10.1016/S0378-3758(98)00020-2	9417 bytes	openalex_beder_id.json
+2026-12-15T15:38:45Z	200	https://api.openalex.org/works/doi:10.1016/j.jspi.2009.02.003	11330 bytes	openalex_bk_id.json
+2026-12-15T15:38:45Z	200	https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.12372/citations?fields=title,externalIds,publicationDate&limit=100	26 bytes	s2_young.json
+2026-12-15T15:38:46Z	200	https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jspi.2009.02.003/citations?fields=title,externalIds,publicationDate&limit=100	2214 bytes	s2_bk.json
+2026-12-15T15:38:46Z	200	https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/S0378-3758(98)00020-2/citations?fields=title,externalIds,publicationDate&limit=100	4442 bytes	s2_beder.json
+2026-12-15T15:38:46Z	gh search repos (rc=0)	maximal partial Hadamard	277 bytes	gh_repos_1.json
+2026-12-15T15:38:47Z	gh search repos (rc=0)	partial Hadamard	1464 bytes	gh_repos_2.json
+2026-12-15T15:38:48Z	gh search repos (rc=0)	unextendable Hadamard	3 bytes	gh_repos_3.json
+2026-12-15T15:38:48Z	gh search code (rc=0)	Beder Hadamard maximal	3 bytes	gh_code_1.json
+2026-12-15T15:38:49Z	gh search code (rc=0)	Bulutoglu Kaziska	3 bytes	gh_code_2.json
+2026-12-15T15:38:49Z	gh search code (rc=0)	maximal partial Hadamard	3 bytes	gh_code_3.json
+2026-12-15T15:38:49Z	gh search code (rc=0)	partial Hadamard deficit	3 bytes	gh_code_4.json
+2026-12-15T15:38:50Z	gh search code (rc=0)	I_4-J_4/2 Hadamard	3 bytes	gh_code_5.json
+2026-12-15T15:38:50Z	gh search code (rc=0)	Bulutoglu Kaziska Hadamard	3 bytes	gh_code_ctrl.json
+2026-12-15T15:38:51Z	gh search code (rc=0)	Paley Hadamard matrix	12369 bytes	gh_code_ctrl2.json
+2026-12-15T15:39:58Z	000	https://zenodo.org/api/records?q=partial+Hadamard&size=50	 bytes	zenodo_partial2.json
+2026-12-15T15:39:58Z	400	https://zenodo.org/api/records?q=maximal+Hadamard&size=50	207 bytes	zenodo_maximal2.json
+2026-12-15T15:39:59Z	200	https://api.openalex.org/works?filter=cites:W1985502170&per-page=100&sort=publication_date:desc	226231 bytes	openalex_cites_beder.json
+2026-12-15T15:40:00Z	200	https://api.openalex.org/works?filter=cites:W2073935483&per-page=100&sort=publication_date:desc	124376 bytes	openalex_cites_bk.json
+2026-12-15T15:40:07Z	200	https://zenodo.org/api/records?q=partial+Hadamard&sort=mostrecent&size=25	1322449 bytes	zenodo_partial_Hadamard.json
+2026-12-15T15:40:09Z	200	https://zenodo.org/api/records?q=maximal+Hadamard&sort=mostrecent&size=25	224923 bytes	zenodo_maximal_Hadamard.json
+2026-12-15T15:40:11Z	200	https://zenodo.org/api/records?q=Hadamard+deficit&sort=mostrecent&size=25	200379 bytes	zenodo_Hadamard_deficit.json
+2026-12-15T15:40:46Z	gh api tree (rc=0)	teobanica/041	11 lines	gh_tree_teobanica_041.txt
+2026-12-15T15:40:46Z	gh api readme	teobanica/041	3799 bytes	gh_readme_teobanica_041.md
+2026-12-15T15:40:47Z	gh api tree (rc=0)	lluiseriksson/partial-hadamard-quadratic-c23c	24 lines	gh_tree_lluiseriksson_partial-hadamard-quadratic-c23c.txt
+2026-12-15T15:40:47Z	gh api readme	lluiseriksson/partial-hadamard-quadratic-c23c	2560 bytes	gh_readme_lluiseriksson_partial-hadamard-quadratic-c23c.md
+2026-12-15T15:40:52Z	gh api contents	teobanica/041/041.tex	60181 bytes	teobanica_041.tex
+2026-12-15T15:41:02Z	200	https://airr.science/search?q=maximal+partial+Hadamard	31645 bytes	airr_b45ad4.html
+2026-12-15T15:41:03Z	200	https://airr.science/papers?q=Hadamard	196583 bytes	airr_4fd1aa.html

@@ -1,0 +1,31 @@
+.venv/
+build/
+__pycache__/
+*.aux
+*.log
+*.out
+# Third-party documents read during the audits: kept locally, listed with digests in
+# audit/THIRD-PARTY-LOCAL.sha256, not redistributed.
+audit/search/**/*.pdf
+audit/search/**/*.html
+audit/inputs/**/young-v1.tex
+audit/search/rescan-2026-12-15/teobanica_041.tex
+audit/search/rescan-2026-12-15/gh_readme_*.md
+audit/search/**/*.err
+# Text extracted from third-party papers during the priority search (kept locally, digests listed).
+audit/search/coordinator/orrick.txt
+audit/search/priority/arxiv_young_pdf.txt
+audit/search/priority/ccds56.txt
+audit/search/priority/cph_arxiv.txt
+audit/search/priority/hex_diakin.txt
+audit/search/priority/hex_kol_pdf_v2.txt
+audit/search/priority/hex_kol_pdf_v3.txt
+audit/search/priority/hex_young_pdf_v1.txt
+audit/search/priority/kouk.txt
+audit/search/priority/p_1003.txt
+audit/search/priority/p_1201.txt
+audit/search/priority/p_1706.txt
+audit/search/priority/p_1910.txt
+audit/search/priority/p_2312.txt
+audit/search/priority/p_2603.txt
+audit/search/priority/p_2610.txt

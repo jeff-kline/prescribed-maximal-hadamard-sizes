@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/gENpV6lhxt/sxJCGjWERH9bGHnk</id>
+  <title>arXiv Query: search_query=abs:"partial Hadamard" AND (abs:maximal OR abs:nonextendable OR abs:non-extendable OR abs:unextendable OR abs:"cannot be extended")&amp;id_list=&amp;start=0&amp;max_results=50</title>
+  <updated>2026-12-15T13:15:56Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22partial+Hadamard%22+AND+(abs:maximal+OR+(abs:nonextendable+OR+(abs:non-extendable+OR+(abs:unextendable+OR+abs:%22cannot+be+extended%22))))&amp;start=0&amp;max_results=50&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1604.08665v1</id>
+    <title>Connecting the UMEB in $\mathbb{C}^{d}\bigotimes\mathbb{C}^{d}$ with partial Hadamard matrices</title>
+    <updated>2016-04-29T01:36:29Z</updated>
+    <link href="https://arxiv.org/abs/1604.08665v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1604.08665v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the unextendible maximally entangled bases (UMEB) in $\mathbb{C}^{d}\bigotimes\mathbb{C}^{d}$ and connect it with the partial Hadamard matrix. Firstly, we show that for a given special UMEB in $\mathbb{C}^{d}\bigotimes\mathbb{C}^{d}$, there is a partial Hadamard matrix can not extend to a complete Hadamard matrix in $\mathbb{C}^{d}$. As a corollary, any $(d-1)\times d$ partial Hadamard matrix can extend to a complete Hadamard matrix. Then we obtain that for any $d$ there is an UMEB except $d=p\ \text{or}\ 2p$, where $p\equiv 3\mod 4$ and $p$ is a prime. Finally, we argue that there exist different kinds of constructions of UMEB in $\mathbb{C}^{nd}\bigotimes\mathbb{C}^{nd}$ for any $n\in \mathbb{N}$ and $d=3\times5 \times7$.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-04-29T01:36:29Z</published>
+    <arxiv:comment>6 pages, no figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Yan-Ling Wang</name>
+    </author>
+    <author>
+      <name>Mao-Sheng Li</name>
+    </author>
+    <author>
+      <name>Shao-Ming Fei</name>
+    </author>
+    <author>
+      <name>Zhu-Jun Zheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.10314v1</id>
+    <title>Constructions of unextendible entangled bases</title>
+    <updated>2019-06-25T04:01:05Z</updated>
+    <link href="https://arxiv.org/abs/1906.10314v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.10314v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We provide several constructions of special unextendible entangled bases with fixed Schmidt number $k$ (SUEB$k$) in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ for $2\leq k\leq d\leq d'$. We generalize the space decomposition method in Guo [Phys. Rev. A 94, 052302 (2016)], by proposing a systematic way of constructing new SUEB$k$s in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ for $2\leq k &lt; d \leq d'$ or $2\leq k=d&lt; d'$. In addition, we give a construction of a $(pqdd'-p(dd'-N))$-number SUEB$pk$ in $\mathbb{C}^{pd}\otimes \mathbb{C}^{qd'}$ from an $N$-number SUEB$k$ in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ for $p\leq q$ by using permutation matrices. We also connect a $(d(d'-1)+m)$-number UMEB in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ with an unextendible partial Hadamard matrix $H_{m\times d}$ with $m&lt;d$, which extends the result in [Quantum Inf. Process. 16(3), 84 (2017)].</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-25T04:01:05Z</published>
+    <arxiv:comment>13 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Fei Shi</name>
+    </author>
+    <author>
+      <name>Xiande Zhang</name>
+    </author>
+    <author>
+      <name>Yu Guo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.06200v3</id>
+    <title>Achieving the Fundamental Limit of Lossless Analog Compression via Polarization</title>
+    <updated>2024-01-19T05:55:02Z</updated>
+    <link href="https://arxiv.org/abs/2312.06200v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.06200v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study the lossless analog compression for i.i.d. nonsingular signals via the polarization-based framework. We prove that for nonsingular source, the error probability of maximum a posteriori (MAP) estimation polarizes under the Hadamard transform, which extends the polarization phenomenon to analog domain. Building on this insight, we propose partial Hadamard compression and develop the corresponding analog successive cancellation (SC) decoder. The proposed scheme consists of deterministic measurement matrices and non-iterative reconstruction algorithm, providing benefits in both space and computational complexity. Using the polarization of error probability, we prove that our approach achieves the information-theoretical limit for lossless analog compression developed by Wu and Verdu.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-11T08:28:20Z</published>
+    <arxiv:comment>48 pages, 5 figures. This work was presented in part at the 2023 IEEE Global Communications Conference</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Shuai Yuan</name>
+    </author>
+    <author>
+      <name>Liuquan Yao</name>
+    </author>
+    <author>
+      <name>Yuan Li</name>
+    </author>
+    <author>
+      <name>Huazi Zhang</name>
+    </author>
+    <author>
+      <name>Jun Wang</name>
+    </author>
+    <author>
+      <name>Wen Tong</name>
+    </author>
+    <author>
+      <name>Zhiming Ma</name>
+    </author>
+  </entry>
+</feed>

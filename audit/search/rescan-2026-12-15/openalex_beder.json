@@ -1,0 +1,1 @@
+{"error":"Invalid query parameters error.","message":"'doi:10.1016/S0378-3758(98)00020-2' is not a valid OpenAlex source ID. Give the ID alone, like S0378 or https://openalex.org/S0378; join several IDs with | (any of them) or + (all of them)."}

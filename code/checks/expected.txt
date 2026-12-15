@@ -1,0 +1,25 @@
+A: 24 mutually orthogonal sign rows of length 32, deficit 8
+B: 13 mutually orthogonal sign rows of length 32, deficit 19
+stacked rows have rank 32 modulo p = 1000003
+obstruction test controls passed
+both relations a^T A + b^T B = 0 hold modulo p
+no sign vector x has u1.x = u2.x = 0 modulo p
+every integer from 126 to 277 is 8a+19b with a,b>=0 (hence every integer from 126 on); 125 is not
+seed pair check PASSED
+A (24 rows) and B (13 rows) have mutually orthogonal sign rows
+intersection of the two row spaces has dimension 5
+no sign vector is orthogonal to the intersection, so ker A + ker B contains no sign vector
+control passed: after deleting a row of B a sign vector appears in the kernel sum
+exact kernel-sum check PASSED
+blocks 4096, classes 32, ordered pairs considered 536870912
+pairs meeting the congruences 5120, of which with E = D_2: 64
+control passed: without the shift by 4 some partner is not a tail block
+barrier enumeration PASSED
+pivot table checked at P = 5, 13, 17: zero types vanish, pivots act as 4U or 4I
+Walsh order 2: pure 4, mixed 0
+Walsh order 4: pure 8, mixed 8
+Walsh order 8: pure 16, mixed 240
+Walsh order 16: pure 32, mixed 65504
+residue choices and gcd(mu, omega) = 1 checked in 87040 cases (g = 8, 16, 32, 64)
+every e from 126 to 1999 is 8a + 19b with a + b <= e/8; 125 is not of the form
+local checks PASSED

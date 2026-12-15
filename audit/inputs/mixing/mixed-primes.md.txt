@@ -1,0 +1,125 @@
+# Mixing across different auxiliary primes
+
+Private fourth pass, 15 December 2026. Candidate proof, not independently audited. Inputs are the [odd-quarter construction](prime-quarter.md), its [seed certificates](spectrum.md), the [highly divisible case](partial-basis.md), and the sources cited there. All widths and row counts refer to real sign matrices, and maximal means no further sign row can be added. Nothing here is a claim of priority.
+
+## Proposed results
+
+There is an absolute $c>0$. Fix $\varepsilon>0$ and put $B=n^{2/3}(\log n)^\varepsilon$.
+
+* At every sufficiently large $n$ divisible by eight, every multiple of four $d$ with $B\le d\le cn$ is the deficit of a maximal array. Thus in $[n-B,n)$ the fraction of the multiples of four attained tends to one, by using the theorem with $\varepsilon/2$. For $128\mid n$ the earlier note already covers all integers in the stated deficit range.
+* At every sufficiently large $n\equiv4\bmod8$, for any $B\le d\le cn$ there is an attained deficit on each side within $O(n/d)$, allowing equality. In $[n-B,n)$ the specific whole-group construction of the third pass, allowing the changes below, attains
+$$
+ (3\varepsilon/8+o(1)) B\,\frac{\log\log n}{\log n}
+$$
+distinct sizes. This asymptotic is for that method only, and is a lower bound for the full spectrum. In any fixed interval of deficits $[\alpha n,\beta n]$ with $0<\alpha<\beta<c$, all but $O_{\alpha,\beta}(n/\sqrt{\log n})$ multiples of four are attained.
+* The linear-interval assertion thus holds at **every** sufficiently large multiple of four. These are results about prescribed maximal sizes. The exact $n^{2/3}$ window and a better uniform existence exponent remain unresolved.
+
+## 1. Uniform scope of the third pass
+
+Write $w=4m$ with $m$ odd for the basic length, and use the third pass notation with $w$ in place of $n$. We describe precisely the two adjustments used below.
+
+**A fixed small proportion of dropped groups.** For all sufficiently large auxiliary primes $P\equiv1\bmod4$ in the range $P\le w^{1/3}/g^2$ with successful second prime, the third pass works simultaneously for $1\le l\le c_0 h$ with some absolute $c_0>0$. For now take $(P,m)=1$. Here $g$ is the slow factor from Section 8 at $w$. The lower bound on $P$ may be a sufficiently large absolute constant. To see uniformity, take $P$ above a constant $P_*$ and track the estimates with $(1/P_*)+c_0$ small, then let $w$ be sufficiently large.
+
+In fact $P^3/M=O(g^{-4})$, $tg^3/\Delta=O(g^{-3})$. All eight large cells in the original gap table can still be filled and their preceding gaps have length at least an absolute positive fraction of $q$. The omitted outer interval has length at most $2c_0 q+1$. Every block row has proportion $O(1/P_*)+o(1)$ of non-Paley blocks. The outer supports for $T_0,T_1$ are bounded unions of intervals of total length $O(q/P_*)+o(q)$, by the third pass counts. Their unions over omitted groups therefore touch at most $(O(1/P_*+c_0)+o(1))h$ inner block positions. Also $s_j/h=1+O(1/P_*)$ and $s_1-h\ge\Delta/8\to\infty$. Thus $s_1-h+l$ is eventually between 126 and $19s_1/32-180$. The same two seeds give exactly the same absolute projection gap $\gamma$ as in (1) of the third pass.
+
+In the one-exception case the upper energy is at most $(O(1/P_*)+o(1))h^2$, strictly less than $\gamma s_1^2$ for $P_*$ large. In the no-exception case, after removing the touched positions and the omitted part of the energy, the lower bound is at least $(13/8-O(1/P_*+c_0)-o(1))h^2$, greater than $s_j^2$. These estimates require no comparison between $c_0$ and a parameter depending on $w$. Equivalently, failure of uniform constants would give a sequence with $P\to\infty$ and $l/h\to0$ contradicting the third pass. We may always decrease $c_0$.
+
+**No coprimality restriction.** This adjustment is useful for the spacing and sieve at odd quarters. To avoid division by $P$ modulo $m$, compute on the quotient by the vectors constant on each half, rather than subtracting means. The quotient is free, using differences from one reference entry per half. The Walsh change of basis is invertible since $m$ is odd. On modes 0 and 1 take the quotient by the constant $P$-vector, and on modes 2 and 3 use the full module. Both $S$ and $S^T$ act on this quotient. In the application to $b=Sx$, the class of $b$ is supported on the omitted groups, and the class of $S^Tb$ is zero since $S^TSx-wx$ is blockwise constant on halves.
+
+Use the following list order instead of the third-pass table. Each row specifies a long zero list immediately before the pivot list, using the plus sign in both. All eight lists are distinct.
+ 
+| Mode | Zero list | Pivot list |
+|---|---|---|
+| 0 | $L_{12}$ | $L_{20}$ |
+| 1 | $L_{03}$ | $L_{21}$ |
+| 2 | $L_{33}$ | $L_{32}$ |
+| 3 | $L_{22}$ | $L_{23}$ |
+
+Each pivot acts as $4I$ on its mode before the invertible inner and sign factors. To ensure the two new pivot lists are nonempty, decrease the chosen $x_0,x_1$ by $P$ each before computing $x_2,x_3$ in Section 4 of the two-thirds paper. The prescribed congruences are unchanged. Now $P^2\le y_0,y_1<2P^2$, and $x_2,x_3$ change by $P$ each if their original choices are translated by $P$. The other estimates are unchanged to $O(P)$ for $x_i$ and $O(P^2)$ for $y_i$. The change $32KP$ in the widths before rounding is $o(\Delta)$ and the integral $b_0,b_1$ decrease by 2, staying positive. Reserve one entry of the table in each new pivot cell in addition to the eight large allocations in columns 2 and 3. The pivot lists need only have positive length. The preceding zero lists still have length $\gg q$. Transposing a block upper triangular submatrix reverses the block order of its off-diagonal entries, and all transposed pivots also act invertibly on the quotient. Thus $b$ is constant on each half modulo $m$ without needing $(P,m)=1$. In the subsequent variance argument the mean is taken over the reals as before. This adjustment can be omitted entirely for the mixing theorem by discarding $P\mid m$.
+
+## 2. Bounded integer vectors in the right kernel
+
+Let $A$ be any resulting odd-quarter array built with $P\asymp w^{1/3}/g^2$. Its core coordinates are partitioned into halves of length $2P$ and its two tails have total length $O(w/P)$. In what follows $D\in\{2,4,8,16\}$ is fixed. For any integer vector $z=(x,y_0,y_1)$ in the right kernel with entries in $[-D,D]$, $b=Sx$ is constant on each retained half, so the triangular argument still makes it constant modulo $m$ on every half. We do not assume the mod-four congruence for sign vectors.
+
+Let $\Pi$ subtract the real mean on each half. The total squared deviation of $b/m$ from these means is
+$$
+ \|\Pi b\|^2/m^2=w\|\Pi x\|^2/m^2\le16D^2.
+$$
+In each half the entries differ by integers. Subtract the most frequent value there. If there are $a$ entries other than that value in a half of length $L$, the variance sum is at least $a/2$. Indeed the sum of the squared multiplicities of the levels is at most $L(L-a)$ and the sum of unordered squared pair differences divided by $L$ equals the variance sum. The range on a half is at most $\sqrt{32}D$ by the two extreme terms. We obtain an integer vector $e$ on the core with at most $32D^2$ nonzero entries of absolute value at most $6D$, such that $b-me$ is constant on each half. Because $S^T$ preserves this space and $S^TSx-wx$ lies in it,
+$$
+ x=\tfrac14 S^Te+v,\qquad v\text{ constant on each half}. \tag{2}
+$$
+
+Two counting consequences will be used. There are at most $w^{O_D(1)}$ choices for $e$. Given $e$, the first integer entry of a half determines the other entries there. The full set of bounded integer kernel vectors thus has cardinality $\exp(O_D(w/P+\log w))=\exp(o(w))$, including the unconstrained tail entries.
+
+On the core consider either the nonzero set of $x$ or the set where $|x|<D$. Among vectors for which the indicated set has at most $s$ elements on the core, the number of possible **sets** is at most
+$$
+ \exp\{C_D(1+s/P)\log w\}. \tag{3}
+$$
+For a fixed $e$, on a half with fewer than $P$ marked positions a strict majority must be unmarked. For the nonzero set this determines the shift uniquely by the majority zero. For the second set, two distinct admissible shifts must both give an extreme value at some common coordinate, so their difference would have to be $2D$ in absolute value. The bounds then force both resulting halves to be constant, with the same empty marked set. Thus the set is determined on all but at most $s/P$ exceptional halves. Record the locations and one initial value on each exceptional half. This proves (3).
+
+## 3. Mixing different primes by column permutations
+
+Take $D$ arrays $A_i$ from Section 2 of the same length $w$, with deficits at most $\kappa w$ for a sufficiently small absolute $\kappa$. They need not have the same auxiliary prime. Use the rows $b_i$ of the Walsh matrix of order $D$. Independently change the columns of each $A_i$ by signed permutations, obtaining $A'_i$. Stack the rows of $b_i\otimes A'_i$ over all $i$. This gives orthogonal sign rows by construction. We show that the column changes can be chosen to give maximality.
+
+The distribution of the permutations is uniform **conditional on disjoint tail images**. Equivalently first choose disjoint sets of the prescribed tail sizes, then permute each core uniformly onto its complement and each tail onto its set, independently given those sets. This is possible since their total size $T=O_D(w/\min P_i)=o(w)$. Use independent fair column signs across all positions and indices.
+
+An extra row would be a $D$ by $w$ sign matrix $X$. Its Walsh transform $Y=W_D X$ has integer entries bounded by $D$. Row $i$ of $Y$ must be a signed permutation of a bounded integer kernel vector of $A_i$. At each coordinate the sum of the squares of its entries is $D^2$. Call a column pure of type $j$ if only its $j$-th entry is nonzero, then necessarily of absolute value $D$. Otherwise a valid column is mixed.
+
+**Few departures from one type.** Fix $j$ and let $s$ be the number of columns not pure of this type. The marked set of row $j$ where its magnitude is less than $D$ must equal the union of the nonzero sets of all other rows. If $s=0$ then $Y_j/D$ is a sign vector in a maximal array's kernel, impossible. If $s>0$, a different row has nonempty support of size at most $s$. In an orthogonal sign array of width $w$ and deficit $d_i$, the projector onto the kernel has diagonal $d_i/w$. A nonzero kernel vector has support at least $w/d_i$ by Cauchy–Schwarz applied to each coordinate and summation. Thus $s\ge1/\kappa$.
+
+Every marked coordinate is marked in at least two rows. Since the tails are disjoint, at least one mark there belongs to a core. So one row has a core marked set of size $u\ge s/D$. Every point of this set must lie in the other core marked sets or a tail. Given tail images and the other core permutations, its image is a uniform $u$-subset of a set of size at least $w-T$. For fixed unpermuted core marked sets, the probability of the required covering is at most
+$$
+ \left(\frac{Ds+T}{w-T}\right)^{s/D}
+$$
+when the base is below one. Tail values need not be enumerated. By (3) all choices and the distinguished rows together cost at most $\exp(C'_D(1+s/\min P_i)\log w)$.
+
+For $s\le\sqrt w$ the base is at most $w^{-1/5}$ for large $w$, as $\min P_i=w^{1/3-o(1)}$. Choose $1/\kappa$ larger than $10D(C'_D+2)$, increasing it if needed. The sum of the resulting geometric bounds tends to zero. For $\sqrt w<s\le\delta w$, with $\delta=1/(8D)$, the base is at most $1/2$ and the enumeration cost is $\exp(o(s))$ uniformly. These probabilities also sum to zero.
+
+**Many departures from every type.** Fix all unpermuted bounded vectors. There are only $\exp(o(w))$ tuples by (2). If there are at least $\delta w/2$ mixed columns, conditional on the permutations the independent signs give probability at most $2^{-\delta w/2}$ of validity. In fact, at any mixed coordinate choose an entry of nonzero magnitude less than $D$. Flipping only its sign changes every inverse Walsh coordinate by a number of magnitude strictly between zero and two, so at most one choice can yield a sign column. A column with an impossible squared norm can be rejected immediately.
+
+Otherwise, since every type has more than $\delta w$ departures, each row's nonzero set has size at most $(1-\delta/2)w$. For validity these sets must cover all coordinates. Off all tails each row has at least $\delta w/2-T$ zeros in its core. Given the tail images, expose $\lfloor\delta w/8\rfloor$ common non-tail positions successively. At each step the conditional chance of a zero from every row is at least $(\delta/4)^D$ for large $w$, even after conditioning on earlier revealed values. Coverage thus has exponentially small probability as well. The union bound proves existence of a maximal signed-permutation mixture.
+
+The proof only uses $D$ from a fixed finite list. All constants, including $\kappa$, can be chosen simultaneously.
+
+## 4. Hitting the prescribed size for $8\mid n$
+
+When $128\mid n$, use the prior [incomplete-basis argument](partial-basis.md). Otherwise $n=Dw$ with $D\in\{2,4,8,16\}$ and $w=4m$ with $m$ odd. Choose two distinct successful primes $P,Q$ in $[Y,2Y]$ for $Y=w^{1/3}/g^2$, using the dyadic count of the third pass. Use one copy at $P$ and the other $D-1$ at $Q$. At zero drops their total deficit $d_0=O_D(w^{2/3}g^2)=o(B)$ is divisible by four. Each copy may independently increase its deficit by $4P l$ or $4Q l$ for $1\le l\le c_0 h$.
+
+First drop one group from each copy. The remaining target in units of four is
+$$
+ N=(d-d_0)/4-P-(D-1)Q.
+$$
+For any prescribed multiple of four $B\le d\le cn$, we have $N>P Q$ for large $n$. Take $a\in[0,Q-1]$ with $Pa\equiv N\bmod Q$, and put $b=(N-Pa)/Q\ge0$. Drop $a$ further groups from the first copy and $b$ further groups from one copy at $Q$. Every individual deficit is at most $d\le c D w$. Taking $c$ small enough gives both the $\kappa w$ limit and the $c_0 h$ group limit since $4Ph\sim w$ or $4Qh\sim w$. Section 3 makes the resulting size maximal. This use of two distinct primes removes the divisibility constraint of a single prime at widths divisible by eight.
+
+## 5. Spacing and the narrow window at odd quarters
+
+Return to $n=w=4m$ with $m$ odd. For every dyadic range $[Y,2Y)$, with $Y$ above a large fixed constant and $2Y\le n^{1/3}/g^2$, the third-pass averaging argument excludes at most $O(g^2 Y/(\log n)^4)$ primes of class 1 modulo 4. Here $H\gg X^{1/2}$ and $\log X\asymp\log n$ for the entire range, so the same application of [Koukoulopoulos, Theorem 1.3](https://dms.umontreal.ca/~koukoulo/documents/publications/shortaps.pdf#page=3) works uniformly. The upper endpoint may be rounded down. At fixed $Y$ the number of failures is eventually zero. The fixed-modulus prime number theorem gives successes in every such range. By Section 1 all these successes can be used.
+
+For any target deficit $B\le d\le cn$ take $Y=n/d$ and a successful prime $P\in[Y,2Y)$. By increasing the constant lower threshold on $P$ if needed, $s_0+s_1=(1+O(1/P))n/(2P)<0.6d$. The attainable progression in steps of $4P$ passes $d$ since $4Ph\sim n$ up to relative $O(1/P)$, and $c$ is small. Thus both neighbors are within $8n/d$. For $8\mid n$ Section 4 already gives steps of four, with room at the two endpoints by slightly decreasing the exponent on the logarithm and decreasing $c$.
+
+Now let $L=\log n$, $B=n^{2/3}L^\varepsilon$. Use all successful primes between $g n/B$ and $n^{1/3}/g^2$ (discard incomplete dyadic intervals). The sum of $1/P$ over these primes is
+$$
+ \left(\frac{3\varepsilon}{2}+o(1)\right)\frac{\log L}{L}.
+$$
+Indeed the log of the ratio of endpoints is $\varepsilon\log L-o(\log L)$, throughout $\log P\sim L/3$, and the prime number theorem in the class $1\bmod4$ gives this by partial summation. Failure losses from the preceding estimate are $O(g^2\log L/L^4)$ in reciprocal mass. The initial deficit is uniformly $o(B)$. Each prime therefore gives $(1+o(1))B/(4P)$ sizes in this window. For two different primes the overlap is at most $B/(4PQ)+1$. The total double count is $O(B(\log L/L)^2+n^{2/3}/L^2)=o(B\log L/L)$.
+
+For the matching method upper bound we mean the odd-quarter two-tail construction with a prime $P$ and whole groups dropped, no tensor combinations. Every size is a multiple of $4P$. A size in the window requires $2n/(4P+2)\le B$. The original deficit is at most $2n/(4P)$ by the Gram identity and at least $(4P-2)^2$ by the compulsory term. Hence $P\le C n^{1/3}$. Summing $B/(4P)+1$ over all class-1 primes between these limits gives the same leading term. This proves the method asymptotic. Other maximal arrays may have more sizes.
+
+## 6. Almost all multiples of four in a linear band
+
+Fix $0<\alpha<\beta<c$. For all sufficiently large $n=4m$ with $m$ odd, take the successful primes $P\equiv1\bmod4$ between a sufficiently large constant depending on $\alpha$ and $n^{1/10}$. Each accommodates every multiple of $4P$ whose deficit belongs to $[\alpha n,\beta n]$, since the starting deficit is $<\alpha n/2$ and the available drop limit passes $\beta n$. It suffices to bound the number of integers $r/4$ in this interval of row counts with no such prime factor. We give the sieve details so that no distribution theorem for the short-interval prime failures is needed.
+
+Set $Z=\lfloor n^{1/5}\rfloor$. Form squarefree products $d\le Z$ of the successful primes, including $1$, and let $G=\sum_d1/\varphi(d)$. We have $G\gg_\alpha\sqrt{\log n}$. The unrestricted product mass $\prod_P(1+1/(P-1))$ has this order by [Mertens' theorem for progressions](https://people.math.carleton.ca/~williams/papers/pdf/057.pdf), since the omitted failures have total reciprocal sum $O(g^2/L^3)=o(1)$. Under the normalized product weights a prime occurs with probability $1/P$. The expected log of the product is $\sum_P(\log P)/P\le (1/10+o(1))\log n$ by the ordinary prime number theorem. Markov's inequality keeps a positive fraction of the mass below $Z$.
+
+Let $S$ be the sifted integers in the interval and $f(x)=\sum_{a\in S}e^{2\pi i a x}$. For each such $d$, summing $f(b/d)$ over reduced residues gives $\mu(d)|S|$ by the elementary Ramanujan sum identity for squarefree $d$ coprime to all $a\in S$ (by inclusion-exclusion only the divisor 1 contributes). Cauchy–Schwarz gives at least $|S|^2/\varphi(d)$ for the corresponding sum of squared moduli. All the reduced fractions together are separated modulo one by at least $1/Z^2$. On disjoint arcs of that length centered at them, bound each sampled $|f|^2$ by the arc average plus the integral of the absolute derivative of $|f|^2$ over its arc. Thus
+$$
+ G |S|^2\le Z^2\|f\|_2^2+2\|f\|_2\|f'\|_2
+ \le (Z^2+4\pi n)|S|
+$$
+by orthogonality. This proves the asserted exception bound.
+
+## Scope and verification
+
+The general proofs here are analytical. The local script checks selected finite ingredients and does not implement or certify the asymptotic construction. The random argument is existential, with no efficient procedure claimed for finding or certifying the permutations at a given width. These results require a separate proof and attribution review before promotion.
+

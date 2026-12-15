@@ -1,0 +1,126 @@
+# Leaving the old span at prime-quarter lengths
+
+Private candidate proof from one bounded pass. No independent examination or priority review. The release is unchanged. Inputs are [the two-thirds paper](https://github.com/jeff-kline/partial-hadamard-two-thirds/blob/9ee454e/paper/main.tex), [Young v1](https://arxiv.org/abs/2612.12372v1) and the [width-32 certificates](spectrum.md). The incomplete-basis argument of pass 2 is not needed at odd quarters.
+
+## Claim
+
+For all sufficiently large $n=4m$ with $m$ odd, including $n=4p$ for prime $p$, let $F(n,B)$ count integers $r\in[n-B,n)$ occurring as sizes of maximal orthogonal sign families at width $n$. The proposed bounds are
+$$
+\begin{aligned}
+F(n,n^{2/3+\eta})&\gg_\eta n^{2/3+\eta} &&(0<\eta<1/3),\\
+F(n,B)&\gg_\varepsilon B\,\log\log n/\log n
+   &&(B=n^{2/3}(\log n)^\varepsilon,\ \varepsilon>0).
+\end{aligned}
+$$
+The constructed sizes are multiples of four. We may restrict to deficits in $[B/2,B]$, with larger arrays of the same width available. No improvement for the exact $n^{2/3}$ window follows.
+
+## A simple escape
+
+Take the original array $A=[S\mid P_0\otimes v_0\mid P_1\otimes v_1]$ of the two-thirds paper. The core $S$ is square nonsingular. The appended pieces use $h$ rows of Hadamard matrices of orders $s_j>h$. Replace one row of $P_1$ by an unused Hadamard row, thus changing one group of $t$ rows. Orthogonality and Section 5 maximality still hold. Each changed row is outside the old real span, since its core fixes its coefficients uniquely. This alone leaves the size unchanged.
+
+For a size change we drop whole groups and reassign one tail. We can view this as retaining all unchanged rows, removing the others and adding the modified rows. No bound of a constant number of changes is asserted.
+
+## Core layout
+
+Use $P,t=4P,h,N=n/(t+2),\Delta=n/t^2,s_j,K=g^2,M$ from Sections 3–5, with $P$ the first auxiliary prime. Use Section 8's $W,g$ so $K=(\log n)^{o(1)}$ and $32W\mid g$ eventually. Assume $P\to\infty$, $(P,m)=1$, $P^3=o(M)$ and $tg^3=o(\Delta)$, verified below. We have
+$$
+s_j\in[N,N+\Delta/4],\quad h=(n-s_0-s_1)/t\sim N,\quad
+s_j\sim h,\quad \lambda_j=n-ts_j\ge13N/8 .
+$$
+Choose $s_1$ in the upper half of its interval, possible since the step $4tK=o(\Delta)$. Hence $s_1-h\to\infty$ and $s_1/32$ is a Hadamard order by the packet input.
+
+Write $U$ for the order-$P$ quadratic character matrix, $f_i$ for the four Walsh columns of order four, $F_i=f_if_i^T$, $v_i=f_i\otimes{\bf1}_P$. Let $V$ consist blockwise of the span of $v_0,v_1$. This means constant on each of the two halves distinguished by $v_1$ in every block. Each half has $2P$ entries. Both $S$ and $S^T$ preserve $V$ and its perpendicular space, and
+$$
+SS^T=S^TS=nI-I_h\otimes(s_0v_0v_0^T+s_1v_1v_1^T).
+$$
+Equality of the two Grams follows by commutation with the right side and invertibility. On the directions $j=0,1$ the induced matrices are $2T_j$ with $T_j$ integral, $T_jT_j^T=(\lambda_j/4)I$, $\lambda_j/4=m-Ps_j$ odd.
+
+Use the following freedoms in Young's Section 3. Block indices have outer coordinate modulo $2q$ and $K$ inner indices, $h=2qK$, $q\asymp M/P$. In the table of multiplicities, $x_i\sim M/P$ for all four row margins, $y_0,y_1=o(M/P)$ and $y_2,y_3\sim2M/P$. Allocate $\lfloor M/(10P)\rfloor$ to each cell of columns 2 and 3 before matching the remaining margins. Both sign choices of $L_{ij}^{\pm}=F_i\otimes U\pm F_j\otimes I$ each have multiplicity $r_{ij}$. Translate all words for each list to consecutive positive offsets. Every offset $a$ also accounts for $-a,q+a,q-a$ modulo $2q$. Reordering these intervals preserves the complementary identities. Use the following adjacent pairs of lists with internal sign $+$ on the positive differences $1,\ldots,(q-1)/2$.
+
+| Walsh mode | Preceding zero list | Next list, used at its first offset | Pivot on the $P$ coordinates up to sign |
+|---|---|---|---|
+| 0 | $L_{12}^+$ | $L_{02}^+$ | $4U$ on the zero-sum space |
+| 1 | $L_{03}^+$ | $L_{13}^+$ | $4U$ on the zero-sum space |
+| 2 | $L_{33}^+$ | $L_{32}^+$ | $4I$ on the whole space |
+| 3 | $L_{22}^+$ | $L_{23}^+$ | $4I$ on the whole space |
+
+All eight lists are distinct. On each indicated mode there is a gap of $\gg q$ zero offsets immediately before an invertible pivot modulo $m$. Indeed the inner factor on that mode is, up to sign, the tensor of the appropriate $H_U^b$ and the order-$g$ Walsh matrix in Young's displayed array (his subscript denotes a skew shift). It has Gram $K I$, invertible modulo odd $m$. Also $U^2=PI-J$ and $P$ is a unit modulo $m$. The difference convention is immaterial since both signs of each offset occur. Wraparound contributes just a sign.
+
+All non-Paley lists together occupy $O(g+P+M/P^2)=o(q)$ positive offsets by the formulas for $\ell,u_i,z_i,b_j$. The extra offsets $0,q$ contribute two more. On directions 0 and 1, Paley types act on the constant $P$-vector only through their second index, so at most $O(y_0+y_1)=o(q)$ additional positive offsets occur for $T_j$. Thus both $T_j$ are supported at outer differences in a bounded number of cyclic intervals of total length $o(q)$. And each block row has only $o(h)$ non-Paley blocks.
+
+## Replacing the tail
+
+Take any integer $l\ge1$ with $l=o(h)$. Drop the first $l$ entire block rows in outer-first order. Denote them by $I$, and the others by $R$. The outer support of $I$ lies in an interval of length $\lceil l/K\rceil=o(q)$. Retain the surviving core rows and tail 0, with tail matrix denoted $B_0$. Replace the second tail by $B_1\otimes v_1$ for an $(h-l)\times s_1$ orthogonal sign array $B_1$. The core Gram ensures row orthogonality. The resulting deficit is $s_0+s_1+4Pl$.
+
+Choose $B_1$ so that for an absolute $\gamma>0$ and every sign vector $y$ of length $s_1$,
+$$
+\|B_1y\|^2\ge\gamma s_1^2. \tag{1}
+$$
+Indeed $s_1-h+l=o(s_1)$ tends to infinity. Use the certified pair of deficits 8 and 19 at width 32 and full Walsh groups along a Hadamard basis of order $s_1/32$. Every such deficit is available by the coin argument in the [first note](spectrum.md).
+
+Let $E$ be the intersection of the two real seed row spaces. Its orthogonal complement is the sum of their kernels. The rational certificate excludes any real sign vector in that sum too, by rational elimination. The squared projection of a width-32 sign onto $E$ has a positive minimum $\beta$ over that finite set. The span of $B_1$ contains $E\otimes\mathbb R^{s_1/32}$, so the squared projection of a sign vector is at least $\beta s_1/32$. Row orthogonality proves (1) with $\gamma=\beta/32$. In particular the retained second tail cannot be unchanged, since an unused Hadamard row would annihilate it. Each changed row is outside the original span by core uniqueness.
+
+## The core of a possible extra row
+
+Let $(x,y_0,y_1)$ be a putative orthogonal sign row, written as a column. Put $b=Sx$ on **all** blocks, including those dropped. On surviving blocks
+$$
+ b_R=-(B_0 y_0)\otimes v_0-(B_1 y_1)\otimes v_1 .
+$$
+We prove that $b$ is constant modulo $m$ on each half of every block.
+
+Project onto $V^\perp$ by subtracting the mean on each half. Call this projection $\Pi$. It is defined modulo $m$ since $2P$ is a unit. Now $\Pi b$ is supported on $I$, and
+$$
+S^T\Pi b=\Pi S^TSx=n\Pi x=0\pmod m.
+$$
+Work separately in each Walsh mode. The first two modes retain only zero-sum vectors in their $P$ coordinates and the last two are unrestricted. These are direct summands even modulo $m$ since $4P$ is a unit. Pad the input with zeros to fill the entire first $a=\lceil l/K\rceil$ outer positions. For a mode with pivot offset $u$ in the table, take outer columns $u,\ldots,u+a-1$ of $S$. The submatrix with outer rows $0,\ldots,a-1$ is upper triangular in blocks. Indeed the differences strictly below the diagonal belong to the preceding zero list, and the diagonal consists of invertible pivots. The transpose is therefore injective on that supported input, even for composite $m$. Thus $\Pi b=0\bmod m$ as claimed.
+
+Two core rows from the same half of the same block differ in $n/2$ positions since their original tails coincide. This is even, so the corresponding entries of $b$ differ by a multiple of four. As $m$ is odd, all differences within a half are multiples of $n$.
+
+Over the reals, $\|\Pi b\|^2=n\|\Pi x\|^2\le n th<n^2$. Thus the sum over halves of the squared deviations from the half mean, in units of $n$, is less than 1. Within any half the scaled entries differ by integers. A range of 2 or more costs at least 2 from the extremes alone. If there are two levels one unit apart with multiplicities $j,L-j$ for $L=2P$, the cost is $j(L-j)/L$. Since $L\ge4$, only a singleton exception can cost less than 1, and two nonconstant halves cannot both occur. Consequently either $\Pi b=0$ or $\Pi b=\pm n\Pi e_i$ for a single omitted row index $i$. By $S^T\Pi b=n\Pi x$, either
+$$
+x\in V,\qquad\text{or}\qquad x=\pm S^Te_i+v,\quad v\in V.
+$$
+
+## Neither possibility extends
+
+**One exception.** In every Paley block in row $i$, each half of that row contains both signs. It is impossible to add a nonzero constant there and still have signs. Thus $v=a_0\otimes v_0+a_1\otimes v_1$ is supported on $o(h)$ blocks, with coefficients bounded by 2. On the retained blocks $SS^Te_i$ vanishes by the block diagonal Gram. Hence
+$$
+ B_1 y_1=-2(T_1a_1)_R,\quad
+ \|B_1 y_1\|^2\le\lambda_1\|a_1\|^2=o(h^2),
+$$
+contradicting (1). Here $\lambda_1=O(h)$ by the width bounds.
+
+**No exception.** Write $x=a_0\otimes v_0+a_1\otimes v_1$. At each index one coefficient is a sign and the other is zero. On $R$,
+$$
+ (T_ja_j)_R=-B_j y_j/2 .
+$$
+The right side has constant parity since distinct rows of $B_j$ differ in the even number $s_j/2$ of places. Over the binary field $T_j$ is orthogonal and fixes the all-ones vector by its odd row norms. Accordingly $a_j$ has constant parity off the set of columns touched by the omitted rows of $T_j$. This set has size $o(h)$, since an outer interval of length $o(q)$ plus a bounded union of intervals of total length $o(q)$ has size $o(q)$, with $K$ inner indices per outer index.
+
+One direction $j$ therefore has $|a_j|=1$ at $h-o(h)$ positions. On $I$ the operator $T_j$ uses only $o(h)$ input positions, so $4\|(T_j a_j)_I\|^2\le\lambda_j o(h)=o(h^2)$. It follows that
+$$
+ s_j^2\ge\|B_j y_j\|^2=\lambda_j\|a_j\|^2-o(h^2)
+ \ge (13/8-o(1))h^2 ,
+$$
+impossible since $s_j\sim h$. This proves maximality.
+
+## Counting
+
+Use either of the following ranges for the auxiliary prime $P\equiv1\bmod4$, writing $L=\log n$.
+$$
+\begin{array}{ll}
+ B=n^{2/3+\eta}:&
+ n^{1/3-3\eta/4}\le P\le n^{1/3-\eta/4},\\
+ B=n^{2/3}L^\varepsilon:&
+ n^{1/3}L^{-3\varepsilon/4}\le P\le n^{1/3}L^{-\varepsilon/4}.
+\end{array}
+$$
+Throughout both ranges $P\gg n^{1/12}$, $P^3=o(M)$, $tg^3=o(\Delta)$ and $s_0+s_1=o(B)$. Remove primes dividing $m$, at most 12 of this size. On each complete dyadic subinterval $[Y,2Y)$ use the paper's Section 3 estimate with $X=\lceil n/Y\rceil$, $H=\lfloor n/(2048Y^2)\rfloor$, $Q=16K$. Its spacing proof is unchanged. Since $H\gg X^{1/2}$ and $Q^2\le H/X^{1/6}$, [Koukoulopoulos Theorem 1.3](https://dms.umontreal.ca/~koukoulo/documents/publications/shortaps.pdf#page=3) bounds failed first primes by $O(QY/L^4)$, leaving $\gg Y/L$ successes uniformly by the prime number theorem modulo four.
+
+Each successful $P$ contributes all multiples of $4P$ in the row interval $[n-B,n-B/2]$. Indeed such a size is $4P(h-l)$ with positive $l=O(B/P)=o(h)$. There are $\gg B/Y$ such multiples, and any one size has at most 12 possible prime divisors in the specified range. Thus each dyadic interval contributes $\gg B/L$ incidences after allowing for bounded overlap globally. The two ranges contain respectively $\gg_\eta L$ and $\gg_\varepsilon\log L$ disjoint such intervals. This yields the two claimed bounds.
+
+## Scope
+
+For $n/D\equiv4\bmod8$ and fixed $D=2,4,8,16$, apply the proof at $n/D$ targeting the interval with $B/D$ and then tensor with the order-$D$ Walsh matrix. The argument is unchanged by these fixed factors and the tensoring lemma preserves maximality. If one also accepts [the separate second pass](partial-basis.md) for $128\mid n$, the same two lower bounds follow for every sufficiently large multiple of four. That last combination depends on an additional unaudited proof.
+
+The prime-quarter result uses neither that combination nor an assumption of a full Hadamard matrix of order $n$. It changes row counts by $4P$ at each fixed auxiliary prime and retains the original core deficit. No claim here concerns density at exact width $n^{2/3}$, a better exponent, or a fixed-size local exchange.
+

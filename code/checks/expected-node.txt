@@ -1,0 +1,15 @@
+Bessel slack, targeting margins, coin counts and sample cyclic supports passed.
+Four Walsh gaps and pivots checked at P=5,13,17 with odd prime and composite moduli. Half variances checked through size 12 for levels 0,1,2.
+Walsh order 2 pure 4 mixed 0
+Walsh order 4 pure 8 mixed 8
+Walsh order 8 pure 16 mixed 240
+Walsh order 16 pure 32 mixed 65504
+Majority masks, quotient pivots and residue tests passed.
+336 local layouts passed. Reflection, residue, direct block parity and signed shift checks passed.
+{
+  rawBlocks: 4096,
+  orderedPairsConsidered: 536870912,
+  total: 5120,
+  direct: 64
+}
+128 scalar Gram, multiplicity and width controls passed.

@@ -1,0 +1,155 @@
+# Prescribing every row count by reflecting four columns
+
+Private pass 6, 15 December 2026. Candidate proof. No independent examination or priority check. The release is unchanged. The earlier notes are part of the argument. In particular we use [pass 3](prime-quarter.md), [pass 4](mixed-primes.md), [pass 2](partial-basis.md) and [the width-32 certificates](spectrum.md), together with [Young v1, Section 3](https://arxiv.org/abs/2612.12372v1) and [the two-thirds paper](../../partial-hadamard-two-thirds_release/paper/main.tex).
+
+## Statement
+
+There is an absolute $c>0$ such that, for each fixed $\varepsilon>0$ and every sufficiently large $n$ divisible by four, **every integer** $d$ in
+$$
+ n^{2/3}(\log n)^\varepsilon\le d\le cn
+$$
+is the deficit of a maximal family of mutually orthogonal sign rows of length $n$. Larger families exist at the same length. Consequently, among **all integers** in $[n-n^{2/3}(\log n)^\varepsilon,n)$ the proportion attained tends to one, by applying the result with $\varepsilon/2$. The statement leaves open the window of width exactly $n^{2/3}$ and the exponent for the minimum deficit.
+
+The change is local. We apply orthogonal maps to disjoint fours of columns and throw away rows that cease to be signs. Orthogonality survives. The key is to prove that every possible extra sign row would undo to a sign row as well. It would then be forced to coincide up to sign with one of the rows just spoiled. The construction also needs a way to spoil an odd number of rows.
+
+## 1. Preparing the core when $n=4m$ with $m$ odd
+
+Use pass 3 with $P\asymp n^{1/3}/g^2$ a successful prime, $P\equiv1\bmod4$, coprime to $m$. The dyadic supply there leaves many choices after excluding divisors of $m$. Here $g=2^k$ is the slow factor of Section 8, $K=g^2$, and $t=4P$. In particular $g\to\infty$, $g=(\log n)^{o(1)}$. The $h=2qK$ block indices are triples consisting of an outer coordinate modulo $2q$, a middle binary coordinate of size $g$, and an inner binary coordinate of size $g$. A row within a block has coordinates $(\alpha,p)$ with $\alpha\in\mathbb F_2^2$ and $p\in\mathbb F_P$, and likewise $(\beta,p')$ for columns.
+
+Two adjustments to the layout will be used. First write $m=gw+r$, $r$ odd in $[1,g)$. Use $\theta\in\{1,2,3,4\}$ congruent to $w$ modulo four in place of Young's $c$. Split the bits from position 3 upwards equally up to rounding between $c_0,c_1$ and give the unused lower bits to $c_0$. The two runs still have length $\gg k$. Choose
+$$
+ r\ell\equiv(w-\theta)/4\pmod{8g},\qquad
+ \ell\equiv0\pmod3,\qquad 8g\le\ell<32g.
+$$
+The moduli are coprime and $r$ is odd. Write
+$$
+ A=1+4\ell g,\qquad D=Ar+g\theta.
+$$
+Then $D$ is Young's multiplicity of $D_0=J_t-2I_t$, $32K\mid m-D$, and $\gcd(D,A)=1$ since $A$ is odd and $1\bmod3$. Young's other two coefficients are $A(g-r)+gc_0+K$ and $gc_1$. All are $O(g^3)$ and the second is divisible by $g$. Thus the same residue and width proof works with these choices made before choosing the multiplicities. In particular $P^3/M=O(g^{-4})$, $tg^3/\Delta=O(g^{-3})$ and $\Delta/(tK)\to\infty$. Put the exceptional list of length $\ell$ first, at positive offsets $1,\ldots,\ell$.
+
+Second, isolate one pivot for each Walsh mode on **both sides**. Use the table of pass 3, repeated here. Subscripts on $L$ are its two Walsh indices.
+ 
+| Mode | Zero type | Pivot type |
+|---|---|---|
+|0|12|02|
+|1|03|13|
+|2|33|32|
+|3|22|23|
+
+Use the plus versions. All eight types are distinct and have allocations $\gg q$. Split each zero list into two nearly equal lists flanking a singleton split off the pivot type. Use separate complementary words for each part, including the singleton. The remaining words can be placed outside these four triples. This is a bounded increase of the list count, still $o(k)$ shifts, with no change to the sum of Grams. Take the common gap radius at least $\eta q$ for some absolute $\eta>0$, decreasing $\eta$ to leave the pivots away from the endpoints of the positive offset range. The bounded-interval support estimates of pass 3 are preserved.
+
+Here are the properties of the resulting square core $S$ used below. The space $V$ is constant separately on the two halves in every block, distinguished by the value of the first nonconstant Walsh column $f_1$. Each half has $2P$ indices. Write $\Pi$ for subtraction of the mean on each half. With $v_j=f_j\otimes{\bf1}_P$,
+$$
+ S^TS=SS^T=nI-I_h\otimes(s_0v_0v_0^T+s_1v_1v_1^T).
+$$
+Both $S$ and $S^T$ commute with $\Pi$. The two tail widths satisfy $s_j\sim h\sim n/(4P)$, and $s_0+s_1=o(n^{2/3}(\log n)^\varepsilon)$.
+
+**Two intervals.** If $x$ is integral and $b=Sx$ belongs to $V$ outside outer indices
+$$
+ [0,a)\ \cup\ [q,q+a),\qquad a<\eta q,
+$$
+then $b$ is constant modulo $m$ on each half everywhere. Indeed $\Pi$ is defined modulo $m$ since $2P$ is a unit, and $S^T\Pi b=n\Pi x=0\bmod m$. Work separately on each mode of $\Pi b$. On modes 0 and 1 the spatial part is the zero-sum module, and on 2 and 3 it is the whole module. For the singleton at offset $u$, the terms of $S$ there and at its three partners, on this mode, have form
+$$
+ (z^u-z^{-u})\otimes M_1+z^q(z^u+z^{-u})\otimes M_2,
+$$
+with $z$ the signed cyclic shift, $z^{2q}=-I$. Each $M_i$ is invertible modulo $m$ on the mode, by the inner Gram $K I$ and the spatial multiplier $4U$ or $4I$ of pass 3, where $U^2=PI-J$. The translated input supports at $u$ and $-u$ are disjoint including their translates by $q$. Each is isolated from all other contributing offsets by the two gaps and their reflected copies. Multiplication by $z^q$ preserves the two-interval input support as a set. Restrict the transpose equation to each translated support and undo its shift, keeping the wrap signs. For the input $v$ in this mode the two equations are
+$$
+ (I\otimes M_1^T+(z^q)^T\otimes M_2^T)v=0,\qquad
+ (-I\otimes M_1^T+(z^q)^T\otimes M_2^T)v=0.
+$$
+Subtracting gives $v=0$. We need both equations, since a single combined coefficient need not be invertible.
+
+Drop $l$ full groups in outer-first order, $1\le l\le c_0' h$ with $c_0'$ sufficiently small, and use the second tail of pass 3 with the uniform projection gap. Call the array before further deletions $H$. By pass 3 and Section 1 of pass 4 it is maximal. The preceding two-interval argument replaces the old triangular step. The estimate for the number of positions touched by the omitted rows of $T_j$ stays $O(c_0'+o(1))h$ because only boundedly many intervals were introduced. The projection-gap and energy arguments are unchanged.
+
+## 2. Which rows a reflection spoils
+
+On four chosen columns use $G=I_4-J_4/2$. It is an orthogonal involution. A sign quadruple with even minus count stays sign-valued. One with odd count becomes three zeros and one entry of magnitude two. All columns in any one reflection use the same spatial coordinate $p'$. All events below use distinct spatial coordinates, and the reflections within an event use disjoint columns.
+
+Write the support of Young's $C(r)$ in inner column $j$ as
+$$
+ N_j=\{i\ne j:\ \text{bit }\lfloor\log_2(i\mathbin{\mathrm{xor}}j)\rfloor\text{ of }r\text{ is set}\}.
+$$
+It has size $r$. Fix a block column with outer center $u$, middle 0 and inner $j$. Directly from Young's $Z$ and the exceptional list, the $D_0$ blocks, allowing signs and the Walsh flip $R$, are at these block rows:
+
+* At outer $u$, middle 0 and inner $i\in N_j$, or middle in the support of column 0 of $C(\theta)$ with arbitrary inner index.
+* At outer $u\pm a$ and $u+q\pm a$ for $1\le a\le\ell$, arbitrary middle and inner $i\in N_j$.
+* Nowhere else, in particular none at $u+q$.
+
+These are $D$ blocks. At the shifted offsets the flip $R$ depends on the outer and middle indices, independently of the inner column. At the center no flip is present.
+
+A **full reflection** takes all four $\beta$ in a single block column at $p'$. It spoils exactly the four rows with $p=p'$ in each of the listed blocks. Indeed all other blocks have even parity there, since at fixed spatial coordinates their four entries are a signed Walsh row. In a $D_0$ block exactly one entry is reversed when $p=p'$.
+
+A **pair reflection** takes the same two-element set $L$ of Walsh indices in each of two inner columns $j,j'$ with identical outer and middle indices. It spoils rows only at $p=p'$ and only on the symmetric difference of the two lists above. There it spoils the two $\alpha$ in $L$, translated by the common flip if present. To check this, in a Paley or other ordinary offset the two products on $L$ agree, since the inner factors are overall signs and the same Walsh type is used. At a shifted exceptional offset the blocks are $D_0$ or $Q_0$ up to the common flip and signs. At outer center and middle 0 they are $D_0$ or $Q_0$, and at other middle indices both have the same type. Thus a single $D_0$ reversal on $L$ is exactly what changes parity. The symmetric difference therefore uses $N_j\triangle N_{j'}$ at all shifted offsets and at the center with middle 0 only.
+
+## 3. Three possible deletion counts
+
+Use relative outer centers $-\ell,0,1$, to be translated together later. All use middle column 0. Set
+$$
+ X=N_0\triangle N_1=\{0,1\},\qquad Y=N_0\triangle N_2.
+$$
+Since $r$ is odd, inner columns 0 and 1 have identical neighbors off $\{0,1\}$ and swap their two entries within that pair. Column 2 takes the same value at 0 and 1. Thus $X\cap Y=\{j_*\}$ where $j_*=1$ if bit 1 of $r$ is zero and $j_*=0$ otherwise. Put $j_F=j_*\mathbin{\mathrm{xor}}1$, so $j_*\in N_{j_F}$.
+
+1. A full reflection at center 0, inner 0 costs $4D$ rows.
+2. Two full reflections at center 0, inners 0 and 1 cost $4(D+A)$ rows. The second list adds one inner index in each of $A=1+4\ell g$ copies.
+3. Use three disjoint reflections at one spatial coordinate. Take a full reflection at $-\ell$ with inner $j_F$, a pair reflection at 0 with inners 0 and 1 and Walsh set $\{0,1\}$, and a pair reflection at 1 with inners 0 and 2 and Walsh set $\{0,2\}$. Call the union size $J_*$.
+
+**The third cost is odd.** At a block row covered by the full reflection the cost is four. Otherwise the two pair reflections together cost an odd number precisely where both act, since the two translated Walsh pairs in distinct directions meet in one point. At offsets noncentral for both pairs their simultaneous support uses the one inner index $j_*$ and all $g$ middle indices, whenever both offsets are active. The full reflection either masks all of those middle indices or none, since its own center $-\ell$ is outside the support of the pair centered at 1, even modulo $q$. Thus these contributions are even. At center 0 the two pairs meet in one block row, middle 0 and inner $j_*$. It is masked by the full reflection at distance $\ell$. At center 1 there is again one such meeting and it is unmasked, at distance $\ell+1$. At the two antipodal centers the corresponding centered pair is absent. This proves oddness. Also $J_*=O(g^3)$ by the block counts.
+
+**A second property of every event.** Take any nonempty subset of its reflections, and count original row indices spoiled by an odd number of the selected reflections. There are at least $4g$ such indices. For event 1 or a single full reflection this follows from $4D$. For both full reflections of event 2 it follows from the $2A$ blocks in the symmetric difference. For event 3, if the full reflection was selected, use outer offset $-2\ell$ where it acts alone. Otherwise, if the pair centered at 1 was selected, use offset $\ell+1$ where it acts alone. Here $|Y|\ge2$ because $Y$ is nonempty and of even size. The remaining case uses the pair centered at 0 alone. In all cases a shifted offset gives at least $4g$ affected row indices.
+
+Translate all three centers by $\lceil l/K\rceil+2\ell+1$. The spoiled rows then miss all fully dropped groups, and their outer indices together with those groups fit the two intervals in Section 1 with $a=\lceil l/K\rceil+3\ell+4<\eta q$ for small enough $c_0'$. No placement depends on the spatial coordinate. Suppose we use $s=o(P)$ events in total. Each half of every surviving group retains at least $2P-2s$ rows. Apply the reflections to $H$, discard the spoiled rows, and call the resulting orthogonal sign array $H'$.
+
+## 4. Maximality after the reflections
+
+Let an additional sign row be given. Undo the column map on this row and denote the result by $(x,y_0,y_1)$ in core and tail coordinates as a column. The core $x$ is integral and $\|x\|^2=th$. It is sign-valued except on those reflected fours where all entries became even. Call these fours active. The pulled-back row annihilates the unreflected surviving rows of $H$.
+
+For $b=Sx$ the surviving entries in a given half coincide, because their tails are identical. Thus Section 1 gives constancy modulo $m$ on every half, including the dropped parts. Also
+$$
+ \|\Pi b\|^2=n\|\Pi x\|^2\le nth<n^2.
+$$
+
+On any surviving group's half, choose a reference row at an unused spatial coordinate. The difference of the corresponding two entries of $b$ for row $i$ and the reference is congruent modulo four to
+$$
+ 2\,\#\{\text{active fours on which original row }i\text{ has odd minus count}\}.
+$$
+Indeed for a sign input the difference is zero modulo four, since the two original core rows differ at $n/2$ places, an even number. Replacing the sign input by even entries on a four changes the difference by twice the parity of disagreements on it. The reference row has even minus count on every such four. This proves the congruence.
+
+If any four is active, the second property of Section 3 gives at least $4g$ rows of odd incidence in total. Different events affect different spatial coordinates. In a half of length $L=2P$ with $a'$ odd incidences, $a'\le2s$. The difference of an odd and even incidence entry is divisible by $m$ and is $2\bmod4$, hence has absolute value at least $2m=n/2$. By the pairwise formula for variance, that half contributes at least
+$$
+ \frac{a'(L-a')}{4L}\ge (1-s/P)a'/4
+$$
+to $\|\Pi b\|^2/n^2$. Summing gives at least $(1-s/P)g>1$, a contradiction. Thus the pullback is a sign row.
+
+Now all differences on each half, even on wholly dropped groups, are divisible by four and by $m$, hence by $n$. The same variance bound gives either $\Pi b=0$ or $\Pi b=\pm n\Pi e_i$ for a single index $i$. Indeed a range of two in units of $n$ costs at least two, and a split into levels one unit apart costs $j(L-j)/L$ for multiplicities $j,L-j$. Two nonconstant halves or two minority entries already cost at least one.
+
+If there is no exception in a surviving group, constancy on every surviving half extends the row equations to all of $H$, which is maximal. Otherwise reverse the candidate sign if needed. The unique exception $i$ is spoiled since all retained entries of its half agree. Choose a retained index $j$ of that half. From $S^T\Pi b=n\Pi x$ the projection of the pulled-back row onto $V^\perp$ in the core, with zero tails, is $u_i=S^T\Pi e_i$ extended by zeros. The original row $H_i$ has the identical projection, and $H_j$ has projection $u_j$. Their products satisfy
+$$
+ \langle u_i,u_j\rangle=-n/L,\qquad
+ \|u_i\|^2=\|u_j\|^2=n(1-1/L).
+$$
+The candidate and $H_i$ are each perpendicular to $H_j$. All three residuals after subtracting the projections have squared norm $n/L$. Their products with the residual of $H_j$ therefore force both residuals to equal it. Thus the pulled-back row equals $H_i$. Its forward image fails to be sign-valued by definition of the deletion. This contradiction proves maximality.
+
+## 5. Hitting an arbitrary integer
+
+Fix $n^{2/3}(\log n)^\varepsilon\le d\le cn$ and write $d_0=s_0+s_1$. Choose $R\in[4P,8P)$ congruent to $d-d_0$ modulo $4P$. Drop $l=(d-d_0-R)/(4P)$ groups. Since $d_0=o(d)$ and $4Ph\sim n$, this is positive and within the allowed range for small $c$.
+
+Choose $z\in\{0,1,2,3\}$ with $zJ_*\equiv R\bmod4$. Then $T=(R-zJ_*)/4\asymp P$. Since $\gcd(D,D+A)=1$, take $0\le y<D$ with $y(D+A)\equiv T\bmod D$. Then $x=(T-y(D+A))/D\ge0$, since $D(D+A)=O(g^6)=o(P)$. Use respectively $x,y,z$ events of the three types. Their total cost is exactly $R$, and $x+y+z=O(P/D+1)=o(P)$. This proves the assertion at odd quarters.
+
+## 6. The remaining lengths
+
+For $128\mid n$ use pass 2 directly. Otherwise write $n=bw$ with $b\in\{2,4,8,16\}$ and $w/4$ odd, unless already handled. Split $d$ into $b$ integers differing by at most one. For large $n$ each is at least $w^{2/3}(\log w)^{\varepsilon/2}$ and at most the odd-quarter upper bound and the mixing limit $\kappa w$ of pass 4, after shrinking $c$. Take $b$ arrays from Section 5 at width $w$ with these deficits. Apply the signed column permutation argument of pass 4, Section 3. Here are the checks on its kernel hypotheses.
+
+For a kernel vector with integral coordinates in $[-b,b]$, undo the column reflections. Its core $x$ now has half-integral entries bounded by $2b$. Apply the two-interval argument to $2x$ over the odd modulus $w/4$. Pass 4, Section 2 applied with bound $4b$ gives
+$$
+ 2x=\tfrac14 S^T e+v,\qquad v\in V
+$$
+with $O_b(1)$ nonzero integral entries of $e$, each $O_b(1)$. The proof there uses only the congruence and the variance estimate. Thus there are $w^{O_b(1)}$ possible $e$ and $\exp(o(w))$ possible bounded vectors including tails.
+
+For either marking rule (nonzero or absolute value below $b$) on the original vector, all the reflections together touch only a fixed number of block columns, independent of $w$. Record one value of $2x$ on each half of these blocks, at bounded cost per half. This determines the entire transformed and original parts there for fixed $e$. Elsewhere the original core agrees with $x$ and the majority argument of pass 4 applies without change. For at most $u$ marks on the core the number of possible marked sets is therefore at most $\exp(C_b(1+u/P)\log w)$. These are precisely the two counts used in that mixing proof. The mixed array is maximal and has deficit $d$. The constants may be made uniform over the finite list of $b$.
+
+A larger family at every width follows from the original two-thirds bound with $\varepsilon/2$.
+
+## Checks and scope
+
+[The local Node checks](check-reflection.mjs) cover sign parity under the involution, residue choices, the costs and binary incidence bounds in small local layouts, and selected signed shifts. They do not construct large complete arrays or certify the proof. The initial choice of a fixed inner column for the full mask failed for $r=3$. The dependence on bit 1 in Section 3 corrects this. The proof uses the earlier private arguments for the projection gap, the highly divisible case and signed-permutation mixing. All require independent examination before a public claim.
+

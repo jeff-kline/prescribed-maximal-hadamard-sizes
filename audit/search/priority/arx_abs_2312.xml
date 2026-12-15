@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/FTuNNr5bOxINUxkt1c9qn7X/7eI</id>
+  <title>arXiv Query: search_query=&amp;id_list=2312.12035&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-15T13:19:57Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2312.12035" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2312.12035v1</id>
+    <title>Embeddable partial Hadamard matrices related to the projective planes</title>
+    <updated>2023-12-19T10:43:27Z</updated>
+    <link href="https://arxiv.org/abs/2312.12035v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.12035v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The existence of a projective plane of order $p\equiv3\pmod{4}$, where $p$ is a prime power, is shown to be equivalent to the existence of a balancedly multi-splittable embeddable $p^2\times p(p+1)$ partial Hadamard matrix.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-19T10:43:27Z</published>
+    <arxiv:comment>14 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Hadi Kharaghani</name>
+    </author>
+    <author>
+      <name>Sho Suda</name>
+    </author>
+    <author>
+      <name>Yash Shamsundar Khobragade</name>
+    </author>
+  </entry>
+</feed>

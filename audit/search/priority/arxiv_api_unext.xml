@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/IYSM4ZGpTMH0wNt30l/C+DDifb0</id>
+  <title>arXiv Query: search_query=all:"partial Hadamard" AND (all:unextendable OR all:extendable OR all:maximal)&amp;id_list=&amp;start=0&amp;max_results=100</title>
+  <updated>2026-12-15T13:12:54Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22partial+Hadamard%22+AND+(all:unextendable+OR+(all:extendable+OR+all:maximal))&amp;start=0&amp;max_results=100&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>100</opensearch:itemsPerPage>
+  <opensearch:totalResults>5</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1604.08665v1</id>
+    <title>Connecting the UMEB in $\mathbb{C}^{d}\bigotimes\mathbb{C}^{d}$ with partial Hadamard matrices</title>
+    <updated>2016-04-29T01:36:29Z</updated>
+    <link href="https://arxiv.org/abs/1604.08665v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1604.08665v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the unextendible maximally entangled bases (UMEB) in $\mathbb{C}^{d}\bigotimes\mathbb{C}^{d}$ and connect it with the partial Hadamard matrix. Firstly, we show that for a given special UMEB in $\mathbb{C}^{d}\bigotimes\mathbb{C}^{d}$, there is a partial Hadamard matrix can not extend to a complete Hadamard matrix in $\mathbb{C}^{d}$. As a corollary, any $(d-1)\times d$ partial Hadamard matrix can extend to a complete Hadamard matrix. Then we obtain that for any $d$ there is an UMEB except $d=p\ \text{or}\ 2p$, where $p\equiv 3\mod 4$ and $p$ is a prime. Finally, we argue that there exist different kinds of constructions of UMEB in $\mathbb{C}^{nd}\bigotimes\mathbb{C}^{nd}$ for any $n\in \mathbb{N}$ and $d=3\times5 \times7$.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-04-29T01:36:29Z</published>
+    <arxiv:comment>6 pages, no figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Yan-Ling Wang</name>
+    </author>
+    <author>
+      <name>Mao-Sheng Li</name>
+    </author>
+    <author>
+      <name>Shao-Ming Fei</name>
+    </author>
+    <author>
+      <name>Zhu-Jun Zheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.30013v1</id>
+    <title>Counting partial Hadamard matrices in the cubic regime</title>
+    <updated>2026-03-31T17:09:34Z</updated>
+    <link href="https://arxiv.org/abs/2603.30013v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.30013v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a precise asymptotic formula for the number of $n\times 4t$ partial Hadamard matrices in the regimes $t/n^3\to\infty$ and $t/n^3\toΘ$ for sufficiently large fixed $Θ$. This strengthens earlier results of de~Launey and Levin, who obtained the asymptotic for $t/n^{12}\to\infty$, and of Canfield, who extended this to $t/n^4\to\infty$.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-31T17:09:34Z</published>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Damek Davis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.10314v1</id>
+    <title>Constructions of unextendible entangled bases</title>
+    <updated>2019-06-25T04:01:05Z</updated>
+    <link href="https://arxiv.org/abs/1906.10314v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.10314v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We provide several constructions of special unextendible entangled bases with fixed Schmidt number $k$ (SUEB$k$) in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ for $2\leq k\leq d\leq d'$. We generalize the space decomposition method in Guo [Phys. Rev. A 94, 052302 (2016)], by proposing a systematic way of constructing new SUEB$k$s in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ for $2\leq k &lt; d \leq d'$ or $2\leq k=d&lt; d'$. In addition, we give a construction of a $(pqdd'-p(dd'-N))$-number SUEB$pk$ in $\mathbb{C}^{pd}\otimes \mathbb{C}^{qd'}$ from an $N$-number SUEB$k$ in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ for $p\leq q$ by using permutation matrices. We also connect a $(d(d'-1)+m)$-number UMEB in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ with an unextendible partial Hadamard matrix $H_{m\times d}$ with $m&lt;d$, which extends the result in [Quantum Inf. Process. 16(3), 84 (2017)].</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-25T04:01:05Z</published>
+    <arxiv:comment>13 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Fei Shi</name>
+    </author>
+    <author>
+      <name>Xiande Zhang</name>
+    </author>
+    <author>
+      <name>Yu Guo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.06200v3</id>
+    <title>Achieving the Fundamental Limit of Lossless Analog Compression via Polarization</title>
+    <updated>2024-01-19T05:55:02Z</updated>
+    <link href="https://arxiv.org/abs/2312.06200v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.06200v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study the lossless analog compression for i.i.d. nonsingular signals via the polarization-based framework. We prove that for nonsingular source, the error probability of maximum a posteriori (MAP) estimation polarizes under the Hadamard transform, which extends the polarization phenomenon to analog domain. Building on this insight, we propose partial Hadamard compression and develop the corresponding analog successive cancellation (SC) decoder. The proposed scheme consists of deterministic measurement matrices and non-iterative reconstruction algorithm, providing benefits in both space and computational complexity. Using the polarization of error probability, we prove that our approach achieves the information-theoretical limit for lossless analog compression developed by Wu and Verdu.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-11T08:28:20Z</published>
+    <arxiv:comment>48 pages, 5 figures. This work was presented in part at the 2023 IEEE Global Communications Conference</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Shuai Yuan</name>
+    </author>
+    <author>
+      <name>Liuquan Yao</name>
+    </author>
+    <author>
+      <name>Yuan Li</name>
+    </author>
+    <author>
+      <name>Huazi Zhang</name>
+    </author>
+    <author>
+      <name>Jun Wang</name>
+    </author>
+    <author>
+      <name>Wen Tong</name>
+    </author>
+    <author>
+      <name>Zhiming Ma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1905.09608v2</id>
+    <title>Unraveling the Veil of Subspace RIP Through Near-Isometry on Subspaces</title>
+    <updated>2019-09-28T19:24:43Z</updated>
+    <link href="https://arxiv.org/abs/1905.09608v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1905.09608v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dimensionality reduction is a popular approach to tackle high-dimensional data with low-dimensional nature. Subspace Restricted Isometry Property, a newly-proposed concept, has proved to be a useful tool in analyzing the effect of dimensionality reduction algorithms on subspaces. In this paper, we provide a characterization of subspace Restricted Isometry Property, asserting that matrices which act as a near-isometry on low-dimensional subspaces possess subspace Restricted Isometry Property. This points out a unified approach to discuss subspace Restricted Isometry Property. Its power is further demonstrated by the possibility to prove with this result the subspace RIP for a large variety of random matrices encountered in theory and practice, including subgaussian matrices, partial Fourier matrices, partial Hadamard matrices, partial circulant/Toeplitz matrices, matrices with independent strongly regular rows (for instance, matrices with independent entries having uniformly bounded $4+ε$ moments), and log-concave ensembles. Thus our result could extend the applicability of random projections in subspace-based machine learning algorithms including subspace clustering and allow for the application of some useful random matrices which are easier to implement on hardware or are more efficient to compute.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-23T12:11:02Z</published>
+    <arxiv:comment>40 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Xingyu Xv</name>
+    </author>
+    <author>
+      <name>Gen Li</name>
+    </author>
+    <author>
+      <name>Yuantao Gu</name>
+    </author>
+  </entry>
+</feed>

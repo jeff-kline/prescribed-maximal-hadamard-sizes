@@ -1,0 +1,435 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/YRWTDklmymStcQDqdFTV4dnQ1f4</id>
+  <title>arXiv Query: search_query=all:"partial Hadamard"&amp;id_list=&amp;start=0&amp;max_results=50</title>
+  <updated>2026-12-15T15:38:29Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22partial+Hadamard%22&amp;start=0&amp;max_results=50&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:totalResults>20</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.12372v1</id>
+    <title>An Asymptotic Form of the Hadamard Conjecture</title>
+    <updated>2026-12-08T03:02:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.12372v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.12372v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For every positive integer $n$ divisible by four, we construct a partial Hadamard matrix with $n$ columns and $n-O(n^{3/4})$ rows. Equivalently, there exist $n-O(n^{3/4})$ pairwise orthogonal vectors in $\{-1,1\}^n$. This establishes an asymptotic form of the Hadamard conjecture.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-08T03:02:05Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Caden Young</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.30013v1</id>
+    <title>Counting partial Hadamard matrices in the cubic regime</title>
+    <updated>2026-03-31T17:09:34Z</updated>
+    <link href="https://arxiv.org/abs/2603.30013v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.30013v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a precise asymptotic formula for the number of $n\times 4t$ partial Hadamard matrices in the regimes $t/n^3\to\infty$ and $t/n^3\toΘ$ for sufficiently large fixed $Θ$. This strengthens earlier results of de~Launey and Levin, who obtained the asymptotic for $t/n^{12}\to\infty$, and of Canfield, who extended this to $t/n^4\to\infty$.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-31T17:09:34Z</published>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Damek Davis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.12035v1</id>
+    <title>Embeddable partial Hadamard matrices related to the projective planes</title>
+    <updated>2023-12-19T10:43:27Z</updated>
+    <link href="https://arxiv.org/abs/2312.12035v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.12035v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The existence of a projective plane of order $p\equiv3\pmod{4}$, where $p$ is a prime power, is shown to be equivalent to the existence of a balancedly multi-splittable embeddable $p^2\times p(p+1)$ partial Hadamard matrix.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-19T10:43:27Z</published>
+    <arxiv:comment>14 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Hadi Kharaghani</name>
+    </author>
+    <author>
+      <name>Sho Suda</name>
+    </author>
+    <author>
+      <name>Yash Shamsundar Khobragade</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.06200v3</id>
+    <title>Achieving the Fundamental Limit of Lossless Analog Compression via Polarization</title>
+    <updated>2024-01-19T05:55:02Z</updated>
+    <link href="https://arxiv.org/abs/2312.06200v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.06200v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study the lossless analog compression for i.i.d. nonsingular signals via the polarization-based framework. We prove that for nonsingular source, the error probability of maximum a posteriori (MAP) estimation polarizes under the Hadamard transform, which extends the polarization phenomenon to analog domain. Building on this insight, we propose partial Hadamard compression and develop the corresponding analog successive cancellation (SC) decoder. The proposed scheme consists of deterministic measurement matrices and non-iterative reconstruction algorithm, providing benefits in both space and computational complexity. Using the polarization of error probability, we prove that our approach achieves the information-theoretical limit for lossless analog compression developed by Wu and Verdu.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-11T08:28:20Z</published>
+    <arxiv:comment>48 pages, 5 figures. This work was presented in part at the 2023 IEEE Global Communications Conference</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Shuai Yuan</name>
+    </author>
+    <author>
+      <name>Liuquan Yao</name>
+    </author>
+    <author>
+      <name>Yuan Li</name>
+    </author>
+    <author>
+      <name>Huazi Zhang</name>
+    </author>
+    <author>
+      <name>Jun Wang</name>
+    </author>
+    <author>
+      <name>Wen Tong</name>
+    </author>
+    <author>
+      <name>Zhiming Ma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2110.15551v1</id>
+    <title>Partial Hadamard Encoded Synthetic Transmit Aperture for High Frame Rate Imaging with Minimal l2-Norm Least Square Method</title>
+    <updated>2021-10-29T05:31:47Z</updated>
+    <link href="https://arxiv.org/abs/2110.15551v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2110.15551v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Synthetic transmit aperture (STA) ultrasound imaging is well known for ideal focusing in the full field of view. However, it suffers from low signal-to-noise ratio (SNR) and low frame rate, because each array element must be activated individually. In our previous study, we encoded all the array elements with partial Hadamard matrix and reconstructed the complete STA dataset with compressed sensing (CS) algorithm (CS-STA). As all the elements are activated in each transmission and the number of transmissions is smaller than that of STA, this method can achieve higher SNR and higher frame rate. Its main drawback is the time-consuming CS reconstruction. In this study, we accelerate the complete STA dataset reconstruction with minimal l2-norm least square method. Thanks of the orthogonality of partial Hadamard matrix, the minimal l2-norm least square solution can be easily calculated. The proposed method is tested with simulation data and experimental phantom and in-vivo data. The results demonstrate that the proposed method achieves ~5*10^3 times faster reconstruction speed than CS algorithm. The simulation results demonstrate that the proposed method is capable of achieving the same accuracy for STA dataset reconstruction as conventional CS-STA method. The simulations, phantom and in-vivo experiments show that the proposed method is capable of improving the generalized contrast-to-noise ratio (gCNR) and SNR with maintained spatial resolution and fewer transmissions, compared with STA. In conclusion, the improved image quality and reduced computational time of LS-STA pave the way for its real-time applications in the clinics.</summary>
+    <category term="physics.med-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-10-29T05:31:47Z</published>
+    <arxiv:primary_category term="physics.med-ph"/>
+    <author>
+      <name>Jingke Zhang</name>
+    </author>
+    <author>
+      <name>Jing Liu</name>
+    </author>
+    <author>
+      <name>Wei Fan</name>
+    </author>
+    <author>
+      <name>Weibao Qiu</name>
+    </author>
+    <author>
+      <name>Jianwen Luo</name>
+    </author>
+    <arxiv:doi>10.1088/1361-6560/ac6202</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1361-6560/ac6202" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.10314v1</id>
+    <title>Constructions of unextendible entangled bases</title>
+    <updated>2019-06-25T04:01:05Z</updated>
+    <link href="https://arxiv.org/abs/1906.10314v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.10314v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We provide several constructions of special unextendible entangled bases with fixed Schmidt number $k$ (SUEB$k$) in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ for $2\leq k\leq d\leq d'$. We generalize the space decomposition method in Guo [Phys. Rev. A 94, 052302 (2016)], by proposing a systematic way of constructing new SUEB$k$s in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ for $2\leq k &lt; d \leq d'$ or $2\leq k=d&lt; d'$. In addition, we give a construction of a $(pqdd'-p(dd'-N))$-number SUEB$pk$ in $\mathbb{C}^{pd}\otimes \mathbb{C}^{qd'}$ from an $N$-number SUEB$k$ in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ for $p\leq q$ by using permutation matrices. We also connect a $(d(d'-1)+m)$-number UMEB in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ with an unextendible partial Hadamard matrix $H_{m\times d}$ with $m&lt;d$, which extends the result in [Quantum Inf. Process. 16(3), 84 (2017)].</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-25T04:01:05Z</published>
+    <arxiv:comment>13 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Fei Shi</name>
+    </author>
+    <author>
+      <name>Xiande Zhang</name>
+    </author>
+    <author>
+      <name>Yu Guo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1905.09608v2</id>
+    <title>Unraveling the Veil of Subspace RIP Through Near-Isometry on Subspaces</title>
+    <updated>2019-09-28T19:24:43Z</updated>
+    <link href="https://arxiv.org/abs/1905.09608v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1905.09608v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dimensionality reduction is a popular approach to tackle high-dimensional data with low-dimensional nature. Subspace Restricted Isometry Property, a newly-proposed concept, has proved to be a useful tool in analyzing the effect of dimensionality reduction algorithms on subspaces. In this paper, we provide a characterization of subspace Restricted Isometry Property, asserting that matrices which act as a near-isometry on low-dimensional subspaces possess subspace Restricted Isometry Property. This points out a unified approach to discuss subspace Restricted Isometry Property. Its power is further demonstrated by the possibility to prove with this result the subspace RIP for a large variety of random matrices encountered in theory and practice, including subgaussian matrices, partial Fourier matrices, partial Hadamard matrices, partial circulant/Toeplitz matrices, matrices with independent strongly regular rows (for instance, matrices with independent entries having uniformly bounded $4+ε$ moments), and log-concave ensembles. Thus our result could extend the applicability of random projections in subspace-based machine learning algorithms including subspace clustering and allow for the application of some useful random matrices which are easier to implement on hardware or are more efficient to compute.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-23T12:11:02Z</published>
+    <arxiv:comment>40 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Xingyu Xv</name>
+    </author>
+    <author>
+      <name>Gen Li</name>
+    </author>
+    <author>
+      <name>Yuantao Gu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1808.09631v3</id>
+    <title>On linear hypersingular Boltzmann transport equation and its variational formulation</title>
+    <updated>2019-02-14T08:13:03Z</updated>
+    <link href="https://arxiv.org/abs/1808.09631v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1808.09631v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For charged particle transport the linear Boltzmann transport equation (BTE) turns out to be a partial hyper-singular integro-differential operator. This is due to the fact that the related differential cross-sections $σ(x,ω',ω,E',E)$ may have hyper-singularities. In these cases the energy integral appearing in the collision terms must be interpreted as the Hadamard finite part integral leading to hyper-singular integral operators. The article considers a refined expression for the exact transport operator and related variational formulations of the inflow initial boundary value problem for one particle equation containing hyper-singularities. We find that the exact BTE contains the first-order partial derivatives with respect to energy combined by partial Hadamard (first-order) singular integral operators. In addition, it contains the second-order partial derivatives with respect to angle and some mixed terms. The analysis will be carried out only for the so called Møller-type interaction (scattering) which is a kind of prototype of hyper-singular interactions. The generalizations to other type of collisions, such as to Bremsstrahlung, go analogously. We also expose a weak form (the variational formulation) of the hyper-singular transport problem. Another variant variational formulation decreases the level of singularities in the integration (appearing in the due bilinear form) containing only singularities of order one that is, singularities like ${1\over{E'-E}}dE' dE$. The variational formulation is an essential step in order to show the existence of generalized solutions e.g. by Lions-Lax-Milgram Theorem based methods (proceedings for solution spaces and existence theory are omitted here). The corresponding approximative transport operator is deduced. It turns out to be a CSDA-Fokker-Planck type operator.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-08-29T04:10:34Z</published>
+    <arxiv:comment>supplemented Remark 4.11, added Corollaries 4.14 and 4.16, removed unnecessary remark after Theorem 4.17, added section 6, corrected and/or supplemented minor details</arxiv:comment>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Jouko Tervo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1807.10849v1</id>
+    <title>Schur Ring, Run Structure and Periodic Compatible Binary Sequences</title>
+    <updated>2018-07-27T22:42:45Z</updated>
+    <link href="https://arxiv.org/abs/1807.10849v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1807.10849v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper three Schur ring are discussed, namenly: Hamming, circulant orbists and decimated circulant orbits Schur ring. By using autocorrelation function and the run structure of binary sequences we proof the relation between this Schur ring and combinatorial structures such as Hadamard matrices, periodic compatible binary sequences and perfect binary sequences. Cai proved for binary sequences that the autocorrelation function is in fact completely determined by its run structure. Also, he characterised the structure of the circulant Hadamard matrices. We characterise a more general structure, called periodic compatible binary sequences ($PComS$ for brevety), which generalises Hadamard matrices, periodic complementary binary sequences and binary sequences with $2$-level autocorrelation. Families of periodic compatibles binary sequences are presented. Also, we compute a bounds on familias $PComS$ in Hamming Schur ring. The results obtained are applied to families of $PComS$ such as circulant, with one and two circulant cores, Goethals-Seidel type and partial Hadamard matrices and perfect binary sequences.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-07-27T22:42:45Z</published>
+    <arxiv:comment>23 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ronald Orozco López</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1706.00986v2</id>
+    <title>Isolated partial Hadamard matrices, and related topics</title>
+    <updated>2017-10-07T20:47:56Z</updated>
+    <link href="https://arxiv.org/abs/1706.00986v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.00986v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the isolated partial Hadamard matrices, under the assumption that the entries are roots of unity, or more generally, under the assumption that the combinatorics comes from vanishing sums of roots of unity. We first review the various conjectures on the subject, and then we present several new results, regarding notably the master Hadamard matrices, and the McNulty-Weigert construction. We discuss then the notion of isolation in some related contexts, of the magic unitary matrices, and of the quantum permutation groups, with a number of conjectures on the subject.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-03T18:07:53Z</published>
+    <arxiv:comment>24 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Open Syst. Inf. Dyn. 25 (2018), 1-27</arxiv:journal_ref>
+    <author>
+      <name>Teodor Banica</name>
+    </author>
+    <author>
+      <name>Duygu Ozteke</name>
+    </author>
+    <author>
+      <name>Lorenzo Pittau</name>
+    </author>
+    <arxiv:doi>10.1142/S1230161218500099</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1142/S1230161218500099" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1604.08665v1</id>
+    <title>Connecting the UMEB in $\mathbb{C}^{d}\bigotimes\mathbb{C}^{d}$ with partial Hadamard matrices</title>
+    <updated>2016-04-29T01:36:29Z</updated>
+    <link href="https://arxiv.org/abs/1604.08665v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1604.08665v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the unextendible maximally entangled bases (UMEB) in $\mathbb{C}^{d}\bigotimes\mathbb{C}^{d}$ and connect it with the partial Hadamard matrix. Firstly, we show that for a given special UMEB in $\mathbb{C}^{d}\bigotimes\mathbb{C}^{d}$, there is a partial Hadamard matrix can not extend to a complete Hadamard matrix in $\mathbb{C}^{d}$. As a corollary, any $(d-1)\times d$ partial Hadamard matrix can extend to a complete Hadamard matrix. Then we obtain that for any $d$ there is an UMEB except $d=p\ \text{or}\ 2p$, where $p\equiv 3\mod 4$ and $p$ is a prime. Finally, we argue that there exist different kinds of constructions of UMEB in $\mathbb{C}^{nd}\bigotimes\mathbb{C}^{nd}$ for any $n\in \mathbb{N}$ and $d=3\times5 \times7$.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-04-29T01:36:29Z</published>
+    <arxiv:comment>6 pages, no figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Yan-Ling Wang</name>
+    </author>
+    <author>
+      <name>Mao-Sheng Li</name>
+    </author>
+    <author>
+      <name>Shao-Ming Fei</name>
+    </author>
+    <author>
+      <name>Zhu-Jun Zheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1407.4552v3</id>
+    <title>An Asymptotic Formula for the Number of Balanced Incomplete Block Design Incidence Matrices</title>
+    <updated>2016-02-17T16:49:35Z</updated>
+    <link href="https://arxiv.org/abs/1407.4552v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1407.4552v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We identify a relationship between a random walk on a certain Euclidean lattice and incidence matrices of balanced incomplete block designs. We then compute the return probability of the random walk and use it to obtain the asymptotic number of BIBD incidence matrices (as the number of columns increases). Our strategy is similar in spirit to the one used by de Launey and Levin to count partial Hadamard matrices.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-07-17T04:27:04Z</published>
+    <arxiv:comment>32 pages; this version corrects typographical errors and includes some clarifications</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Aaron M. Montgomery</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1401.5023v5</id>
+    <title>Algebraic invariants of truncated Fourier matrices</title>
+    <updated>2014-12-02T02:09:47Z</updated>
+    <link href="https://arxiv.org/abs/1401.5023v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1401.5023v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A partial Hadamard matrix $H\in M_{M\times N}(\mathbb C)$ is called of "classical type" if the associated quantum semigroup $G\subset\widetilde{S}_M^+$ is classical. In combinatorial terms, if $H_1,\ldots,H_M\in\mathbb T^N$ are the rows of the matrix, the vectors $H_i/H_j\in\mathbb T^N$ must be pairwise proportional, or orthogonal. We propose here of definition for the algebraic (or quantum) invariants of such matrices. For the truncated Fourier matrices, which are all of classical type, we obtain certain Bernoulli laws, that we compute in the $N&gt;&gt;M$ regime.</summary>
+    <category term="math.QA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-01-20T19:26:00Z</published>
+    <arxiv:comment>Withdrawn by the author - the main findings in this paper are now part of arXiv:1411.0577</arxiv:comment>
+    <arxiv:primary_category term="math.QA"/>
+    <author>
+      <name>Teo Banica</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1310.3855v3</id>
+    <title>The quantum algebra of partial Hadamard matrices</title>
+    <updated>2014-11-26T16:24:41Z</updated>
+    <link href="https://arxiv.org/abs/1310.3855v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1310.3855v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A partial Hadamard matrix is a matrix $H\in M_{M\times N}(\mathbb T)$ whose rows are pairwise orthogonal. We associate to each such $H$ a certain quantum semigroup $G$ of quantum partial permutations of $\{1,...,M\}$ and study the correspondence $H\to G$. We discuss as well the relation between the completion problems for a given partial Hadamard matrix and completion problems for the associated submagic matrix $P\in M_M(M_N(\mathbb C))$, in both cases introducing certain criteria for the existence of the suitable completions.</summary>
+    <category term="math.QA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-10-14T21:16:56Z</published>
+    <arxiv:comment>15 pages; v2 adds more details of the arguments and updates the references. The paper will appear in the Linear Algebra and its Applications</arxiv:comment>
+    <arxiv:primary_category term="math.QA"/>
+    <arxiv:journal_ref>Linear Algebra Appl. 469 (2015), 364-380</arxiv:journal_ref>
+    <author>
+      <name>Teo Banica</name>
+    </author>
+    <author>
+      <name>Adam Skalski</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1307.4712v4</id>
+    <title>Regularity questions for complex Hadamard matrices</title>
+    <updated>2017-06-06T03:15:42Z</updated>
+    <link href="https://arxiv.org/abs/1307.4712v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1307.4712v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the partial Hadamard matrices $H\in M_{M\times N}(\mathbb C)$ which are regular, in the sense that the scalar products between pairs of distinct rows decompose as sums of cycles (rotated sums of roots of unity). The simplest non-trivial case is M=3, and we obtain here several results, notably with a classification at N=7. We discuss as well the potential applications of the M=3 results to various $M=N$ questions.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-07-17T18:09:14Z</published>
+    <arxiv:comment>Withdrawn by the authors - the main findings in this paper are now part of arXiv:1706.00986</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Teodor Banica</name>
+    </author>
+    <author>
+      <name>Lorenzo Pittau</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1205.4139v1</id>
+    <title>Fast Correlation Computation Method for Matching Pursuit Algorithms in Compressed Sensing</title>
+    <updated>2012-05-18T11:33:52Z</updated>
+    <link href="https://arxiv.org/abs/1205.4139v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1205.4139v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>There have been many matching pursuit algorithms (MPAs) which handle the sparse signal recovery problem a.k.a. compressed sensing (CS). In the MPAs, the correlation computation step has a dominant computational complexity. In this letter, we propose a new fast correlation computation method when we use some classes of partial unitary matrices as the sensing matrix. Those partial unitary matrices include partial Fourier matrices and partial Hadamard matrices which are popular sensing matrices. The proposed correlation computation method can be applied to almost all MPAs without causing any degradation of their recovery performance. And, for most practical parameters, the proposed method can reduce the computational complexity of the MPAs substantially.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-05-18T11:33:52Z</published>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Kee-Hoon Kim</name>
+    </author>
+    <author>
+      <name>Hosung Park</name>
+    </author>
+    <author>
+      <name>Seokbeom Hong</name>
+    </author>
+    <author>
+      <name>Jong-Seon No</name>
+    </author>
+    <author>
+      <name>Habong Chung</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1202.6555v1</id>
+    <title>Adaptive sensing using deterministic partial Hadamard matrices</title>
+    <updated>2012-02-29T14:17:48Z</updated>
+    <link href="https://arxiv.org/abs/1202.6555v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1202.6555v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper investigates the construction of deterministic matrices preserving the entropy of random vectors with a given probability distribution. In particular, it is shown that for random vectors having i.i.d. discrete components, this is achieved by selecting a subset of rows of a Hadamard matrix such that (i) the selection is deterministic (ii) the fraction of selected rows is vanishing. In contrast, it is shown that for random vectors with i.i.d. continuous components, no partial Hadamard matrix of reduced dimension allows to preserve the entropy. These results are in agreement with the results of Wu-Verdu on almost lossless analog compression. This paper is however motivated by the complexity attribute of Hadamard matrices, which allows the use of efficient and stable reconstruction algorithms. The proof technique is based on a polar code martingale argument and on a new entropy power inequality for integer-valued random variables.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-02-29T14:17:48Z</published>
+    <arxiv:comment>8 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Saeid Haghighatshoar</name>
+    </author>
+    <author>
+      <name>Emmanuel Abbe</name>
+    </author>
+    <author>
+      <name>Emre Telatar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1201.4021v1</id>
+    <title>Searching for partial Hadamard matrices</title>
+    <updated>2012-01-19T11:04:18Z</updated>
+    <link href="https://arxiv.org/abs/1201.4021v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1201.4021v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Three algorithms looking for pretty large partial Hadamard matrices are described. Here "large" means that hopefully about a third of a Hadamard matrix (which is the best asymptotic result known so far, [dLa00]) is achieved. The first one performs some kind of local exhaustive search, and consequently is expensive from the time consuming point of view. The second one comes from the adaptation of the best genetic algorithm known so far searching for cliques in a graph, due to Singh and Gupta [SG06]. The last one consists in another heuristic search, which prioritizes the required processing time better than the final size of the partial Hadamard matrix to be obtained.
+  In all cases, the key idea is characterizing the adjacency properties of vertices in a particular subgraph G_t of Ito's Hadamard Graph Delta (4t) [Ito85], since cliques of order m in G_t can be seen as (m+3)*4t partial Hadamard matrices.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-01-19T11:04:18Z</published>
+    <arxiv:comment>23 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Víctor Álvarez</name>
+    </author>
+    <author>
+      <name>José-Andrés Armario</name>
+    </author>
+    <author>
+      <name>María-Dolores Frau</name>
+    </author>
+    <author>
+      <name>Félix Gudiel</name>
+    </author>
+    <author>
+      <name>María-Belén Güemes</name>
+    </author>
+    <author>
+      <name>Elena Martín</name>
+    </author>
+    <author>
+      <name>Amparo Osuna</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1009.0744v4</id>
+    <title>New and improved Johnson-Lindenstrauss embeddings via the Restricted Isometry Property</title>
+    <updated>2011-02-11T02:45:31Z</updated>
+    <link href="https://arxiv.org/abs/1009.0744v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1009.0744v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Consider an m by N matrix Phi with the Restricted Isometry Property of order k and level delta, that is, the norm of any k-sparse vector in R^N is preserved to within a multiplicative factor of 1 +- delta under application of Phi. We show that by randomizing the column signs of such a matrix Phi, the resulting map with high probability embeds any fixed set of p = O(e^k) points in R^N into R^m without distorting the norm of any point in the set by more than a factor of 1 +- delta. Consequently, matrices with the Restricted Isometry Property and with randomized column signs provide optimal Johnson-Lindenstrauss embeddings up to logarithmic factors in N. In particular, our results improve the best known bounds on the necessary embedding dimension m for a wide class of structured random matrices; for partial Fourier and partial Hadamard matrices, we improve the recent bound m = O(delta^(-4) log(p) log^4(N)) appearing in Ailon and Liberty to m = O(delta^(-2) log(p) log^4(N)), which is optimal up to the logarithmic factors in N. Our results also have a direct application in the area of compressed sensing for redundant dictionaries.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-09-03T19:32:01Z</published>
+    <arxiv:comment>11 pages, no figures</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Felix Krahmer</name>
+    </author>
+    <author>
+      <name>Rachel Ward</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1003.4003v1</id>
+    <title>A Fourier-analytic Approach to Counting Partial Hadamard Matrices</title>
+    <updated>2010-03-21T15:51:06Z</updated>
+    <link href="https://arxiv.org/abs/1003.4003v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1003.4003v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study a family of lattice walks which are related to the Hadamard conjecture.  There is a bijection between paths of these walks which originate and terminate at the origin and equivalence classes of partial Hadamard matrices.    Therefore,  the existence of partial Hadamard matrices can be proved by showing that there is positive probability of a random walk returning to the origin after a specified number of steps.  Moreover, the number of these designs can be approximated by estimating the return probabilities.    We use the inversion formula for the Fourier transform of the random walk to provide such estimates.  We also include here an upper bound, derived by elementary methods, on the number of partial Hadamard.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-03-21T15:51:06Z</published>
+    <arxiv:comment>\keywords{partial Hadamard matrices, random walks} Submitted to Cryptography and Communications: Discrete Structures, Boolean Functions and Sequences (Special Issue on Design Theory) March 18th 2010.</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Warwick de Launey</name>
+    </author>
+    <author>
+      <name>David A. Levin</name>
+    </author>
+  </entry>
+</feed>

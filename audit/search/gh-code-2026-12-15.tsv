@@ -1,0 +1,19 @@
+utc	query	exit	hits	file
+2026-12-15T12:58:53Z	hadamard	0	50	gh-code-1.json
+2026-12-15T12:59:02Z	Beder hadamard	0	0	gh-code-2.json
+2026-12-15T12:59:11Z	Beder maximal	0	1	gh-code-3.json
+2026-12-15T12:59:21Z	Bulutoglu Kaziska	0	0	gh-code-4.json
+2026-12-15T12:59:29Z	Bulutoglu hadamard	0	0	gh-code-5.json
+2026-12-15T12:59:38Z	maximal partial Hadamard	0	0	gh-code-6.json
+2026-12-15T12:59:46Z	maximal partial hadamard matrices	0	0	gh-code-7.json
+2026-12-15T12:59:55Z	unextendible hadamard	0	0	gh-code-8.json
+2026-12-15T13:00:03Z	row-Hadamard	0	11	gh-code-9.json
+2026-12-15T13:00:12Z	partial Hadamard deficit	0	0	gh-code-10.json
+2026-12-15T13:00:21Z	Young hadamard conjecture asymptotic	0	0	gh-code-11.json
+2026-12-15T13:00:30Z	Kolpakov hadamard	0	0	gh-code-12.json
+2026-12-15T13:00:38Z	maximal orthogonal sign rows	0	0	gh-code-13.json
+2026-12-15T13:00:47Z	Verheiden hadamard	0	0	gh-code-14.json
+2026-12-15T13:00:55Z	partial hadamard maximal size	0	0	gh-code-15.json
+2026-12-15T13:01:03Z	prescribed deficit hadamard	0	0	gh-code-16.json
+2026-12-15T13:01:12Z	non-extendable partial hadamard	0	0	gh-code-17.json
+2026-12-15T13:01:20Z	partial-hadamard-two-thirds	0	0	gh-code-18.json

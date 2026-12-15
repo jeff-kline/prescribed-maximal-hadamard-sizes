@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/m7k8GCCdqmLxQwQgKTS0jYzFJng</id>
+  <title>arXiv Query: search_query=all:"row-Hadamard"&amp;id_list=&amp;start=0&amp;max_results=50</title>
+  <updated>2026-12-15T13:15:50Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22row-Hadamard%22&amp;start=0&amp;max_results=50&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1611.02752v1</id>
+    <title>Row Cones, Perron Similarities, and Nonnegative Spectra</title>
+    <updated>2016-11-08T22:39:24Z</updated>
+    <link href="https://arxiv.org/abs/1611.02752v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1611.02752v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In further pursuit of the diagonalizable \emph{real nonnegative inverse eigenvalue problem} (RNIEP), we study the relationship between the \emph{row cone} $\mathcal{C}_r(S)$ and the \emph{spectracone} $\mathcal{C}(S)$ of a Perron similarity $S$. In the process, a new kind of matrix, \emph{row Hadamard conic} (RHC), is defined and related to the D-RNIEP. Characterizations are given when $\mathcal{C}_r(S) = \mathcal{C}(S)$, and explicit examples are given for all possible set-theoretic relationships between the two cones. The symmetric NIEP is the special case of the D-RNIEP in which the Perron similarity $S$ is also orthogonal.</summary>
+    <category term="math.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-11-08T22:39:24Z</published>
+    <arxiv:primary_category term="math.SP"/>
+    <arxiv:journal_ref>Linear Multilinear Algebra, 65(10):2124-2130, 2017</arxiv:journal_ref>
+    <author>
+      <name>C. R. Johnson</name>
+    </author>
+    <author>
+      <name>Pietro Paparella</name>
+    </author>
+    <arxiv:doi>10.1080/03081087.2017.1329269</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/03081087.2017.1329269" title="doi"/>
+  </entry>
+</feed>

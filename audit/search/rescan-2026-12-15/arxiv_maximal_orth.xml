@@ -1,0 +1,1039 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/CZloSH0E/QR+O34YkOyQYMB3w+Q</id>
+  <title>arXiv Query: search_query=all:Hadamard AND (all:maximal OR all:unextendable)&amp;id_list=&amp;start=0&amp;max_results=50</title>
+  <updated>2026-12-15T15:38:29Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Hadamard+AND+(all:maximal+OR+all:unextendable)&amp;start=0&amp;max_results=50&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:totalResults>186</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.15306v1</id>
+    <title>Existence of continuous families of complex Hadamard matrices in dimension 17</title>
+    <updated>2026-12-09T17:03:18Z</updated>
+    <link href="https://arxiv.org/abs/2612.15306v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.15306v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>One proves the existence of continuous families of complex Hadamard matrices of order $17$, for the first time in a prime dimension congruent to $5$ modulo $6$. This result implies the existence in the corresponding matrix algebra $M_{17}(\mathbb{C})$ of uncountably many pairwise non isomorphic orthogonal pairs of maximal abelian $\ast$-subalgebras in the sense of S. Popa.</summary>
+    <category term="math.OA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-09T17:03:18Z</published>
+    <arxiv:comment>9 pages, preprint</arxiv:comment>
+    <arxiv:primary_category term="math.OA"/>
+    <author>
+      <name>Ferenc Szöllősi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.14130v1</id>
+    <title>Analysis and Optimization-Based Solution of the Ultra-Hyperbolic Wave Equation under Intrinsic Constraints</title>
+    <updated>2026-12-09T00:52:25Z</updated>
+    <link href="https://arxiv.org/abs/2612.14130v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.14130v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Cauchy problem for the ultrahyperbolic wave equation in $(n,2)$ dimensions is a classic example of Hadamard ill-posedness due to the exponential amplification of high-spatial-frequency modes. While Craig and Weinstein restored well-posedness via nonlocal Fourier-space truncation, we achieve a fundamental advance directly in physical spacetime: imposing a local temporal monotonicity condition ($dt_1 &gt; 0$, $dt_2 &gt; 0$) confines evolution to a convex causal wedge with strictly bounded transverse slope ($|dt_-/dt_+| &lt; 1$) in $(n,2)$ dimensions, completely suppressing exponential instabilities without spectral filtering or modifying the differential operator. Formulating the discretized $(1,2)$ problem as an all-at-once, strictly convex quadratic program (QP) over the global spacetime grid, we construct the first stable time-domain finite-difference solver on bounded domains, stabilized via $\mathbb{Z}_2$-symmetric regularization. Finally, we prove analytically and numerically that $\mathbb{Z}_2$ symmetry, configurational entropy maximization, and variational norm minimization concentrate solutions onto the diagonal coordinate $t_+ = (t_1 + t_2)/\sqrt{2}$, while transverse oscillations along $t_-$ cancel identically---reducing the emergent profile to a standard $(1,1)$ hyperbolic wave.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-09T00:52:25Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Lothar Berger</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.08825v1</id>
+    <title>Real surfaces with amoebas of maximal volume</title>
+    <updated>2026-12-05T12:15:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.08825v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.08825v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Mikhalkin proved $\Vol(\A(V))\le\frac12\Mcal(V)\le\frac12π^{2k}α(V)$ for $k$-dimensional varieties $V\subset(\C^*)^{2k}$, where $\Mcal$ is the mass of the amoeba map and $α$ the conj-degree. We show that every regular fibre of the amoeba map of a real surface $V\subset(\C^*)^4$ has a number of points divisible by four, so that $\Vol(\A(V))\le\frac14π^4α(V)$, and call the surfaces attaining this bound Harnack surfaces; among real surfaces they are exactly Mikhalkin's multiHarnack ones. Using twisted real structures we give their local and global structure, classify the flat ones, and construct curved ones of higher degree, which give an affirmative answer, in the sense explained in the Introduction, to Mikhalkin's Problem~3.3 for complete intersections equivalent neither to linear spaces nor to products. For Hadamard products of real-rooted curves we prove the pentagram principle and its converse, compute the Bernstein number and $α$, and obtain Harnack surfaces from blocks of arbitrary sizes. In an appendix we characterize Harnack surfaces topologically through the quotient by the real structure, describe completely real planes, compute Mikhalkin's number $β$ for Hadamard products, and prove that for pentagram products of lines and for line $\times$ blocks surfaces, in particular line $\times$ conic surfaces, the fibres of the parametrized amoeba map are the orbits of the Klein group and the interior critical values come only from real points.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-05T12:15:29Z</published>
+    <arxiv:comment>55 pages; all comments are welcome</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>Mounir Nisse</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.28895v2</id>
+    <title>Multipliers and integration operators on Hardy--Bloch type tent spaces</title>
+    <updated>2026-12-08T03:16:08Z</updated>
+    <link href="https://arxiv.org/abs/2611.28895v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.28895v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate the boundedness of integration operators $J_g$ and $I_g$ and pointwise multipliers $M_g$ on Hardy--Bloch type tent spaces $\mathcal{BT}^p$. The main difficulty is that these spaces are defined through a non-tangential maximal function of the radial derivative, which places the problem at the interface of holomorphic function theory and harmonic analysis. We completely characterize the boundedness of $I_g:\mathcal{BT}^p\to\mathcal{BT}^q$ for all $0&lt;p,q&lt;\infty$, and obtain a complete characterization for $J_g$ and $M_g$ when $p&lt;q$. For $p\geq q$, we establish separate necessary and sufficient conditions. The proofs in the case $p\leq q$ are mainly based on some fractional maximal function estimates, whereas those in the case $p&gt;q$ are mainly based on a synthesis lemma and an approximation argument. We also give examples showing that several converse implications in the range $p\geq q$ fail. Furthermore, when $g$ is an analytic function on the unit disk represented by a Hadamard lacunary series, we characterize the boundedness of $J_g$ and $M_g$ from $\mathcal{BT}^p$ to $\mathcal{BT}^q$ for $p\geq q$ in terms of a testing condition, which leads to the sharp growth rate of the norms of $J_{z^k}$ and $M_{z^k}$ on $\mathcal{BT}^p$.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-21T16:17:53Z</published>
+    <arxiv:comment>35 pages. This version added a testing condition for the boundedness of $J_g$ and $M_g$ induced by Hadamard lacunary series symbols in the case $p\geq q$ (Theorem 5.8)</arxiv:comment>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Jiale Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.18232v1</id>
+    <title>Maximally Entangled Mutually Unbiased Bases in Bipartite Systems of Unequal Prime Dimensions</title>
+    <updated>2026-11-13T14:29:23Z</updated>
+    <link href="https://arxiv.org/abs/2611.18232v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.18232v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Mutually unbiased bases with prescribed entanglement properties are of fundamental interest in quantum information theory. In the interesting case of a bipartite Hilbert space of unequal prime dimensions, $\mathcal{H}_p\otimes\mathcal{H}_q$, with $p&lt;q$ prime, the standard solution provides $p+1$ product bases. For any such dimension $d=pq$ we construct $p+1$ bases, such that $p$ of them are represented by complex Hadamard matrices, each equivalent to a Fourier matrix $F_d$, with all vectors maximally entangled. Our explicit construction is based on eigenvectors of suitable Weyl--Heisenberg operators, the Chinese Remainder Theorem and quadratic Gaussian sums. The obtained result establishes a lower bound for the number of maximally entangled mutually unbiased bases, $M(p,q)\geq p$.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-13T14:29:23Z</published>
+    <arxiv:comment>16 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Bogdan S. Damski</name>
+    </author>
+    <author>
+      <name>Karol Życzkowski</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.13768v1</id>
+    <title>Unified Far-field and Near-field Codebook Design for XL-array Systems</title>
+    <updated>2026-11-10T09:07:24Z</updated>
+    <link href="https://arxiv.org/abs/2611.13768v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.13768v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While extremely large-scale antenna arrays (XL-arrays) hold immense promise for next-generation wireless networks, the paradigm shift encompassing new near-field communications renders conventional discrete Fourier transform (DFT)-based Type-I codebooks inefficient. Meanwhile, existing near-field alternatives usually impose prohibitively high storage and/or feedback burdens. To tackle these challenges, we propose in this letter a unified codebook applicable to both far-field and near-field XL-array systems. Our key idea is to express the near-field channel steering vector in an equivalent form, which is a Hadamard product of an angular vector and a curvature-related vector. This new representation allows direct reuse of the legacy Type-I codebook for angle quantization, while only a lightweight auxiliary codebook is newly added for additional curvature quantization. Subsequently, we optimize the auxiliary curvature codebook by maximizing the average beamforming gain given the information of user distribution. By leveraging the local monotonicity of the beamforming gain with respect to curvature mismatch, the optimization problem is further reduced to a quantization-error minimization problem, for which suboptimal curvature codewords are obtained. Numerical results demonstrate that the proposed unified codebook achieves near-optimal beamforming performance that approaches its upper bound based on perfect channel state information (CSI), while significantly reducing the required feedback overhead as compared to various benchmark schemes.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-10T09:07:24Z</published>
+    <arxiv:comment>5 Pages, 2 figures, submitted to IEEE for possible publication</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Chao Zhou</name>
+    </author>
+    <author>
+      <name>Changsheng You</name>
+    </author>
+    <author>
+      <name>Liujia Yao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.06148v1</id>
+    <title>Hadamard configurations and sharp cubic-period bounds for stealth in dimensions 10, 11, and 12</title>
+    <updated>2026-11-04T08:31:26Z</updated>
+    <link href="https://arxiv.org/abs/2611.06148v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.06148v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We construct explicit, nonlattice periodic point configurations in dimensions $10$, $11$ and $12$ with stealth center density $1/24$ and unit-density stealth radius $2\cdot24^{-1/n}$. These values exceed those of duals of the current record lattice packings, without claiming to exceed all possible lattices. The construction uses the $24$ sign rows of an order-$12$ Hadamard matrix and their antipodes, projected onto $n$ coordinates. For an arbitrary, not necessarily binary, equally weighted motif with marked period $2\mathbb{Z}^n$, we prove a sharp $2n$-point lower bound for a raw stealth radius at least one and classify equality by antipodal Hadamard configurations. We deduce bounded-complexity optimality, sharp optimality among binary motifs in dimensions $10$--$12$, and local maximality under simultaneous perturbations of the motif and the marked period shape. A divisibility argument excludes ordinary equally weighted periodic formal duals. Statements are confined to their indicated classes; no global optimality among arbitrary-period configurations is asserted.</summary>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-04T08:31:26Z</published>
+    <arxiv:primary_category term="math.MG"/>
+    <author>
+      <name>Josiah Park</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.01610v1</id>
+    <title>Logarithmic Sobolev and exponential inequalities for submanifolds in Cartan--Hadamard manifolds</title>
+    <updated>2026-11-01T05:54:17Z</updated>
+    <link href="https://arxiv.org/abs/2611.01610v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.01610v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We establish a logarithmic Sobolev inequality for complete $C^{1,1}$ immersed submanifolds of dimension $m\ge2$ in Cartan--Hadamard manifolds with sectional curvature at most $-b^2$. The inequality retains the Euclidean sharp constant after subtraction of $(m-1)^2b^2$ from the Fisher and mean-curvature energy; this coefficient is maximal for a lower bound uniform over $b\ge0$. For immersed surfaces, we prove both a finite-domain critical exponential inequality and a global Ruf-type inequality with a positive $L^2$ term. Both have potential $|H|^2-b^2$, exponent $16π$ and an absolute multiplicative constant, and follow from one geometric heat-kernel comparison. The exponent and curvature coefficient are optimal. We classify Gaussian equality in the logarithmic inequality and geometric equality in the higher-dimensional Nash consequence. All inequality constants are independent of the codimension.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-01T05:54:17Z</published>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Hongyu Chen</name>
+    </author>
+    <author>
+      <name>Li Ma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.33763v1</id>
+    <title>Inverse problems with fractional operators: an analytical study and its numerical linear algebra treatment via the GLT theory</title>
+    <updated>2026-10-24T16:14:38Z</updated>
+    <link href="https://arxiv.org/abs/2610.33763v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.33763v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fractional derivatives model memory effects and nonlocal interactions beyond classical integer-order models. Fractional differential equations (FDEs) thus describe anomalous diffusion, transport in heterogeneous media, and hereditary dynamics. Their nonlocality, however, makes inverse problems challenging: unknown sources, coefficients, or initial conditions must be recovered from indirect and noisy data. Inverse problems for FDEs are usually ill-posed in the Hadamard sense, so regularization, such as the quasi-boundary value method, is required for stable reconstruction. Discretization produces large linear systems whose matrices inherit the nonlocal structure of fractional operators. Understanding the asymptotic spectral properties of these matrix sequences is essential for efficient solvers and preconditioners. Generalized Locally Toeplitz (GLT) theory provides a unified framework for the spectral distribution of large structured matrices and for preconditioner design. This thesis uses GLT theory to analyze matrix sequences from inverse problems for FDEs, construct structure-preserving preconditioners, and study nonlinear operations in the GLT algebra. In particular, it proves maximal distribution results for geometric means of GLT sequences: when the symbols commute, the geometric mean sequence remains GLT without symbol invertibility. This resolves a long-standing conjecture and shows maximality in the noncommuting degenerate case. Overall, the thesis integrates regularization, spectral analysis, and preconditioning into a coherent computational framework for inverse problems in nonlocal fractional dynamics, while enriching structured matrix analysis.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-24T16:14:38Z</published>
+    <arxiv:comment>Thesis</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Asim Ilyas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.25080v1</id>
+    <title>On an open question about the equivalence of monotone maximality and surjectivity condition in $\mathrm{CAT}(0)$ spaces: Negative and partially positive answers</title>
+    <updated>2026-10-18T07:40:04Z</updated>
+    <link href="https://arxiv.org/abs/2610.25080v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.25080v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In a Hilbert space, it is known that a monotone operator is maximal if and only if the \emph{surjectivity condition}, \ie its resolvent has a full domain, holds.
+  This equivalence is an open question in a $\mathrm{CAT}(0)$ space, knowing only that the surjectivity condition implies the monotone maximality.
+  In fact, there have been three approaches to generalize the monotonicity from a Hilbert space into a $\mathrm{CAT}(0)$ space $X$ --- \textbf{A:} the ones of dual space $X^{\ast}$, \textbf{B:} of linear dual space $X^{\diamond}$, and \textbf{C:} of tangent bundle $TX$.
+  In this paper, we answer \emph{negatively} on the first two approaches by constructing counterexamples on an $\mathbb{R}$-tree.
+  We then go on proving that the equivalence is \emph{affirmative} on the same $\mathbb{R}$-tree, without any assumption on the domain.
+  Moreover, we show that the answer is still \emph{positive} in some other cases, through a flat slice principle that transfers Minty's principle from Hilbert spaces to flat convex subsets, and through Minty's principle on proper Hilbert-Hadamard spaces satisfying a convex half-space condition.
+  The question of equivalence \emph{remains open} under the general setting with the tangential approach.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-18T07:40:04Z</published>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Parin Chaipunya</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.20303v2</id>
+    <title>SpectrumQuant: Spectrum Alignment for LLM Quantization</title>
+    <updated>2026-10-23T07:16:32Z</updated>
+    <link href="https://arxiv.org/abs/2610.20303v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.20303v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Orthogonal transforms have emerged as an effective tool for low-bit quantization of large language models (LLMs), as they reshape activation distributions without changing the underlying model function. Existing approaches typically rely either on fixed data-agnostic transforms, such as Hadamard rotations, or on calibration-time optimization of learned rotations. We study rotation selection from first principles and show that maximizing covariance leads to spectral alignment and provides a principled criterion for constructing quantization-friendly orthogonal transforms. Based on this insight, we propose SpectrumQuant, a closed-form rotation method that estimates activation covariance from calibration data and uses it to construct a covariance-aware orthogonal transform for post-training quantization. Our formulation characterizes quantization-friendly rotations as compositions of alignment and mixing components, while recovering Hadamard matrices as a special case. Interestingly, a class of butterfly matrices belongs to this category. In the realm of LLM quantization, SpectrumQuant bridges the gap between data-agnostic structured rotations and learned rotations, providing an effective and efficient data-aware alternative for post-training quantization. Experiments on Llama and Mistral models show that SpectrumQuant is competitive with state-of-the-art rotation strategies while requiring less than one-third of the GPU memory and significantly less time than learned rotations approaches like SpinQuant and DartQuant.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-14T14:54:16Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Dwaipayan Haldar</name>
+    </author>
+    <author>
+      <name>Indranil Patra</name>
+    </author>
+    <author>
+      <name>Azhar Yousuf</name>
+    </author>
+    <author>
+      <name>Chandra Sekhar Seelamantula</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.17995v1</id>
+    <title>Local Hadamard well-posedness of the 2D primitive equations without thermal diffusion under strict stratification</title>
+    <updated>2026-10-13T08:57:48Z</updated>
+    <link href="https://arxiv.org/abs/2610.17995v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.17995v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the two-dimensional non-rotating primitive equations with anisotropic viscosity and no thermal diffusion. For doubly periodic perturbations of a hydrostatic equilibrium with an affine temperature profile, we establish local Hadamard well-posedness in Sobolev spaces under strict stratification. The initial horizontal velocity and temperature have sufficient regularity and vanishing vertical means, but need not be small. The estimates close at the same Sobolev order for these variables despite the horizontal derivative loss in the diagnostic vertical velocity. Stratification-weighted energy estimates and a horizontal compensation argument avoid an additional temperature derivative while retaining the full vertical dependence and the vertically homogeneous velocity component determined by periodic compatibility. A one-sided comparison places higher-order norms of the more regular solution only in terms involving lower-order differences. This structure allows the Bona--Smith method to yield continuous dependence in the original Sobolev topology. We obtain a unique maximal strong solution in the strictly stratified class, together with continuous dependence of the diagnostic vertical velocity and pressure in their natural Sobolev spaces and lower semicontinuity of the maximal lifespan.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-13T08:57:48Z</published>
+    <arxiv:comment>40 pages</arxiv:comment>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Fengjie Luo</name>
+    </author>
+    <author>
+      <name>Quan Wang</name>
+    </author>
+    <author>
+      <name>Zhengdong Du</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.17170v1</id>
+    <title>Fractional and quantum Latin squares: real solutions of quantum 36 officers problem</title>
+    <updated>2026-10-12T17:43:42Z</updated>
+    <link href="https://arxiv.org/abs/2610.17170v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.17170v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A Latin square can be extended by replacing its symbols with probabilities or quantum states. We relate these two extensions through explicit examples, from classical and fractional Latin squares to quantum Latin squares and a real solution of Euler's quantum 36 officers problem. A simultaneous cyclic-shift ansatz on a four-torus of tensor coefficients gives a real absolutely maximally entangled (AME) state of four six-level systems. A local orthogonal change of basis yields a representative with 96 nonzero amplitudes. Two single-party arrays obtained from the corresponding quantum orthogonal Latin square yield fractional Latin squares. Signs matter: comparison with the independent real construction of Bruzda and its sign variant distinguishes three local-unitary classes, two of which have identical probabilities. We extend this probability representation to existing seven- and nine-party AME states with six levels each. Their amplitude matrices reveal 48 complex Hadamard blocks of order $3^3$ and six of order $6^4$, respectively. These constructions separate what can be read from a probability picture from the coherent conditions responsible for maximal entanglement.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-12T17:43:42Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Mykhailo Hontarenko</name>
+    </author>
+    <author>
+      <name>Karol Życzkowski</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.12180v1</id>
+    <title>Mutually unbiased bases: common states, completion, and extension obstructions</title>
+    <updated>2026-10-08T15:46:52Z</updated>
+    <link href="https://arxiv.org/abs/2610.12180v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.12180v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Which pure states give uniform outcomes in several mutually unbiased measurements, and when can they form another measurement basis? We distinguish common unbiased states, their orthonormal completion, and further extension. For a displayed phase-deformed Fourier pair in dimension $2m$, a clock symmetry and skew antiunitary complete every prescribed common unbiased state to an explicit orthonormal basis. In dimension six, an amplitude-profile obstruction proves strong unextendibility of a given mutually unbiased triple when its original third-basis rays are invariant under the ternary clock. We give an exact nonproduct example and an application to a companion whose columns are localized at single Fourier frequencies. For every exact Hadamard matrix in a specified closed entrywise neighborhood of a fixed reference matrix, the coordinate and Hadamard bases have exactly 48 common unbiased rays but no third measurement basis, with a quantitative lower bound on the squared Gram defect of every six-column candidate.
+  We also study auxiliary complex equations for common states, retaining algebraic multiplicities. For a flat unitary of order six with all $3\times3$ minors nonzero, the projective ray scheme is finite; each singular two-minor contributes two reduced isolated boundary points, and the affine coordinate algebra is finite-dimensional over $\mathbb{C}$. In every order, a critical-algebra identity preserves multiplicities; in dimension six it gives finiteness for a fixed phase fibre. Specialization over a discrete valuation ring controls complete reciprocal-orthogonal collections. A nonphysical Tao/Potts collection separates algebraic from physical solutions. These results do not determine the global maximum number of mutually unbiased bases or classify all triples.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-08T15:46:52Z</published>
+    <arxiv:comment>72 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Hao-Yu Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.00501v1</id>
+    <title>Weighted Power Fréchet Means in Metric Spaces with Curvature Bounded Above</title>
+    <updated>2026-09-30T18:02:40Z</updated>
+    <link href="https://arxiv.org/abs/2610.00501v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.00501v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We establish non-asymptotic risk bounds for power Fréchet means in geodesic metric spaces with curvature bounded above. The observations form weighted, possibly infinite sequences of independent random variables whose laws and means may differ. We treat three settings. For $2$-Fréchet means in Hadamard spaces, we obtain a sharp mean squared error bound that becomes an identity in Hilbert spaces. For $2$-Fréchet means in CAT($κ$) spaces with $κ&gt;0$, we establish variance and Wasserstein contraction inequalities with optimal constants depending on the circumradius $\varrho$ of the closed convex data domain, and obtain mean squared error bounds throughout the maximal range $\varrho&lt;π/(2\sqrtκ)$. For $α$-Fréchet means in Hadamard spaces, $1&lt;α&lt;2$, we derive finite $L^α$ risk bounds under weighted $α$-moment conditions, allowing even an infinite $α$-moment of the population mixture. The proofs combine variance, quadruple, and contraction inequalities with a leave-one-out stability technique. Applications give prior and posterior bounds for Dirichlet-process Fréchet means and finite-sample guarantees for local constant Fréchet regression. The regression results require no response-space entropy condition and replace density smoothness assumptions common in earlier work with transport smoothness; for $α&lt;2$, the bounds remain finite even when the responses have infinite variance.</summary>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-30T18:02:40Z</published>
+    <arxiv:primary_category term="math.ST"/>
+    <author>
+      <name>Christof Schötz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.39677v1</id>
+    <title>Finite free position of maximal abelian $\ast$-subalgebras of the matrix algebra</title>
+    <updated>2026-09-30T13:09:02Z</updated>
+    <link href="https://arxiv.org/abs/2609.39677v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.39677v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Finite free convolution is obtained by averaging characteristic polynomials over Haar unitary conjugation. We ask when two maximal abelian $\ast$-subalgebras of the complex matrix algebra ${\sf M}_n$ can be placed in finite free position: that is, when their relative position realizes this averaging exactly for every pair of elements, one from each subalgebra. Writing such a pair as ${\sf D}_n$ and $U{\sf D}_nU^*$ with $U$ unitary, we characterize finite free position, for either additive or multiplicative convolution, by the condition $|\det U[I,J]|^2=\binom{n}{r}^{-1}$ for every $1\le r\le n$ and all $I,J$ with $|I|=|J|=r$. We show that this condition holds if and only if $n\le3$ and $\sqrt{n} U$ is a complex Hadamard matrix.
+  To quantify the failure of exact realization for $n\ge 4$, we introduce the uniform-minor discrepancy $δ_r(U)$. We identify it with the mean-square error in the $r$-th coefficient of finite free multiplicative convolution for two diagonal matrices whose diagonal entries are independent and uniformly distributed on the unit circle. We establish the symmetry $δ_r(U)=δ_{n-r}(U)$ and the monotonicity $δ_1(U)\leδ_2(U)\le\cdots\le δ_{\lfloor n/2\rfloor}(U)$. For flat unitaries, we derive an explicit formula for $δ_2$, yielding $δ_r(U)\ge\frac{n-3}{2n}$ for $2\le r\le n-2$. Equality for $r=2$ holds precisely when the entrywise square of $\sqrt{n}U$ is also complex Hadamard.</summary>
+    <category term="math.OA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-30T13:09:02Z</published>
+    <arxiv:comment>18 pages</arxiv:comment>
+    <arxiv:primary_category term="math.OA"/>
+    <author>
+      <name>Yuki Ueda</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.32429v2</id>
+    <title>PrismQuant: Optimal Null-Space Rotations for Grouped Quantizers</title>
+    <updated>2026-10-14T06:56:11Z</updated>
+    <link href="https://arxiv.org/abs/2609.32429v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.32429v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Smaller activation outliers do not necessarily imply better low-bit quantization: their alignment with the quantizer matters. We introduce PrismQuant, a quantizer-aware rotation framework that aligns the leading activation eigenspace with the constant group subspace of asymmetric grouped INT4. The affine offsets represent the energy in this subspace without widening the range within the group. We formulate rotation design as a Ky Fan trace maximization and derive a closed-form solution that is provably optimal for this alignment objective. Compact Householder transformations and their compact-WY representation enable gradient-free construction and efficient application at both foldable and online sites. A predictive range law further connects unaligned activation energy and group size to quantization-relevant variation. Experiments on Llama, Qwen, and Mistral span dense models up to 70B parameters and a 30B mixture-of-experts model. Under W4A4KV4, PrismQuant sets the state of the art on Llama-3.2-3B among the compared methods in both perplexity and accuracy. On Llama-3.1-70B, it attains 3.85 perplexity and 72.46% average zero-shot accuracy, only 0.22 percentage points below full precision. In the deployment study on Llama-3.1-8B, our optimized implementation achieves 1.51x prefill and 1.22x CUDA Graph decode speedups over matched FP16 baselines, with 56.34% lower decode peak memory and only 2.35% additional Graph decode latency over Hadamard. Code and models are available at https://github.com/ForeverBlue816/PrismQuant and https://huggingface.co/collections/ForeverBlue/prsimquant.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-26T10:05:10Z</published>
+    <arxiv:comment>The paper is currently under review. Code, checkpoints, and implementation details are available at: https://github.com/ForeverBlue816/PrismQuant and https://huggingface.co/collections/ForeverBlue/prsimquant</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yanlong Chen</name>
+    </author>
+    <author>
+      <name>Yining Chen</name>
+    </author>
+    <author>
+      <name>Song Zhang</name>
+    </author>
+    <author>
+      <name>Amirhossein Habibian</name>
+    </author>
+    <author>
+      <name>Yawei Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.30712v1</id>
+    <title>Disjunctive Submodular Functions: Envelopes and Applications to Inventory and 0-1 Quadratic Optimization</title>
+    <updated>2026-09-25T02:38:16Z</updated>
+    <link href="https://arxiv.org/abs/2609.30712v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.30712v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper considers convex envelopes of disjunctive submodular functions---functions that are lattice family submodular over faces of a hypercube---and constructs the first strongly polynomial algorithm for their separation when there are two facial disjunctions. Submodular functions, whose convex envelopes are characterized by the Lovász extension, have occupied a fundamental role in constructing relaxations for combinatorial and nonlinear optimization problems. However, disjunctive submodular function envelopes have not been explored besides the use of ellipsoid algorithm, which remains practically intractable. Our algorithm is derived in three steps by expressing the disjunctive function as a minimum of two extended submodular functions, introducing a variable lifting technique, and constructing the sublinear envelope in the lifted space. The paper also makes several other contributions. First, we provide a disjunctive formulation for the case where each submodular function admits a linear programming formulation. Second, we derive the closed-form sublinear envelope characterization for intersecting submodular functions, yielding new structural insights into a multi-product inventory sales maximization problem. Third, we fully characterize the convex envelope of a bilinear function defined over a cycle graph in the original variable space. Finally, we show computationally that the cycle inequalities close approximately 60\% of the gap for complete and Hadamard graphs, over 30\% of the gap for complete bipartite graphs, and over 80\% of the gap for sparse graphs such as cactus and Halin graphs. The resulting relaxations are also more efficient to solve than previous extended space formulations.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-25T02:38:16Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Zhongqi Wu</name>
+    </author>
+    <author>
+      <name>Taotao He</name>
+    </author>
+    <author>
+      <name>Mohit Tawarmalani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.38206v3</id>
+    <title>Kadison-Kastler Distance and Interior Angle for Masas: Connections with Entropy and Probabilistic Index</title>
+    <updated>2026-10-16T06:54:29Z</updated>
+    <link href="https://arxiv.org/abs/2609.38206v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.38206v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the Kadison--Kastler distance and the interior angle between masas in finite-dimensional matrix algebras. In \(\mathbb{M}_2(\mathbb{C})\), we obtain an explicit formula for the Kadison--Kastler distance between two masas and show that every value in \([0,1]\) is attained by \(\mathrm{d}_{\textrm{KK}}(Δ,uΔu^*)\). We further prove that the distance attains its maximal value precisely when the relative unitary is a Hadamard unitary. In addition, for every $v$ in the groupoid normaliser of $Δ$, the Kadison--Kastler distance between \(Δ\) and \(vΔv^*\) assumes either its minimal or maximal possible value. We also establish the identity \[ \mathrm{d}_{\textrm{KK}}(\mathcal{A},\mathcal{B})=\sinα(\mathcal{A},\mathcal{B}) \] for any two intermediate subalgebras \(\mathbb{C}\subsetneq\mathcal{A},\mathcal{B}\subsetneq\mathbb{M}_2(\mathbb{C})\). Most notably, for any unitaries \(u,v\in\mathbb{M}_2(\mathbb{C})\), we establish the equivalence of maximal Kadison--Kastler distance, maximal interior angle, maximal Connes--Størmer modified entropy, and minimal Popa probabilistic index: \[ \mathrm{d}_{\textrm{KK}}(uΔu^*,vΔv^*)=1 \iff h(uΔu^*,vΔv^*)=\log 2 \iff α(uΔu^*,vΔv^*)=\fracπ{2} \iff λ(uΔu^*,vΔv^*)=\frac{1}{2}. \] For general \(\mathbb{M}_n(\mathbb{C})\), we prove a unitary invariance property for the interior angle and derive an explicit formula for the angle between arbitrary masas of the form \(uΔ^{(n)}u^*\) and \(vΔ^{(n)}v^*\). As a consequence, the interior angle is \(\fracπ{2}\) precisely when the relative unitary \(u^*v\) is a Hadamard unitary. Finally, we show that every value in \(\left[0,\fracπ{2}\right]\) is attained as the interior angle between a pair of masas in \(\mathbb{M}_n(\mathbb{C})\).</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-23T10:31:16Z</published>
+    <arxiv:comment>32 Pages. Comments are welcome!</arxiv:comment>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Indrajit Ghosh</name>
+    </author>
+    <author>
+      <name>Sumit Kumar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.23298v1</id>
+    <title>Static classical-quantum-entanglement trade-offs: an entropic converse and single-letter characterizations</title>
+    <updated>2026-09-20T02:24:12Z</updated>
+    <link href="https://arxiv.org/abs/2609.23298v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.23298v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The direct static capacity region of a bipartite quantum state describes its asymptotic conversion into classical communication, quantum communication, and entanglement, with all communication directed from Alice to Bob. This paper gives a unified entropic converse for this region. The proof treats generated and consumed resources simultaneously and derives all three information inequalities for one local instrument. Its main ingredients are no-signalling, the chain rule, strong subadditivity, and continuity of conditional entropy. A supporting-hyperplane characterization leads to the static capacity formula, which is helpful in determining single-letterization of the capacity region. For a pure state of entanglement entropy $h$ subjected to erasure with probability $p$, the complete region is the convex hull of $0$ and $(0,-ph,(1-p)h)$, plus the unit-resource cone. This statement holds for arbitrary collective instruments by using subset-entropy inequalities related to earlier methods used for the dynamic capacity region of the erasure channel. Complete characterizations also hold for symmetrically extendible states and locally flagged pure-state mixtures. For maximally correlated states, the optimization over local instruments admits an exact matrix formulation and an additive outer bound. An explicit qubit example shows that a nonorthogonal discarded quantum memory can outperform every efficient instrument and every instrument with conditionally commuting discarded states. For states obtained by qubit dephasing of Schmidt-aligned pure states, an exact threshold characterizes when the static capacity formula vanishes, at every blocklength and after regularization. Full single-letter characterizations for general Hadamard states and for the remaining trade-offs for dephased states remain open, with sufficient additivity conditions identified.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-20T02:24:12Z</published>
+    <arxiv:comment>81 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Mark M. Wilde</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.20728v1</id>
+    <title>$k$-fold unbiased measurements and maximal incompatibility</title>
+    <updated>2026-09-17T17:20:52Z</updated>
+    <link href="https://arxiv.org/abs/2609.20728v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.20728v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Mutually unbiased bases capture perfect complementarity between two quantum measurements. Extensions beyond pairwise unbiasedness have been proposed, but essentially no non-trivial higher-order constructions are known. We introduce $k$-fold unbiased measurements ($k$-UMs), extending the $k$-fold unbiased bases notion of [arXiv:1706.04446] from rank-one basis measurements to arbitrary-rank projective measurements, and show that this higher-rank setting supports a much richer theory. We develop the notions of algebraic and spectral $k$-UMs and prove that they coincide for rank-one measurements and triples of measurements (3-UMs). We establish strong no-go results for higher-order rank-one constructions and three-outcome 3-UMs, but obtain infinitely many higher-rank triples using Hadamard matrices and Clifford algebras. We then give these structures an exact operational interpretation in terms of measurement incompatibility. For 3-UMs with any number of outcomes, we determine their generalised incompatibility robustness exactly and construct an explicit joint measurement for their noisy versions at the compatibility threshold. Finally, we implement the symmetry reduction of the sum-of-squares hierarchy recently introduced in [New J. Phys. 28, 064509 (2026)] and give numerical evidence that the noise thresholds arising from the $k$-UM analysis may characterise the asymptotic behaviour of this hierarchy. In particular, with very high precision, we numerically show that our constructed four-outcome 3-UMs are among the most incompatible triples of four-outcome measurements.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-17T17:20:52Z</published>
+    <arxiv:comment>10+14 pages, 3 tables. Comments are welcome!</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Sébastien Designolle</name>
+    </author>
+    <author>
+      <name>Máté Farkas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.11796v2</id>
+    <title>Absolutely Maximally Entangled States for Odd Prime Power Local Dimension</title>
+    <updated>2026-11-13T19:29:55Z</updated>
+    <link href="https://arxiv.org/abs/2609.11796v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.11796v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An absolutely maximally entangled (AME) state is a pure state of $N$ parties with $d$ levels each whose reduced states on every subset of at most half the parties are maximally mixed. Such states provide perfect tensors and optimal quantum error-correcting codes. Determining the values of $N$ and $d$ for which they exist is one of the central problems in multipartite entanglement. For every odd prime power, $q=p^e\ge3$, we construct a stabilizer $\mathrm{AME}(2q,q)$ state and prove the existence of stabilizer $\mathrm{AME}(N,q)$ states for $N=2,3,\ldots,2q$. The construction uses a closed-form $q\times q$ bordered-circulant matrix $A_q$ over the finite field $\mathbb{F}_{q^2}$ to generate a Hermitian self-dual maximum distance separable (MDS) code $[2q,q,q+1]_{q^2}$. These codes lie outside the generalized Reed-Solomon family, including its extended forms. In suitable local bases, the parent states yield Butson Hadamard matrices of order $q^q$ with $p$th-root entries, which become $q$-unitary after normalization. Paired projections on antipodal coordinates give all even lengths from $q+1$ to $2q$; one-party projections and standard short-length constructions complete the range. Weighted submatrices give further explicit realizations.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-10T16:49:05Z</published>
+    <arxiv:comment>26 pages, 3 figures; Supplemental Material included. v2: title changed; construction extended to all N=2,...,2q for every odd prime power q</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Mykhailo Hontarenko</name>
+    </author>
+    <author>
+      <name>Karol Życzkowski</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.11736v1</id>
+    <title>Learning structural balance of graphs from quantum spectral features</title>
+    <updated>2026-09-10T15:52:28Z</updated>
+    <link href="https://arxiv.org/abs/2609.11736v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.11736v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a quantum approach to spectral feature extraction from the density of states (DOS) of a problem-dependent Hamiltonian, and apply it to machine learning on signed graphs. We propose to embed a signed graph as an Ising model instance with positive and negative interactions, and use the standardized moments of the Ising DOS as features for learning. We show that these moments count signed closed walks, are switching-invariant, and are size-free by construction. As a benchmark, we target learning the frustration index, an NP-hard measure of structural balance that can be labeled exactly at moderate size. At zero field, the models can be sampled classically, allowing the quantum extraction procedure to be certified against exact ground truth. We propose DOS-QPE, a phase estimation on a purified maximally mixed probe, which samples the spectral density with orders of magnitude fewer shots than Hadamard test-based trace sampling and feeds the resulting features directly into classically trained models. On $1.4\times10^5$ labeled graphs the exact DOS determines the frustration index, and five moments recover it with a mean error of 0.4, well below one sign flip. Beyond zero field, the underlying trace-estimation problem is DQC1-complete, providing access to spectral features for which no efficient classical sampling method is known. Our work opens routes towards quantum applications in social network balance analysis, spin-glass studies, correlation clustering, and protein-interaction networks.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.dis-nn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-10T15:52:28Z</published>
+    <arxiv:comment>12 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Stefano Scali</name>
+    </author>
+    <author>
+      <name>Oleksandr Kyriienko</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.11263v1</id>
+    <title>Exact Bayesian Tracking of Dynamic Network Topologies</title>
+    <updated>2026-09-10T08:57:19Z</updated>
+    <link href="https://arxiv.org/abs/2609.11263v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.11263v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Tracking the temporal evolution of network topologies is a fundamental challenge in social networks, epidemiology, and sensor systems, among others. This paper develops an exact Bayesian tracker for unweighted, directed graphs using nodal signal observations. This framework yields the full posterior probability distribution over network states at each time step, naturally enabling uncertainty quantification, prediction, and principled decision-making. We model the network dynamics as a Markov process on the Boolean hypercube, where edges transition independently according to a flip probability. For efficient computation, we cast the prediction step as a dyadic convolution, and leverage the Fast Walsh-Hadamard Transform to reduce the computational cost from $\mathcal{O} (4^k)$ to $\mathcal{O} (k 2^k)$, where $k$ is the maximum node degree. When the network transition probabilities are unknown, we develop an Expectation-Maximization framework to learn them from the observed signals. Comprehensive experiments on synthetic and six real-world datasets validate the proposed method and demonstrate its superior tracking accuracy, faster recovery from topological changes, and meaningful uncertainty estimates compared to state-of-the-art and classical baselines.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-10T08:57:19Z</published>
+    <arxiv:comment>Under review</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Victor M. Tenorio</name>
+    </author>
+    <author>
+      <name>Elvin Isufi</name>
+    </author>
+    <author>
+      <name>Geert Leus</name>
+    </author>
+    <author>
+      <name>Antonio G. Marques</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.08735v1</id>
+    <title>Orthogonal signed graphs of degree 5</title>
+    <updated>2026-09-08T13:30:11Z</updated>
+    <link href="https://arxiv.org/abs/2609.08735v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.08735v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An orthogonal signed graph is a connected signed graph whose signed adjacency matrix has pairwise orthogonal rows. They are closely related to Hadamard matrices, maximal arrangements of equiangular lines, bipartite Ramanujan graphs, and the remarkable resolution of the Sensitivity Conjecture. Orthogonal signed graphs of degree at most 4 have been completely classified, and partial results were known for degree 5. We complete the classification of orthogonal signed graphs of maximum degree 5. We also provide several new infinite families of 6- and 8-regular orthogonal signed graphs.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-08T13:30:11Z</published>
+    <arxiv:comment>17 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Maxwell Levit</name>
+    </author>
+    <author>
+      <name>Bojan Mohar</name>
+    </author>
+    <author>
+      <name>Behruz Tayfeh-Rezaie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.03065v1</id>
+    <title>Distinctness threshold for pseudorandom unitaries</title>
+    <updated>2026-09-02T18:38:01Z</updated>
+    <link href="https://arxiv.org/abs/2609.03065v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.03065v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Pseudorandomness is increasingly recognized as a key property of ensembles in quantum information theory, statistical mechanics, and quantum many-body physics. Yet it appears in two conceptually different forms: statistical pseudorandomness, embodied by unitary designs, and computational pseudorandomness captured by pseudorandom unitaries (PRUs). The relationship between these two forms of pseudorandomness remains surprisingly poorly understood. Existing PRU constructions reveal this interplay where a statistically randomizing ingredient, a unitary design, is combined with classical cryptographic primitives to produce computational pseudorandomness. We show that statistical pseudorandomness is not necessary for computationally pseudorandom unitaries. We do this by replacing the unitary $2$-design layer in the existing constructions with ensembles that are not even state $1$-designs, yet are sufficiently {\em distinct}, a property we identify to be necessary for any PRU. This yields new non-adaptively secure PRU ensembles whose computational pseudorandomness is obtained without an underlying statistically pseudorandom quantum ensemble, such as a $2$-design. We characterize distinctness via an entangled analogue of anticoncentration and use it to show that distinctness already captures constraints on coherence and imaginarity of PRUs, while identifying broad classes of inputs for which the latter obstruction disappears, enabling real-valued PRUs even for certain (maximally) entangled states. As an application, we use lack of distinctness to constrain the conjectured pseudorandomness of the random phase-Hadamard ensemble to form a PRU.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-02T18:38:01Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Asad Raza</name>
+    </author>
+    <author>
+      <name>Jens Eisert</name>
+    </author>
+    <author>
+      <name>Bill Fefferman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.22518v3</id>
+    <title>New Records for the Hadamard Maximal Determinant Problem</title>
+    <updated>2026-10-01T17:37:47Z</updated>
+    <link href="https://arxiv.org/abs/2608.22518v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.22518v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Hadamard maximal determinant problem seeks an $n\times n$ matrix $X$ with entries in $\{\pm 1\}$, which maximizes the determinant $\vert \det X \vert$ for a given order $n \in \mathbb{N}$. We report matrices attaining new record determinants for orders $n\equiv 3\pmod{4}$ between $103$ and $119$, as well as $n=51$. We provide a proof of optimality within a specific family of circulant--block constructions for $X$. For these orders, we recast the Hadamard problem as a sequence reconstruction problem from a pair of periodic autocorrelation functions, subject to certain arithmetic conditions. We describe several learning--based strategies for reconstruction and provide a comparison with classical simulated annealing--style approaches as a benchmark.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-23T17:37:14Z</published>
+    <arxiv:comment>Updated to include methods. 19 pages, 6 figures, 7 tables</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Giorgi Butbaia</name>
+    </author>
+    <author>
+      <name>Justin Tan</name>
+    </author>
+    <author>
+      <name>Pragatheeswaran Vipulanandan</name>
+    </author>
+    <author>
+      <name>Xiaoyu Huang</name>
+    </author>
+    <author>
+      <name>Toby Saunders-A'Court</name>
+    </author>
+    <author>
+      <name>Lucas Fagan</name>
+    </author>
+    <author>
+      <name>Davide Passaro</name>
+    </author>
+    <author>
+      <name>Michele Tarquini</name>
+    </author>
+    <author>
+      <name>Sergei Gukov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.09750v1</id>
+    <title>Principal-unit Diţă-type Butson matrices: character-table transitions, fractional-linear automorphisms, Weyl thresholds, and polarized Heisenberg windows</title>
+    <updated>2026-08-10T15:42:46Z</updated>
+    <link href="https://arxiv.org/abs/2608.09750v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.09750v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For an odd prime $p$ and integers $r,q\ge 1$, we study the Butson-type complex Hadamard matrices $H_{p;r,q}(a,b)=χ(1+p^r ab)$ on $\mathbb{Z}/p^q\mathbb{Z}$, where $χ$ is a faithful character of the principal-unit quotient. The defining phase is the normalized $p$-adic logarithm, linear modulo $p^q$ exactly when $q\le r$ and nonlinear when $q&gt;r$. We prove that this threshold simultaneously governs monomial equivalence to a finite abelian character table, the cocycle property of the canonical cyclic $2$-cochain, and projective scalarity of the canonical Weyl commutator. We classify the full projective monomial automorphism group as a three-parameter fractional-linear group of order $p^{2q}\varphi(p^q)$, with inverse limit a $Γ_0(p^r)$-type congruence subgroup of $\mathrm{PGL}_2(\mathbb{Z}_p)$. For $q&gt;r$, scalar commutators survive on exactly $q-r+1$ maximal valuation-polarized windows; after quotienting radicals, each carries the standard perfect pairing on two cyclic groups of order $p^r$ and the associated finite Heisenberg extension. We determine the exact normalizers of these windows and prove distinct polarizations are pairwise nonconjugate inside the projective monomial group. Finally, abelianization separates $H_{p;r,q}$ from the Fourier matrix $F_{p^q}$ for every $q&gt;r$; low-order defect and fingerprint computations illustrate why this group-theoretic invariant is stronger on the family.</summary>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-10T15:42:46Z</published>
+    <arxiv:comment>19 pages</arxiv:comment>
+    <arxiv:primary_category term="math.RA"/>
+    <author>
+      <name>Richard Scarlini</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.00983v1</id>
+    <title>Plücker coordinates of finite-dimensional subspaces of $\ell^p$ and its direct sums: summability, reconstruction, stratification</title>
+    <updated>2026-08-02T04:32:41Z</updated>
+    <link href="https://arxiv.org/abs/2608.00983v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.00983v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An $n$-dimensional subspace of $\ell^p$ has Plücker coordinates indexed by the $n$-element subsets of $\N$. We show these coordinates lie in $\ell^p\In{n}$ --- the exponent is preserved --- with multilinear norm exactly $1$ for $0&lt;p\le 2$; for $p&gt;2$ the sharp constant exceeds $1$ and its determination contains the Hadamard maximal determinant problem. A reconstruction lemma shows every nonzero solution of the quadratic Plücker relations in $\ell^p\In{n}$ is decomposable with frame in $\ell^p$; consequently $\Gr_n(\ell^p)$ is a closed Banach-analytic submanifold of $\mathbb{P}\big(\ell^p\In{n}\big)$ cut out by the Plücker relations alone, with no auxiliary summability condition and no polarization. For mixed sums $\bigoplus \ell^{p_i}$ the exterior power is graded by compositions of $n$; the support of the grading is the lattice-point set of a generalized permutohedron determined by the intersection pattern of the subspace with partial sums, this stratification is canonical for the isometry group though not for $\GL$, and each stratum admits a tubular neighborhood whose normal coordinates are precisely the Plücker blocks vanishing on it. We record what is proved and what is conjectured; the finitary and single-space core of the theory, including full proofs of Cauchy--Binet and Hadamard's inequality, has been formally verified in Lean~4.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-02T04:32:41Z</published>
+    <arxiv:comment>14 pages</arxiv:comment>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>David Victor Feldman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.29221v2</id>
+    <title>MOSAIC: Masked Outsourcing of Secure AI Computations</title>
+    <updated>2026-08-25T15:57:55Z</updated>
+    <link href="https://arxiv.org/abs/2607.29221v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.29221v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We address the challenge of securely and efficiently outsourcing AI computations from a trusted but computationally weak client to an untrusted but powerful server, in the setting where the client holds both the input and the model, and the server must learn neither. We present MOSAIC, whose core is a novel matrix-multiplication masking protocol that scales to far larger matrices than prior work, enabling the safe outsourcing of modern workloads such as large transformer inference. By introducing small amounts of noise to the multiplication result and thereby relaxing correctness, MOSAIC achieves optimal asymptotic client overhead and concrete runtimes orders of magnitude faster than prior work. Its security reduces to the decisional LWE and LPN assumptions.
+  Because this noise accumulates across the many layers of a transformer, a key technical challenge is bounding error growth; MOSAIC addresses this with an error-scaling mechanism based on random Hadamard rotations. On large 70B transformer models, MOSAIC's perplexity is comparable to popular quantization approaches and even matches full-precision BF16 inference on HumanEval.
+  Finally, we present an end-to-end implementation showing how ideas like MOSAIC can promise a path towards large-scale confidential AI in modern data centers. Non-confidential inference is already distributed across phase (prefill/decode), layer, and time to maximize utilization of heterogeneous hardware, using RDMA-like networking to move activations, cached KV values, and weights across nodes. MOSAIC enables scaling of confidential compute by keeping the trusted computing base (TCB) small and outsourcing the bulk of the AI computation to untrusted accelerators.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-31T09:53:51Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>James Hsin-yu Chiang</name>
+    </author>
+    <author>
+      <name>Sheila Zingg</name>
+    </author>
+    <author>
+      <name>Kari Kostiainen</name>
+    </author>
+    <author>
+      <name>Srdjan Capkun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.25009v1</id>
+    <title>The Navier-Stokes equations with dual-scale hereditary viscosity: supercritical norm inflation and global well-posedness in critical spaces</title>
+    <updated>2026-07-27T19:07:16Z</updated>
+    <link href="https://arxiv.org/abs/2607.25009v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.25009v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This manuscript investigates the Cauchy problem for an incompressible fluid flow governed by a dual-scale hereditary memory, representing a viscoelastic variant of the classical Navier-Stokes equations that captures anomalous momentum transport. The non-local dissipation breaks exact global scale invariance, dictating a pseudo-differential analysis within the Hörmander class $S^{-2}_{1,0}$ where the spatial gradient induces a fractional temporal penalty. We rigorously establish $L^q-L^p$ decay estimates and identify the critical Lebesgue threshold $p_c = N (\frac{1+α_\infty}{1-α_\infty})$. In the supercritical regime $1 &lt; p &lt; p_c$, we bypass the loss of spatial localization by mapping the frequency-modulated bilinear flow directly into Fourier space; by utilizing Bernstein's inequalities, we prove instantaneous norm inflation at the origin and confirm intrinsic ill-posedness. Conversely, in the topological limit $p \to \infty$, we demonstrate that the dual-scale memory structurally prevents the collapse traditionally observed for classical fluids within the maximal critical Besov space $\dot{B}^{-1}_{\infty, \infty}$. By exploiting an asymmetric interpolation within Bony's para-differential calculus, we prove that the temporal smoothing overpowers the high-high convective resonant cascade. This delicate analytical balance confines ill-posedness to the non-separable high-frequency tail of the Besov topology, thereby establishing global-in-time Hadamard well-posedness for small initial data possessing high-frequency adherence within $\dot{B}^{-κ}_{\infty, \infty}(\mathbb{R}^N)$, a well-posedness regime strictly broader than the separable little Besov closure $\dot{b}^{-κ}_{\infty, \infty}(\mathbb{R}^N)$, where $κ= \frac{1-α_\infty}{1+α_\infty}$.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-27T19:07:16Z</published>
+    <arxiv:comment>28 pages</arxiv:comment>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Bruno de Andrade</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.13153v1</id>
+    <title>Optically Incoherent Photonic Mutual Information</title>
+    <updated>2026-07-14T18:04:30Z</updated>
+    <link href="https://arxiv.org/abs/2607.13153v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.13153v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While traditional evaluations of optical information transfer rely on disjointed abstractions to bridge electromagnetic propagation, coherence, and communication theory, we introduce an end-to-end framework that directly connects rigorous subwavelength wave physics to Shannon mutual information. By lifting the Maxwell current-to-field Green's function to propagate second-order field correlations (the mutual intensity), we establish a unified linear channel model that encapsulates coherent communication, phase retrieval, and incoherent imaging. Applying this framework, we demonstrate that the mutual-information-optimized photonic front end is dictated jointly by available spatial degrees of freedom, source statistics, and detection laws. For coherent sources measured by square-law detectors, we identify a structural transition: when detectors outnumber sources, topology-optimized front ends shift from point-focusing to interferometric mixing. This mixing leverages interference cross terms to make relative source phases information-bearing, yielding mutual information that surpasses the point-focusing amplitude-only baseline. Conversely, for spatially incoherent sources, the channel reduces to the Hadamard square of the Green's function. In this regime, under an isotropic source covariance, we prove that point-focusing uniquely maximizes the mutual information at fixed Frobenius norm. Under source correlations, the optimized front ends instead favor optical mixing. Finally, we derive closed-form upper bounds on achievable incoherent mutual information, governed entirely by the coherent singular values of the underlying electromagnetic operator. Potential applications include near-field microscopy, direct-detection optical datalinks, reference-free phase retrieval, fluorescence and thermal imaging, and structure-agnostic benchmarks for end-to-end-designed computational imagers.</summary>
+    <category term="physics.optics" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-14T18:04:30Z</published>
+    <arxiv:primary_category term="physics.optics"/>
+    <author>
+      <name>Francis J. Chen</name>
+    </author>
+    <author>
+      <name>Alessio Amaolo</name>
+    </author>
+    <author>
+      <name>Pengning Chao</name>
+    </author>
+    <author>
+      <name>Sean Molesky</name>
+    </author>
+    <author>
+      <name>Zin Lin</name>
+    </author>
+    <author>
+      <name>Alejandro W. Rodriguez</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.12431v2</id>
+    <title>Local Maxima of the Entrywise $\ell_4$ Norm on the Orthogonal Group</title>
+    <updated>2026-07-30T16:12:37Z</updated>
+    <link href="https://arxiv.org/abs/2607.12431v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.12431v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We classify the local maximizers of the entrywise fourth-power objective \[ Q\longmapsto \lVert Q\rVert_4^4 =\sum_{i,j=1}^r q_{ij}^4 \] over the real orthogonal group $\mathcal O(r)$. We prove that the signed permutation matrices are the only local maximizers, and hence the only global maximizers, in every dimension. More strongly, every other stationary point has an explicit rank-two tangent direction with strictly positive second variation. The proof is based on a maximum-entry pivot for the orthostochastic matrix $Q^{\circ2}$: the associated full Riemannian Hessian can be evaluated exactly and is positive at a largest nonunit squared entry. The argument is self-contained and handles zeros, repeated magnitudes, reducible support, and Hadamard-type stationary points.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-14T07:01:35Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Dian Jin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.10872v1</id>
+    <title>Quantum Colorings of Spheres</title>
+    <updated>2026-06-09T13:49:08Z</updated>
+    <link href="https://arxiv.org/abs/2606.10872v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.10872v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cameron, Montanaro, Newman, Severini and Winter gave a construction which shows that, for $n \in \{2,4,8\}$, any graph $G$ which admits a real $n$-dimensional orthogonal representation is quantumly $n$-colorable. This result can be recast as the statement that the real sphere $S^{n-1}$ is quantumly $n$-colorable for these values of $n$. We investigate possible extensions of their construction. We first show that their hypothesis that the orthogonal representation be real-valued is required by proving that there is no analogue of this for the complex spheres, which all have quantum chromatic number strictly bigger than the dimension except in two dimensions. We also provide candidate finitary witnesses of this and show for the first time that the real and complex orthogonal ranks are distinct as a byproduct. For the real case, we show that if $S^{n-1}$ is quantumly $n$-colorable, then either $n=2$ or $n$ is a multiple of 4, and show that the converse holds whenever a Hadamard matrix of order $n$ exists. Hence, assuming the Hadamard conjecture, this completely classifies the dimensions to which the CMNSW construction can be extended. Our method of proof involves showing the equivalence between the existence of such a construction and the existence of a maximal code space for Clifford-algebraic errors given a clean ancilla, and we believe that the representation-theoretic techniques we use for tackling the latter problem could be of independent interest. It also follows from this equivalence that $S^{n-1}$ admits a rank-one quantum $n$-coloring if and only if $n \in \{2,4,8\}$, thereby settling a conjecture of Zeng and Zhang, as does the fact that for all $m \geq 1$, there exists a catalytic zero-error remote state preparation protocol for real $m$-qubit states with $m$ bits of communication and which consumes $m$ ebits.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-09T13:49:08Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Olivier Lalonde</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.03528v1</id>
+    <title>Throughput Optimization for Multi-AP IEEE P802.11bq Networks Based on Combinatorial Multi-Armed Bandits</title>
+    <updated>2026-06-02T11:50:13Z</updated>
+    <link href="https://arxiv.org/abs/2606.03528v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.03528v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper addresses distributed throughput optimization for dense multi-AP IEEE P802.11bq networks. We develop a packet-level model that jointly captures cross-link carrier-sense multiple access with collision avoidance (CSMA/CA), sub-7GHz RTS/CTS exchange, beam-training overhead, directional mmWave interference, signal-to-interference-plus-noise-ratio (SINR)-based MCS selection, and retransmissions. The resulting configuration problem is formulated as a multi-group combinatorial multi-armed bandit (CMAB), where each AP selects its contention window, clear-channel assessment threshold, beamwidth, and MCS reservation margin from finite candidate sets. Inspired by combinatorial successive accept-reject methods, we propose a group-wise feasible CSAR variant that uses Hadamard-guided feasible exploration to estimate empirical ranking scores and eliminate low-performing candidates within each parameter group. Simulations show that the proposed scheme improves aggregate and per-AP throughput over the considered Thompson-sampling baseline across most AP densities and reduces throughput stabilization time by approximately 49$\%$ under the evaluated settings. The learned configurations reveal that high throughput requires a balance among control-channel aggressiveness, mmWave spatial reuse, beam-training cost, and MCS robustness, rather than simply minimizing collisions or maximizing the PHY rate.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-02T11:50:13Z</published>
+    <arxiv:comment>13 pages, 7 figures. This work has been submitted to the IEEE for possible publication</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Anshan Yuan</name>
+    </author>
+    <author>
+      <name>Mingqi Han</name>
+    </author>
+    <author>
+      <name>Xinghua Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.02942v1</id>
+    <title>Maximizing Information Flow in Three-Coin Quantum Walk: from Initial Entanglement to Integrated Photonic Implementation</title>
+    <updated>2026-06-01T22:49:47Z</updated>
+    <link href="https://arxiv.org/abs/2606.02942v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.02942v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Discrete-time quantum walks are powerful platforms for simulating quantum transport and information processing. Here we introduce a walker on a one-dimensional lattice whose motion is controlled by three entangled coins, each initialized with the Hadamard gate, aiming to maximize information flow. The walker moves only when all three coins yield the same outcome (HHH or TTT), thus coupling the 8-dimensional coin Hilbert space to the position degree of freedom. By analyzing fully separable, fully entangled (GHZ-type) and intermediate initial states, and using the von Neumann entropy of reduced subsystems, we compute the mutual information $I(C;P;t)$ between coin and position. The results show that initial three-partite entanglement accelerates the growth of mutual information by up to 18\% after ten steps (when compared to the lower of the two separable states), although it exhibits short-term non-monotonic dynamics due to quantum interference. For the first time, we introduce a tunable parameter $α$ (amplitude of non-displacement states) and show that the GHZ state reaches a maximum of mutual information at $α\approx 0.71$ - a key finding for optimal control of information flow. Finally, an integrated photonic implementation using polarization, spatial modes and time bins is proposed, where $α$ can be tuned with nonlinear or electro-optic elements. A scalable numerical framework (Python code) for simulations up to $t = 5$ steps is provided. Our findings establish three-partite entanglement as a dynamical resource for maximizing information flow and spatial spreading, with direct applications in quantum state transfer, entanglement-assisted sensing and programmable photonic quantum processors.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-01T22:49:47Z</published>
+    <arxiv:comment>11 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Seyed Mohsen Moosavi Khansari</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.10314v1</id>
+    <title>Multipartite entanglement of random states of qubits</title>
+    <updated>2026-05-11T10:15:02Z</updated>
+    <link href="https://arxiv.org/abs/2605.10314v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.10314v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate multipartite entanglement via the statistical properties of pure quantum states of n-qubits. By analyzing the distribution of purity among balanced bipartitions, we compare Haar-typical states, uniformly distributed on the unit sphere of states, with Hadamard states, being characterized by equal weights in the computational basis. We analyze different ensembles of Hadamard states characterized by their phase distributions. Through analytical and numerical calculations, we show that Hadamard states exhibit, on average, a higher degree of entanglement than Haar-typical states. In addition, we show that a particular class of Hadamard states, characterized by real coefficients with alternating signs, known as hypergraph states, appears especially relevant in the search for maximally multipartite entangled states, both for their structural simplicity and the increased likelihood of sampling highly entangled states. These results identify Hadamard states as a tractable yet promising class for exploring multipartite entanglement structures and advancing the characterization of maximally multipartite entangled quantum states.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-11T10:15:02Z</published>
+    <arxiv:comment>12 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>JQUANT 1 (2026) 001005</arxiv:journal_ref>
+    <author>
+      <name>Giorgia Trotta</name>
+    </author>
+    <author>
+      <name>Paolo Scarafile</name>
+    </author>
+    <author>
+      <name>Paolo Facchi</name>
+    </author>
+    <author>
+      <name>Giuseppe Magnifico</name>
+    </author>
+    <author>
+      <name>Angelo Mariano</name>
+    </author>
+    <author>
+      <name>Giorgio Parisi</name>
+    </author>
+    <author>
+      <name>Saverio Pascazio</name>
+    </author>
+    <author>
+      <name>Karol Życzkowski</name>
+    </author>
+    <arxiv:doi>10.22323/417420260716111046</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22323/417420260716111046" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.25503v3</id>
+    <title>Quantum-Accelerated Gowers $U_2$ Norm for Bent Boolean Functions</title>
+    <updated>2026-05-23T09:51:54Z</updated>
+    <link href="https://arxiv.org/abs/2604.25503v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.25503v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Bent Boolean functions extremal objects that maximally resist affine approximation are notoriously hard to construct for large numbers of variables. We propose a hybrid quantum-classical genetic algorithm (GA) that uses a quantum circuit to evaluate the Gowers $U_2$ norm as the evolutionary fitness function. Our central contribution is a complexity-theoretic separation: the quantum evaluation circuit requires only $3n$ qubits and $\bigO(n^2)$ two-qubit gates per function query, whereas the classical computation of the exact Gowers $U_2$ norm demands $\bigO(2^{2n})$ arithmetic operations an exponential overhead that renders it infeasible for $n \gtrsim 25$. We validate the framework on $n=6$ and $n=8$ variable systems. For $n=8$, our classical GA run extended to 1000 generations achieves best fitness $\Utwof = 0.250000$ \emph{exactly} the theoretical bent threshold $2^{-n/4}$ with average fitness $0.257267$, confirming that the Gowers $U_2$ norm is a superior fitness criterion over Walsh-Hadamard spectral flatness. Quantum-assisted evaluation faithfully reproduces the classical trajectory up to finite-sampling noise, and our complexity analysis demonstrates that for $n &gt; 25$ the quantum evaluator provides a decisive computational advantage on fault-tolerant hardware.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-28T11:05:20Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Rajdeep Dwivedi</name>
+    </author>
+    <author>
+      <name>C. A. Jothiwashran</name>
+    </author>
+    <author>
+      <name>Sugata Gangopadhyay</name>
+    </author>
+    <author>
+      <name>Vishvendra Singh Poonia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.19602v2</id>
+    <title>Positivity of a Hadamard Product</title>
+    <updated>2026-11-04T16:21:44Z</updated>
+    <link href="https://arxiv.org/abs/2604.19602v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.19602v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A notable difference between the ordinary and Hadamard products is that the Hadamard product of two singular positive semidefinite matrices can be nonsingular. We present an eigenvalue lower bound for a Hadamard product that depends on a leading spectral projection of freely selected rank for one factor, and the smallest eigenvalues of certain principal submatrices of the other factor. Maximizing over the selected rank gives a stronger estimate; an effective-condition-number bound follows as a simpler consequence. We establish sharpness for prescribed ranks and effective condition numbers and examine limiting examples that delineate the bounds' usefulness. We give numerical examples and discuss applications in array signal processing and matrix time series analysis.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-21T15:53:28Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Roger A. Horn</name>
+    </author>
+    <author>
+      <name>Shengxuan Luo</name>
+    </author>
+    <author>
+      <name>Hongwei Xu</name>
+    </author>
+    <author>
+      <name>Zai Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.18242v2</id>
+    <title>Horospherical Depth and Busemann Median on Hadamard Manifolds</title>
+    <updated>2026-05-13T09:53:29Z</updated>
+    <link href="https://arxiv.org/abs/2604.18242v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.18242v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>\We introduce the horospherical depth, an intrinsic notion of statistical depth on Hadamard manifolds, and define the Busemann median as the set of its maximizers. The construction exploits the fact that the linear functionals appearing in Tukey's half-space depth are themselves limits of renormalized distance functions; on a Hadamard manifold the same limiting procedure produces Busemann functions, whose sublevel sets are horoballs, the intrinsic replacements for halfspaces. The resulting depth is parametrized by the visual boundary, is isometry-equivariant, and requires neither tangent-space linearization nor a chosen base point. For arbitrary Hadamard manifolds, we prove that the depth regions are nested and geodesically convex, that a centerpoint of depth at least $1/(d+1)$ exists, and hence that the Busemann median exists for every Borel probability measure. Under strictly negative sectional curvature and mild regularity assumptions, the depth is strictly quasi-concave and the median is unique. We also establish robustness: the depth is stable under total-variation perturbations, and under contamination escaping to infinity the limiting median depends on the escape direction but not on how far the contaminating mass has moved along the geodesic ray, in contrast with the Fréchet mean. Finally, we establish uniform consistency of the sample depth and convergence of sample depth regions and sample Busemann medians; on symmetric spaces of noncompact type, the argument proceeds through a VC analysis of upper horospherical halfspaces, while on general Hadamard manifolds it follows from a compactness argument under a mild non-atomicity assumption.</summary>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-20T13:23:57Z</published>
+    <arxiv:comment>52 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="math.ST"/>
+    <author>
+      <name>Yangdi Jiang</name>
+    </author>
+    <author>
+      <name>Xiaotian Chang</name>
+    </author>
+    <author>
+      <name>Cyrus Mostajeran</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.16781v2</id>
+    <title>Zak-OTFS: A Predictable Physical Layer for Communications and Sensing</title>
+    <updated>2026-08-13T18:40:55Z</updated>
+    <link href="https://arxiv.org/abs/2604.16781v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.16781v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This tutorial derives the mathematical foundations of what it means for a carrier waveform to be predictable and non-selective. We focus on Zak-OTFS, where each carrier waveform is a pulse in the delay-Doppler (DD) domain, formally a quasi-periodic localized function with specific periods along delay and Doppler. Viewed in the time domain, the Zak-OTFS carrier is realized as a pulse train modulated by a tone (termed a pulsone).
+  We start by providing physical intuition, describing what it means for the Zak-OTFS carrier waveforms to be geometric modes of the Heisenberg-Weyl (HW) group of discrete delay and Doppler shifts that define the discrete-time communication model. In fact, we show that these geometric modes are common eigenvectors of a maximal commutative subgroup of our discrete HW group.
+  When the channel delay spread is less than the delay period, and the channel Doppler spread is less than the Doppler period, we show that the Zak-OTFS input-output (I/O) relation is predictable and non-selective. Given the I/O response at one DD point in a frame, it is possible to predict the I/O response at all other points, without recourse to some mathematical model of the channel. While it may be intuitive that geometric modes of the HW group are predictable and non-selective wireless carriers, this is not a requirement. We provide a necessary and sufficient condition that depends on the ambiguity properties of the basis of carrier waveforms. In fact, we show that the structure of a pulse train modulated by a Hadamard matrix is common to several families of waveforms proposed for 6G, including Zak-OTFS, AFDM, OTSM and ODDM.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-18T02:05:03Z</published>
+    <arxiv:comment>38 pages, 28 figures. Accepted in IEEE Transactions on Information Theory for publication</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Sandesh Rao Mattu</name>
+    </author>
+    <author>
+      <name>Nishant Mehrotra</name>
+    </author>
+    <author>
+      <name>Venkatesh Khammammetti</name>
+    </author>
+    <author>
+      <name>Robert Calderbank</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.14600v4</id>
+    <title>Large $p$-Capacitary Invariants, Entropy, and Geometric Rank</title>
+    <updated>2026-08-08T23:27:14Z</updated>
+    <link href="https://arxiv.org/abs/2604.14600v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.14600v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce large-$p$ asymptotic invariants associated with the $p$-capacity, the first $p$-eigenvalue, and the Maz'ya constant on connected complete noncompact Riemannian manifolds. For the two standard normalizations \[ p\,\operatorname{Cap}_p(Ω)^{1/p} \quad\text{and}\quad (p-1)\operatorname{Cap}_p(Ω)^{1/(p-1)}, \] we prove that their upper and lower limits are independent of the bounded smooth conductor $Ω$. We denote the conductor-independent upper limit of the first normalization by $\mathcal C(M)$. When the second normalization converges to a positive limit, its logarithmic second-order coefficient is also conductor-independent. These invariants satisfy \[ \mathcal V(M)\geq \mathcal C(M)\geq Λ(M)=\mathcal M(M)\geq0. \] Under centered-ball isoperimetry or rotational symmetry, together with an eventual monotonicity assumption on the sphere-area-to-ball-volume ratio, all four invariants coincide with the volume entropy. This yields hyperbolic rigidity from either maximal $p$-spectral data or maximal $\mathcal C(M)$, as well as an almost-rigidity theorem under Ricci curvature and diameter bounds.
+  For the universal cover of a closed negatively curved manifold, both capacitary normalizations converge to the volume entropy, which equals the topological entropy of the geodesic flow, without any centered-ball isoperimetric or rotational-symmetry assumption. For nonflat Hadamard manifolds with compact quotient satisfying either of the above geometric conditions, we obtain a second-order large-$p$ expansion whose logarithmic coefficient detects the geometric rank. Finally, sharp examples show that the general inequalities may be strict and that the first-order capacitary limit need not exist.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-16T04:11:19Z</published>
+    <arxiv:comment>33pages</arxiv:comment>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Xiaoshang Jin</name>
+    </author>
+    <author>
+      <name>Jiabin Yin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.09956v1</id>
+    <title>Logical Compilation for Multi-Qubit Iceberg Patches</title>
+    <updated>2026-04-10T23:31:03Z</updated>
+    <link href="https://arxiv.org/abs/2604.09956v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.09956v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advancements in quantum computing have enabled practical use of quantum error detecting and correcting codes. However, current architectures and future proposals of quantum computer design suffer from limited qubit counts, necessitating the use of high-rate codes. Such codes, with their code parameters denoted as $[[n, k, d]]$, have more than $1$ logical qubit per code (i.e., $k &gt; 1$). This leads to reduced error tolerance of the code, since $\lceil (d-1)/2\rceil$ errors on any of the $n$ physical qubits can affect the logical state of all $k$ logical qubits. Therefore, it becomes critical to optimally map the input qubits of a quantum circuit to these codes, in such a way that the circuit fidelity is maximized. \par However, the problem of mapping program qubits to logical qubits for high-rate codes has not been studied in prior work. A brute force search to find the optimal mapping is super exponential (scaling as $O(n!)$, where $n$ is the number of input qubits), making exhaustive search infeasible past a small number of qubits. We propose a framework that addresses this problem on two fronts: (1) for any given mapping, it performs logical-to-physical compilation that translates input gates into efficiently encoded implementations utilizing Hadamard commutation and gate merging; and (2) it quickly searches the space of possible mappings through a merge-optimizing, noise-biased packing heuristic that identifies high-performing qubit assignments without exhaustive enumeration. To the best of our knowledge, our compiler is the first work to explore mapping and compilation for high-rate codes. Across 71 benchmark circuits, we reduce circuit depth by $34\%$, gate counts by up to $31\%$ and $17\%$ for one-qubit and two-qubit gates, and improve total variation distance by $1.75\times$, with logical selection rate improvements averaging $86\%$ relative to naive compilation.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-10T23:31:03Z</published>
+    <arxiv:comment>15 pages, 17 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Cordell Mazzetti</name>
+    </author>
+    <author>
+      <name>Sayam Sethi</name>
+    </author>
+    <author>
+      <name>Rich Rines</name>
+    </author>
+    <author>
+      <name>Pranav Gokhale</name>
+    </author>
+    <author>
+      <name>Jonathan Mark Baker</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.08289v2</id>
+    <title>Error analysis of quantization combined with Hadamard transforms</title>
+    <updated>2026-12-01T21:00:37Z</updated>
+    <link href="https://arxiv.org/abs/2604.08289v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.08289v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we consider an image coding process consisting of the following four steps: a direct transformation, a direct quantization, an inverse quantization, and an inverse transformation, where Hadamard transforms are used for the transformation steps and a dead-zone quantizer is used for the quantization. The aim of this paper is to provide a theoretical tool for analyzing this process. We discuss error bounds for this process and bounds on the largest absolute value that the components of the result can attain. In order to obtain these bounds, we use methods of linear algebra and properties of Hadamard matrices. The obtained formulae depend on the size of the matrices, the parameters of the quantizer and the dequantizer, and a bound on the source values. Knowing the error bounds helps control the trade-off between compression efficiency and output quality. Knowing the bounds on the largest absolute value helps decide how many bits are needed to store the result. In addition, we demonstrate a connection between the norm $\|\mathbf{H}\|_{\infty, 1}$ of a Hadamard matrix $\mathbf{H}$ and the maximal excess $σ([\mathbf{H}])$ of the equivalence class containing $\mathbf{H}$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-09T14:26:22Z</published>
+    <arxiv:comment>10 pages, 1 figure, fixed a few typos</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Kotov, M., Ciccarelli, L. Error analysis of quantization combined with Hadamard transforms. SIViP 20, 777 (2026)</arxiv:journal_ref>
+    <author>
+      <name>M. Kotov</name>
+    </author>
+    <author>
+      <name>L. Ciccarelli</name>
+    </author>
+    <arxiv:doi>10.1007/s11760-026-05841-1</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11760-026-05841-1" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.04359v2</id>
+    <title>Dissecting Quantization Error: A Concentration-Alignment Perspective</title>
+    <updated>2026-10-05T08:56:19Z</updated>
+    <link href="https://arxiv.org/abs/2603.04359v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.04359v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantization can drastically increase the efficiency of large language and vision models, but typically incurs an accuracy drop. Recently, function-preserving transforms (e.g. rotations, Hadamard transform, channel-wise scaling) have been successfully applied to reduce post-training quantization error, yet a principled explanation remains elusive. We analyze linear-layer quantization via the signal-to-quantization-noise ratio (SQNR), showing that for uniform integer quantization at a fixed bit width, SQNR decomposes into (i) the concentration of weights and activations (capturing spread and outliers), and (ii) the alignment of their dominant variation directions. This reveals an actionable insight: beyond concentration - the focus of most prior transforms (e.g. rotations or Hadamard) - improving alignment between weight and activation can further reduce quantization error. Motivated by this, we introduce block Concentration-Alignment Transforms (CAT), a lightweight linear transformation that uses a covariance estimate from a small calibration set to jointly improve concentration and alignment, approximately maximizing SQNR. Experiments across several LLMs show that CAT consistently matches or outperforms prior transform-based quantization methods at 4-bit precision, confirming the insights gained in our framework.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-04T18:26:24Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Marco Federici</name>
+    </author>
+    <author>
+      <name>Boris van Breugel</name>
+    </author>
+    <author>
+      <name>Paul Whatmough</name>
+    </author>
+    <author>
+      <name>Markus Nagel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.01105v2</id>
+    <title>OLion: Approaching the Hadamard Ideal by Intersecting Spectral and $\ell_{\infty}$ Implicit Biases</title>
+    <updated>2026-02-09T09:21:47Z</updated>
+    <link href="https://arxiv.org/abs/2602.01105v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.01105v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many optimizers can be interpreted as steepest-descent methods under norm-induced geometries, and thus inherit corresponding implicit biases. We introduce \nameA{} (\fullname{}), which combines spectral control from orthogonalized update directions with $\ell_\infty$-style coordinate control from sign updates. \nameA{} forms a Lion-style momentum direction, approximately orthogonalizes it via a few Newton--Schulz iterations, and then applies an entrywise sign, providing an efficient approximation to taking a maximal step over the intersection of the spectral and $\ell_\infty$ constraint sets (a scaled Hadamard-like set for matrix parameters). Despite the strong nonlinearity of orthogonalization and sign, we prove convergence under a mild, empirically verified diagonal-isotropy assumption. Across large-scale language and vision training, including GPT-2 and Llama pretraining, SiT image pretraining, and supervised fine-tuning, \nameA{} matches or outperforms AdamW and Muon under comparable tuning while using only momentum-level optimizer state, and it mitigates optimizer mismatch when fine-tuning AdamW-pretrained checkpoints.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-01T08:59:45Z</published>
+    <arxiv:comment>23 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zixiao Wang</name>
+    </author>
+    <author>
+      <name>Yifei Shen</name>
+    </author>
+    <author>
+      <name>Huishuai Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.10071v1</id>
+    <title>Transport equation theory in the Triebel-Lizorkin spaces and its applications to the ideal fluid flows</title>
+    <updated>2026-01-15T04:51:51Z</updated>
+    <link href="https://arxiv.org/abs/2601.10071v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.10071v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we develop a general theory for the transport equation within the framework of Triebel-Lizorkin spaces. We first derive commutator estimates in these spaces, dispensing with the conventional divergence-free condition, via the Bony paraproduct decomposition and vector-valued maximal function inequalities. Building on these estimates and combining the method of characteristics with a compactness argument, we then obtain the new a priori estimates and prove local well-posedness for the transport equation in Triebel-Lizorkin spaces. The resulting theory is applicable to a wide range of evolution equations, including models for incompressible and compressible ideal fluid flows, shallow water waves, among others. As an illustration, we consider the incompressible ideal magnetohydrodynamics (MHD) system. Employing the general transport theory developed here yields a complete local well-posedness result in the sense of Hadamard, covering both sub-critical and critical regularity regimes, and provides corresponding blow-up criteria for the ideal MHD equations in Triebel-Lizorkin spaces. Our results refine and substantially extend earlier work in this direction.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-15T04:51:51Z</published>
+    <arxiv:comment>31 pages</arxiv:comment>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Qianyuan Zhang</name>
+    </author>
+    <author>
+      <name>Kai Yan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.08581v2</id>
+    <title>Entanglement-swapping measurements for deterministic entanglement distribution</title>
+    <updated>2026-08-21T09:49:00Z</updated>
+    <link href="https://arxiv.org/abs/2601.08581v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.08581v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Entanglement swapping is a key primitive for distributing entanglement over quantum networks, but different measurement outcomes can produce end-to-end states with different entanglement, requiring branch-dependent processing or the rejection of unfavorable outcomes. We characterize all projective swapping measurements with full-Schmidt-rank vectors such that, for every pair of pure input links, all outcomes yield the same end-to-end state up to local-unitary corrections. Within this family, the measurements that maximize the average G-concurrence for every input pair are built from complex Hadamard operators, and every outcome individually attains the optimum. Classifying the underlying complex Hadamard operators that preserve optimal deterministic swapping gives one class for $d=2,3$, exactly $72$ classes for $d=5$, and uncountably many whenever $d=4k$. We show further that for $d=2,3$, the corrected end-to-end state in a swapping chain is independent of the swapping order, and discuss noise robustness under depolarizing noise and arbitrary convex input contamination. For pure inputs, these schemes retain every outcome while achieving optimal G-concurrence and therefore eliminate outcome-based postselection.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-13T14:04:39Z</published>
+    <arxiv:comment>26 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Sci. Technol. 11, 045024 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Mir Alimuddin</name>
+    </author>
+    <author>
+      <name>Jaemin Kim</name>
+    </author>
+    <author>
+      <name>Antonio Acín</name>
+    </author>
+    <author>
+      <name>Leonardo Zambrano</name>
+    </author>
+    <arxiv:doi>10.1088/2058-9565/ae9b3e</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/2058-9565/ae9b3e" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.10142v1</id>
+    <title>Split-Layer: Enhancing Implicit Neural Representation by Maximizing the Dimensionality of Feature Space</title>
+    <updated>2025-11-13T09:55:36Z</updated>
+    <link href="https://arxiv.org/abs/2511.10142v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.10142v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Implicit neural representation (INR) models signals as continuous functions using neural networks, offering efficient and differentiable optimization for inverse problems across diverse disciplines. However, the representational capacity of INR defined by the range of functions the neural network can characterize, is inherently limited by the low-dimensional feature space in conventional multilayer perceptron (MLP) architectures. While widening the MLP can linearly increase feature space dimensionality, it also leads to a quadratic growth in computational and memory costs. To address this limitation, we propose the split-layer, a novel reformulation of MLP construction. The split-layer divides each layer into multiple parallel branches and integrates their outputs via Hadamard product, effectively constructing a high-degree polynomial space. This approach significantly enhances INR's representational capacity by expanding the feature space dimensionality without incurring prohibitive computational overhead. Extensive experiments demonstrate that the split-layer substantially improves INR performance, surpassing existing methods across multiple tasks, including 2D image fitting, 2D CT reconstruction, 3D shape representation, and 5D novel view synthesis.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-13T09:55:36Z</published>
+    <arxiv:comment>AAAI 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Zhicheng Cai</name>
+    </author>
+    <author>
+      <name>Hao Zhu</name>
+    </author>
+    <author>
+      <name>Linsen Chen</name>
+    </author>
+    <author>
+      <name>Qiu Shen</name>
+    </author>
+    <author>
+      <name>Xun Cao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.16481v1</id>
+    <title>Integer points in dilates of polytopes</title>
+    <updated>2025-10-18T12:59:36Z</updated>
+    <link href="https://arxiv.org/abs/2510.16481v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.16481v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we study how the number of integer points in a polytope grows as we dilate the polytope. We prove new and essentially tight bounds on this quantity by specifically studying dilates of the Hadamard polytope.
+  Our motivation for studying this quantity comes from the problem of understanding the maximal number of monomials in a factor of a multivariate polynomial with $s$ monomials. A recent result by Bhargava, Saraf, and Volkovich showed that if $f$ is an $n$-variate polynomial, where each variable has degree $d$, and $f$ has $s$ monomials, then any factor of $f$ has at most $s^{O(d^2 \log n)}$ monomials. The key technical ingredient of their proof was to show that any polytope with $s$ vertices, where each vertex lies in $\{0,..,d\}^n$, can have at most $s^{O(d^2 \log n)}$ integer points. The precise dependence on $d$ of the number of integer points was left open. We show that this bound, particularly the dependence on $d$, is essentially tight by studying dilates of the Hadamard polytope and proving new lower bounds on the number of its integer points.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-18T12:59:36Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Shubhangi Saraf</name>
+    </author>
+    <author>
+      <name>Narmada Varadarajan</name>
+    </author>
+  </entry>
+</feed>
