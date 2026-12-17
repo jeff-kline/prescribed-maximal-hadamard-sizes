@@ -207,7 +207,7 @@ No claim failed. Hashes in `audit/reports/SHA256SUMS`. Remaining work: integrate
 
 ## 2026-12-15 — outside feedback on the private repository; first fixes
 
-The author forwarded a reviewer's comments: provisional grade 4+; three fixes requested before publication. They report that all 235 manifest entries verified and that both transcripts reproduced. They did not audit every proof.
+The author forwarded a reviewer's comments, which requested three fixes before publication. They report that all 235 manifest entries verified and that both transcripts reproduced. They did not audit every proof.
 
 1. README overstated the random mixing result. **Fixed**: the What-is-new bullet now states the hypotheses of Propositions 12–13: the matrices of Sections 2–5 at length $w\equiv4\pmod 8$, deficit at most $\kappa_bw$, tails sent to disjoint positions, existence of a good choice for large $w$, and no claim for arbitrary maximal matrices. This bullet is not approved prose.
 2. Abstract: Kline's $4P$ restriction should say $n\equiv4\pmod 8$ (at other lengths his prime is near $(n/2^a)^{1/3}$, not $n^{1/3}$). This is approved prose, so a wording was **proposed to the author**.
