@@ -66,3 +66,7 @@ Jeffery Kline directed the work and used AI in deriving, checking and writing it
 Jeffery Kline, *Prescribing the size of maximal partial Hadamard matrices*, version 1.1.0, [doi:10.5281/zenodo.25257488](https://doi.org/10.5281/zenodo.25257488). All versions: [doi:10.5281/zenodo.25249693](https://doi.org/10.5281/zenodo.25249693). See the [citation metadata](CITATION.cff) and [correction policy](CORRECTIONS.md).
 
 The paper and code are available under GPL-3.0-only. [License](LICENSE) · [Citation metadata](CITATION.cff) · [Corrections and versions](CORRECTIONS.md)
+
+## Correction (December 20, 2026)
+
+Version 1.1.0 of the paper stated that Lean checks the step of Lemma 11 that a half with fewer than $P$ marked positions has an admissible level. Lean checks that step only for a level whose entries are bounded and at which fewer than half of the positions are marked, as the Lemma 11 bullet above says; that the halves meet these two conditions is proved on paper only. We found this during our own review on December 20, 2026; it was not reported to us. We are correcting the record. No theorem, proof or computation changes. [Details](CORRECTIONS.md)
