@@ -39,7 +39,9 @@ Young introduced the two-block construction, a square $\pm1$ core with a prescri
 | Lemmas 15 and 16 | yes | no |
 | Proposition 17 (the arrays $C_8$ and $C_{19}$ have no $\pm1$ vector in the sum of their kernels, and are maximal) | yes | yes |
 
-Process-separated AI reviews checked the proofs and the certificate; they are not independent expert peer review, and no independent human expert has examined the proofs. A "no" in the Lean column means that no Lean theorem states that result; Lean checks single steps inside some of those proofs, listed below.
+Lean checks Lemma 14 and Proposition 17 and, from them, that a Hadamard matrix of order $N$ gives maximal matrices of length $32N$ with every deficit $d$ in $126\le d\le19N-180$; it also checks single steps of Sections 2 to 6, such as the reflection $I_4-J_4/2$ and the choice of arrangements. The other numbered results also need that Kline's arrays satisfy the hypotheses of those steps, the remaining steps of Sections 2 to 6 (among them analytic estimates and a probabilistic argument), the proof of Theorem 3 and Lemma 18 in Section 7, and the cited results named below; formalizing them was outside the budget for this release.
+
+Process-separated AI reviews checked the proofs and the certificate; they are not independent expert peer review, and no independent human expert has examined the proofs.
 
 The proofs of Theorem 1 and Corollary 2 on paper use [Young's arXiv version 1](https://arxiv.org/abs/2612.12372v1), [Kolpakov's packets](https://hexagonmath.org/abs/2612.00445), [Koukoulopoulos's theorem](https://doi.org/10.1142/S1793042115400035) on primes in short arithmetic progressions and [Kline's earlier paper](https://doi.org/10.5281/zenodo.25221567); none of these is formalized in Lean.
 
