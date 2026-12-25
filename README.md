@@ -65,7 +65,9 @@ Jeffery Kline directed the work and used AI in deriving, checking and writing it
 
 Jeffery Kline, *Prescribing the size of maximal partial Hadamard matrices*, version 1.1.0, [doi:10.5281/zenodo.25257488](https://doi.org/10.5281/zenodo.25257488). All versions: [doi:10.5281/zenodo.25249693](https://doi.org/10.5281/zenodo.25249693). See the [citation metadata](CITATION.cff) and [correction policy](CORRECTIONS.md).
 
-The paper and code are available under GPL-3.0-only. [License](LICENSE) · [Citation metadata](CITATION.cff) · [Corrections and versions](CORRECTIONS.md)
+The paper is also deposited on Hexagon as [hexagon:2612.07927](https://hexagonmath.org/abs/2612.07927) under CC BY 4.0. Hexagon does not assign DOIs, so please cite the version DOI.
+
+The paper and code are available under GPL-3.0-only. The paper itself (`paper/main.tex` and `paper/main.pdf`) is also available under CC BY 4.0. [License](LICENSE) · [Citation metadata](CITATION.cff) · [Corrections and versions](CORRECTIONS.md)
 
 ## Correction (December 20, 2026)
 

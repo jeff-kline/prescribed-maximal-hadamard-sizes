@@ -30,7 +30,7 @@
 
 \title{\vspace{-2.15em}\bfseries Prescribing the size of maximal partial Hadamard matrices}
 \author{Jeffery Kline}
-\date{December 15, 2026\\[3pt]\small Version 1.1.0\quad\href{https://doi.org/10.5281/zenodo.25257488}{doi:10.5281/zenodo.25257488}}
+\date{December 15, 2026\\[3pt]\small Version 1.1.0\quad\href{https://doi.org/10.5281/zenodo.25257488}{doi:10.5281/zenodo.25257488}\\[2pt]First public release and DOI: December 15, 2026 (UTC, version 1.0.0)}
 \begin{document}
 \setlength{\abovedisplayskip}{8pt plus 2pt minus 3pt}
 \setlength{\belowdisplayskip}{8pt plus 2pt minus 3pt}
@@ -437,6 +437,9 @@ AI assisted the derivations, the computer verification, the literature search an
 \setlength{\itemsep}{2pt}
 \section*{Correction (December 20, 2026)}
 Version 1.1.0 of this paper (December 15, 2026) stated in its paragraph on formal verification that Lean checks the step of Lemma~\ref{lem:bounded} that a half with fewer than $P$ marked positions has an admissible level. Lean checks that step only for a level whose entries are bounded and at which fewer than half of the positions are marked; that the halves meet these two conditions is proved on paper only. We found this during our own review on December 20, 2026; it was not reported to us. We are correcting the record. No theorem, proof or computation changes.
+
+\section*{Release history}
+Version 1.0.0 was released publicly at {\def\UrlBreaks{\do\/\do-}\url{https://github.com/jeff-kline/prescribed-maximal-hadamard-sizes}} on December 15, 2026, at 17:56 UTC, and its DOI, \href{https://doi.org/10.5281/zenodo.25249694}{doi:10.5281/zenodo.25249694}, was registered the same minute. It contains every theorem and proof given here. Version 1.1.0, which added the Lean formalization, was released the same day at 22:20 UTC, and its DOI, \href{https://doi.org/10.5281/zenodo.25257488}{doi:10.5281/zenodo.25257488}, was registered at 22:21 UTC. This copy differs from version 1.1.0 only in the version line, the running head, the correction above, the release dates and this section.
 
 \begin{thebibliography}{99}
 \bibitem{aem} A.~Abiad, R.~Egan and S.~Mohnen, From Butson Hadamard switching to graph switching and back, \href{https://arxiv.org/abs/2611.18296}{arXiv:2611.18296} (2026).
